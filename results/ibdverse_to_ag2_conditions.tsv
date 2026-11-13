@@ -1,0 +1,73 @@
+dataset_id	ibd_cell	sample_group	N	ag2_condition	ag2_name	match
+QTD000769	central memory CD4-positive, alpha-beta T cell	CD4 CM/naive	230	UBERON:0000178_CL:0000904	blood central memory CD4-positive, alpha-beta T cell	exact
+QTD000770	central memory CD4-positive, alpha-beta T cell	CD4 CM	133	UBERON:0000178_CL:0000904	blood central memory CD4-positive, alpha-beta T cell	exact
+QTD000771	effector memory CD8-positive, alpha-beta T cell	CD8 EM THEMIS	86	UBERON:0000178_CL:0000913	blood effector memory CD8-positive, alpha-beta T cell	exact
+QTD000772	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	CD8 EM TIGIT	79	UBERON:0002116_CL:0000625	ileum CD8-positive, alpha-beta T cell	parent
+QTD000773	classical monocyte	Classical monocyte	95	UBERON:0002116_CL:0000576	ileum monocyte	parent
+QTD000774	intermediate monocyte	Intermediate monocyte	93	UBERON:0002116_CL:0000576	ileum monocyte	parent
+QTD000775	natural killer cell	NK1	82	UBERON:0002116_CL:0000623	ileum natural killer cell	exact
+QTD000776	non-classical monocyte	Non-classical monocyte	92	UBERON:0002116_CL:0000576	ileum monocyte	parent
+QTD000777	B cell	Atypical B	121	UBERON:0002116_CL:0000236	ileum B cell	exact
+QTD000778	plasmacytoid dendritic cell	pDC	90	UBERON:0002116_CL:0000784	ileum plasmacytoid dendritic cell	exact
+QTD000779	gamma-delta T cell	GD T LEF1	91	UBERON:0002116_CL:0000798	ileum gamma-delta T cell	exact
+QTD000780	CD4-positive, CD25-positive, alpha-beta regulatory T cell	CD4 Treg	149	UBERON:0002116_CL:0000815	ileum regulatory T cell	parent
+QTD000781	CD4-positive, alpha-beta memory T cell	CD4 memory	318	UBERON:0002116_CL:0000624	ileum CD4-positive, alpha-beta T cell	parent
+QTD000782	granzyme K-associated CD8 T cell	CD8 GZMKint	260	UBERON:0002116_CL:0000625	ileum CD8-positive, alpha-beta T cell	parent
+QTD000783	naive thymus-derived CD8-positive, alpha-beta T cell	CD8 naive	144	UBERON:0000178_CL:0000900	blood naive thymus-derived CD8-positive, alpha-beta T cell	exact
+QTD000784	anorectum goblet cell	Colon goblet ATOH1lo MUC2lo	210	UBERON:0001155_CL:0019031	colon intestine goblet cell	parent
+QTD000785	anorectum goblet cell	Colon goblet MUC2hi BCAS1int	53	UBERON:0001155_CL:0019031	colon intestine goblet cell	parent
+QTD000786	anorectum goblet cell	Colon goblet MUC2int SPDEFhi	255	UBERON:0001155_CL:0019031	colon intestine goblet cell	parent
+QTD000787	early colonocyte	Colonocyte progenitor OLFM4lo	253	UBERON:0001155_CL:0009010	colon transit amplifying cell	parent
+QTD000788	early colonocyte	Epithelial progenitor OLFM4hi	88	UBERON:0001155_CL:0009010	colon transit amplifying cell	parent
+QTD000789	early colonocyte	Colonocyte progenitor OLFM4lo MKI67lo	230	UBERON:0001155_CL:0009010	colon transit amplifying cell	parent
+QTD000790	enterochromaffin-like cell	Colon ileum enterochromaffin TPH1 CES1	229	UBERON:0001155_CL:0000577	colon type EC enteroendocrine cell	parent
+QTD000791	intestinal enteroendocrine cell	Enteroendocrine NTS PYY GCG ISL1	231	UBERON:0002116_CL:0000164	ileum enteroendocrine cell	parent
+QTD000792	BEST4+ colonocyte	Colonocyte BEST4	224	UBERON:0001052_CL:0011108	rectum colonocyte	parent
+QTD000793	colonocyte	Colonocyte CEACAM7hi KRT20hi IFI27hi	197	UBERON:0001052_CL:0011108	rectum colonocyte	exact
+QTD000794	colonocyte	Colonocyte CEACAM7lo KRT20lo IFI27lo	255	UBERON:0001052_CL:0011108	rectum colonocyte	exact
+QTD000795	early colonocyte	Colonocyte progenitor OLFM4hi MKI67hi	233	UBERON:0001155_CL:0009010	colon transit amplifying cell	parent
+QTD000796	colonocyte	Colonocyte RBFOX1	257	UBERON:0001052_CL:0011108	rectum colonocyte	exact
+QTD000797	intestinal crypt stem cell of colon	Colonocyte stem LGR5lo	239	UBERON:0001155_CL:0000034	colon stem cell	parent
+QTD000798	BEST4+ enterocyte	Enterocyte BEST4	166	UBERON:0002116_CL:1000347	ileum enterocyte	parent
+QTD000799	enterocyte of epithelium proper of ileum	Enterocyte progenitor OLFM4int MKI67	220	UBERON:0002116_CL:1000347	ileum enterocyte	parent
+QTD000800	enterocyte of epithelium proper of ileum	Enterocyte progenitor/precursor crypt OLFM4lo	324	UBERON:0002116_CL:1000347	ileum enterocyte	parent
+QTD000801	enterocyte of epithelium proper of ileum	Enterocyte progenitor/precursor crypt OLFM4hi	182	UBERON:0002116_CL:1000347	ileum enterocyte	parent
+QTD000802	intestinal crypt stem cell of small intestine	Enterocyte stem MKI67	280	UBERON:0002116_CL:0000034	ileum stem cell	parent
+QTD000803	intestinal crypt stem cell of small intestine	Enterocyte stem OLFM4lo LGR5hi	273	UBERON:0002116_CL:0000034	ileum stem cell	parent
+QTD000804	enterocyte of epithelium proper of ileum	Enterocyte top villus	328	UBERON:0002116_CL:1000347	ileum enterocyte	parent
+QTD000805	intestinal crypt stem cell of small intestine	Enterocyte progenitor crypt OLFM4hi	303	UBERON:0002116_CL:0000034	ileum stem cell	parent
+QTD000806	fibroblast	Fibroblast CPM	131	UBERON:0001155_CL:0000057	colon fibroblast	exact
+QTD000807	innate lymphoid cell	ILC NCR2	197	UBERON:0000178_CL:0001065	blood innate lymphoid cell	exact
+QTD000808	ileal goblet cell	Ileum goblet MUC2int	189	UBERON:0002116_CL:0019031	ileum intestine goblet cell	parent
+QTD000809	ileal goblet cell	Ileum goblet MUC2hi BCAS1hi	286	UBERON:0002116_CL:0019031	ileum intestine goblet cell	parent
+QTD000810	ileal goblet cell	Ileum goblet MUC2lo BCAS1int	346	UBERON:0002116_CL:0019031	ileum intestine goblet cell	parent
+QTD000811	anorectum goblet cell	Ileum goblet MUC2hi SPINK4hi	291	UBERON:0001155_CL:0019031	colon intestine goblet cell	parent
+QTD000812	paneth cell of epithelium of small intestine	Ileum paneth DEFA6	130			none
+QTD000813	ileal goblet cell	Ileum goblet MKI67	185	UBERON:0002116_CL:0019031	ileum intestine goblet cell	parent
+QTD000814	fibroblast	LP fibroblast ADAMDEC1	90	UBERON:0001155_CL:0000057	colon fibroblast	exact
+QTD000815	mast cell	Mast	243	UBERON:0002116_CL:0000097	ileum mast cell	exact
+QTD000816	myofibroblast cell	Myofibroblast ADGRL3	50	UBERON:0002116_CL:0000186	ileum myofibroblast cell	exact
+QTD000817	natural killer cell	NK2	188	UBERON:0002116_CL:0000623	ileum natural killer cell	exact
+QTD000818	platelet	Platelet	83	UBERON:0000178_CL:0000233	blood platelet	exact
+QTD000819	gamma-delta T cell	GD T KLRG1	100	UBERON:0002116_CL:0000798	ileum gamma-delta T cell	exact
+QTD000820	plasmablast	B germinal centre/plasmablast	135	UBERON:0000178_CL:0000980	blood plasmablast	exact
+QTD000821	plasmablast	B germinal centre/plasmablast proliferating	114	UBERON:0000178_CL:0000980	blood plasmablast	exact
+QTD000822	tissue-resident macrophage	Macrophage CCL3/4 CXCL9/10	45	UBERON:0002116_CL:0000235	ileum macrophage	parent
+QTD000823	CD4-positive, alpha-beta T cell	CD4 PASK	286	UBERON:0002116_CL:0000624	ileum CD4-positive, alpha-beta T cell	exact
+QTD000824	CD4-positive, CD25-positive, alpha-beta regulatory T cell	Tissue CD4 Treg	173	UBERON:0002116_CL:0000815	ileum regulatory T cell	parent
+QTD000825	CD4-positive, alpha-beta memory T cell, CD45RO-positive	CD4 memory CXCR6	295	UBERON:0002116_CL:0000624	ileum CD4-positive, alpha-beta T cell	parent
+QTD000826	CD8-positive, alpha-beta memory T cell, CD45RO-positive	CD8 TRM TRGC2	339	UBERON:0002116_CL:0000909	ileum CD8-positive, alpha-beta memory T cell	parent
+QTD000827	tissue-resident macrophage	Macrophage CD163lo	298	UBERON:0002116_CL:0000235	ileum macrophage	parent
+QTD000828	tissue-resident macrophage	Macrophage CD163hi	218	UBERON:0002116_CL:0000235	ileum macrophage	parent
+QTD000829	tissue-resident macrophage	Macrophage proliferating	125	UBERON:0002116_CL:0000235	ileum macrophage	parent
+QTD000830	memory B cell	Memory B CD27lo	227	UBERON:0002116_CL:0000787	ileum memory B cell	exact
+QTD000831	memory B cell	Memory B PDE4D TEX9	301	UBERON:0002116_CL:0000787	ileum memory B cell	exact
+QTD000832	memory B cell	Memory B PTPRJ	313	UBERON:0002116_CL:0000787	ileum memory B cell	exact
+QTD000833	monocyte	Monocyte S100A8/9	65	UBERON:0002116_CL:0000576	ileum monocyte	exact
+QTD000834	naive B cell	Naive B	307	UBERON:0002116_CL:0000788	ileum naive B cell	exact
+QTD000835	plasma cell	Plasma B CD38lo	162	UBERON:0002116_CL:0000786	ileum plasma cell	exact
+QTD000836	plasma cell	Plasma B CD38int	359	UBERON:0002116_CL:0000786	ileum plasma cell	exact
+QTD000837	plasma cell	Plasma B CD38hi IgG IgA	147	UBERON:0002116_CL:0000786	ileum plasma cell	exact
+QTD000838	gamma-delta T cell	Tissue resident GD T	272	UBERON:0002116_CL:0000798	ileum gamma-delta T cell	exact
+QTD000839	intestinal tuft cell	Tuft	245	UBERON:0002116_CL:0019032	ileum intestinal tuft cell	exact
+QTD000840	conventional dendritic cell	cDC2	127	UBERON:0002116_CL:0000990	ileum conventional dendritic cell	exact

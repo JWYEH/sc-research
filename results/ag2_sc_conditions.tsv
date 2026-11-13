@@ -1,0 +1,1944 @@
+biosample_curie	biosample_name	n_tracks
+EFO:0002067	K562	2
+EFO:0009747	GM25256	2
+UBERON:0000006_CL:0000169	islet of Langerhans type B pancreatic cell	2
+UBERON:0000006_CL:0000171	islet of Langerhans pancreatic A cell	2
+UBERON:0000006_CL:0000173	islet of Langerhans pancreatic D cell	2
+UBERON:0000006_CL:0002275	islet of Langerhans pancreatic PP cell	2
+UBERON:0000030_CL:0000097	lamina propria mast cell	2
+UBERON:0000030_CL:0000235	lamina propria macrophage	4
+UBERON:0000030_CL:0000492	lamina propria CD4-positive helper T cell	4
+UBERON:0000030_CL:0000542	lamina propria lymphocyte	2
+UBERON:0000030_CL:0000786	lamina propria plasma cell	4
+UBERON:0000030_CL:0000789	lamina propria alpha-beta T cell	4
+UBERON:0000030_CL:0000798	lamina propria gamma-delta T cell	4
+UBERON:0000030_CL:0000909	lamina propria CD8-positive, alpha-beta memory T cell	4
+UBERON:0000030_CL:0000990	lamina propria conventional dendritic cell	2
+UBERON:0000030_CL:0001062	lamina propria effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0000030_CL:0001203	lamina propria CD8-positive, alpha-beta memory T cell, CD45RO-positive	2
+UBERON:0000053_CL:0000127	macula lutea astrocyte	2
+UBERON:0000053_CL:0000129	macula lutea microglial cell	2
+UBERON:0000053_CL:0000561	macula lutea amacrine cell	2
+UBERON:0000053_CL:0000573	macula lutea retinal cone cell	2
+UBERON:0000053_CL:0000604	macula lutea retinal rod cell	2
+UBERON:0000053_CL:0000636	macula lutea Mueller cell	2
+UBERON:0000053_CL:0000740	macula lutea retinal ganglion cell	2
+UBERON:0000053_CL:0000748	macula lutea retinal bipolar neuron	2
+UBERON:0000053_CL:0000751	macula lutea rod bipolar cell	2
+UBERON:0000053_CL:0002586	macula lutea retinal pigment epithelial cell	2
+UBERON:0000053_CL:0003050	macula lutea S cone cell	2
+UBERON:0000053_CL:0004217	macula lutea H1 horizontal cell	2
+UBERON:0000053_CL:0004218	macula lutea H2 horizontal cell	2
+UBERON:0000053_CL:0004232	macula lutea starburst amacrine cell	2
+UBERON:0000053_CL:4030027	macula lutea GABAergic amacrine cell	2
+UBERON:0000053_CL:4030028	macula lutea glycinergic amacrine cell	2
+UBERON:0000053_CL:4033019	macula lutea ON-blue cone bipolar cell	2
+UBERON:0000053_CL:4033027	macula lutea diffuse bipolar 1 cell	2
+UBERON:0000053_CL:4033028	macula lutea diffuse bipolar 2 cell	2
+UBERON:0000053_CL:4033029	macula lutea diffuse bipolar 3a cell	2
+UBERON:0000053_CL:4033030	macula lutea diffuse bipolar 3b cell	2
+UBERON:0000053_CL:4033031	macula lutea diffuse bipolar 4 cell	2
+UBERON:0000053_CL:4033032	macula lutea diffuse bipolar 6 cell	2
+UBERON:0000053_CL:4033033	macula lutea flat midget bipolar cell	2
+UBERON:0000053_CL:4033034	macula lutea invaginating midget bipolar cell	2
+UBERON:0000053_CL:4033035	macula lutea giant bipolar cell	2
+UBERON:0000053_CL:4033036	macula lutea OFFx cell	2
+UBERON:0000053_CL:4033046	macula lutea ON midget ganglion cell	2
+UBERON:0000053_CL:4033047	macula lutea OFF midget ganglion cell	2
+UBERON:0000053_CL:4033051	macula lutea OFF parasol ganglion cell	2
+UBERON:0000053_CL:4033052	macula lutea ON parasol ganglion cell	2
+UBERON:0000056_CL:0000235	ureter macrophage	2
+UBERON:0000056_CL:0000542	ureter lymphocyte	2
+UBERON:0000056_CL:1000486	ureter basal cell of urothelium	2
+UBERON:0000056_CL:1000706	ureter urothelial cell	2
+UBERON:0000059_CL:0002543	large intestine vein endothelial cell	2
+UBERON:0000059_CL:0009010	large intestine transit amplifying cell	2
+UBERON:0000178_CL:0000233	blood platelet	2
+UBERON:0000178_CL:0000236	blood B cell	2
+UBERON:0000178_CL:0000623	blood natural killer cell	2
+UBERON:0000178_CL:0000784	blood plasmacytoid dendritic cell	2
+UBERON:0000178_CL:0000787	blood memory B cell	2
+UBERON:0000178_CL:0000788	blood naive B cell	2
+UBERON:0000178_CL:0000798	blood gamma-delta T cell	2
+UBERON:0000178_CL:0000895	blood naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000900	blood naive thymus-derived CD8-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000904	blood central memory CD4-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000905	blood effector memory CD4-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000907	blood central memory CD8-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000913	blood effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0000178_CL:0000934	blood CD4-positive, alpha-beta cytotoxic T cell	2
+UBERON:0000178_CL:0000938	blood CD16-negative, CD56-bright natural killer cell	2
+UBERON:0000178_CL:0000940	blood mucosal invariant T cell	2
+UBERON:0000178_CL:0000980	blood plasmablast	2
+UBERON:0000178_CL:0001054	blood CD14-positive monocyte	2
+UBERON:0000178_CL:0001065	blood innate lymphoid cell	2
+UBERON:0000178_CL:0002394	blood CD141-positive myeloid dendritic cell	2
+UBERON:0000178_CL:0002396	blood CD14-low, CD16-positive monocyte	2
+UBERON:0000178_CL:0002399	blood CD1c-positive myeloid dendritic cell	2
+UBERON:0000178_CL:0002489	blood double negative T cell	2
+UBERON:0000178_CL:0002677	blood naive regulatory T cell	2
+UBERON:0000178_CL:0017009	blood Axl+ dendritic cell	2
+UBERON:0000178_CL:4033071	blood cycling natural killer cell	2
+UBERON:0000310_CL:0000057	breast fibroblast	2
+UBERON:0000310_CL:0000084	breast T cell	2
+UBERON:0000310_CL:0000115	breast endothelial cell	2
+UBERON:0000310_CL:0000136	breast adipocyte	2
+UBERON:0000310_CL:0000235	breast macrophage	2
+UBERON:0000310_CL:0002324	breast myoepithelial cell	2
+UBERON:0000310_CL:4033057	breast luminal adaptive secretory precursor cell	2
+UBERON:0000310_CL:4033058	breast luminal hormone-sensing cell	2
+UBERON:0000344_CL:0000057	mucosa fibroblast	2
+UBERON:0000344_CL:0000076	mucosa squamous epithelial cell	2
+UBERON:0000344_CL:0000084	mucosa T cell	2
+UBERON:0000344_CL:0000150	mucosa glandular epithelial cell	2
+UBERON:0000344_CL:0000183	mucosa contractile cell	2
+UBERON:0000344_CL:0000186	mucosa myofibroblast cell	2
+UBERON:0000344_CL:0000235	mucosa macrophage	2
+UBERON:0000344_CL:0000236	mucosa B cell	2
+UBERON:0000344_CL:0000451	mucosa dendritic cell	2
+UBERON:0000344_CL:0000646	mucosa basal cell	2
+UBERON:0000344_CL:0000782	mucosa myeloid dendritic cell	2
+UBERON:0000344_CL:0002138	mucosa endothelial cell of lymphatic vessel	2
+UBERON:0000344_CL:0002139	mucosa endothelial cell of vascular tree	2
+UBERON:0000344_CL:0002573	mucosa Schwann cell	2
+UBERON:0000344_CL:7770004	mucosa suprabasal cell	2
+UBERON:0000362_CL:0000097	renal medulla mast cell	2
+UBERON:0000362_CL:0000115	renal medulla endothelial cell	2
+UBERON:0000362_CL:0000232	renal medulla erythrocyte	2
+UBERON:0000362_CL:0000235	renal medulla macrophage	2
+UBERON:0000362_CL:0000236	renal medulla B cell	2
+UBERON:0000362_CL:0000359	renal medulla vascular associated smooth muscle cell	2
+UBERON:0000362_CL:0000623	renal medulla natural killer cell	2
+UBERON:0000362_CL:0000650	renal medulla mesangial cell	2
+UBERON:0000362_CL:0000653	renal medulla podocyte	2
+UBERON:0000362_CL:0000786	renal medulla plasma cell	2
+UBERON:0000362_CL:0000860	renal medulla classical monocyte	2
+UBERON:0000362_CL:0000875	renal medulla non-classical monocyte	2
+UBERON:0000362_CL:0000895	renal medulla naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0000362_CL:0000913	renal medulla effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0000362_CL:0000940	renal medulla mucosal invariant T cell	2
+UBERON:0000362_CL:0001062	renal medulla effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0000362_CL:0002059	renal medulla conventional dendritic cell type 1	2
+UBERON:0000362_CL:0002306	renal medulla epithelial cell of proximal tubule	2
+UBERON:0000362_CL:0002319	renal medulla neural cell	2
+UBERON:0000362_CL:0002460	renal medulla conventional dendritic cell type 2	2
+UBERON:0000362_CL:0002543	renal medulla vein endothelial cell	2
+UBERON:0000362_CL:0002677	renal medulla naive regulatory T cell	2
+UBERON:0000362_CL:1000414	renal medulla endothelial cell of venule	2
+UBERON:0000362_CL:1000452	renal medulla parietal epithelial cell	2
+UBERON:0000362_CL:1000597	renal medulla papillary tips cell	2
+UBERON:0000362_CL:1000618	renal medulla juxtaglomerular complex cell	2
+UBERON:0000362_CL:1000691	renal medulla interstitial myofibroblast	2
+UBERON:0000362_CL:1000692	renal medulla interstitial fibroblast	2
+UBERON:0000362_CL:1000698	renal medulla resident macrophage	2
+UBERON:0000362_CL:1000714	renal medulla kidney cortex collecting duct principal cell	2
+UBERON:0000362_CL:1000768	renal medulla connecting tubule epithelial cell	2
+UBERON:0000362_CL:1000849	renal medulla distal convoluted tubule epithelial cell	2
+UBERON:0000362_CL:1000850	renal medulla macula densa epithelial cell	2
+UBERON:0000362_CL:1001005	renal medulla glomerular capillary endothelial cell	2
+UBERON:0000362_CL:1001033	renal medulla peritubular capillary endothelial cell	2
+UBERON:0000362_CL:1001036	renal medulla vasa recta cell	2
+UBERON:0000362_CL:1001099	renal medulla efferent arteriole endothelial cell	2
+UBERON:0000362_CL:1001106	renal medulla loop of Henle thick ascending limb epithelial cell	2
+UBERON:0000362_CL:1001107	renal medulla loop of Henle thin ascending limb epithelial cell	2
+UBERON:0000362_CL:1001109	renal medulla kidney loop of Henle cortical thick ascending limb epithelial cell	2
+UBERON:0000362_CL:1001111	renal medulla loop of Henle thin descending limb epithelial cell	2
+UBERON:0000362_CL:1001123	renal medulla outer medulla peritubular capillary cell	2
+UBERON:0000362_CL:1001124	renal medulla kidney cortex peritubular capillary cell	2
+UBERON:0000362_CL:1001131	renal medulla vasa recta ascending limb cell	2
+UBERON:0000362_CL:1001285	renal medulla vasa recta descending limb cell	2
+UBERON:0000362_CL:1001318	renal medulla renal interstitial pericyte	2
+UBERON:0000362_CL:1001431	renal medulla collecting duct principal cell	2
+UBERON:0000362_CL:1001432	renal medulla collecting duct intercalated cell	2
+UBERON:0000362_CL:4030005	renal medulla collecting duct beta-intercalated cell	2
+UBERON:0000362_CL:4030009	renal medulla epithelial cell of proximal tubule segment 1	2
+UBERON:0000362_CL:4030010	renal medulla epithelial cell of proximal tubule segment 2	2
+UBERON:0000362_CL:4030011	renal medulla epithelial cell of proximal tubule segment 3	2
+UBERON:0000362_CL:4030015	renal medulla collecting duct alpha-intercalated cell	2
+UBERON:0000362_CL:4030018	renal medulla connecting tubule principal cell	2
+UBERON:0000362_CL:4030022	renal medullary fibroblast	2
+UBERON:0000362_CL:4033069	renal medulla cycling T cell	2
+UBERON:0000362_CL:4033076	renal medulla cycling macrophage	2
+UBERON:0000362_CL:4052030	renal medulla adventitial fibroblast	2
+UBERON:0000400_CL:0000097	jejunal epithelium mast cell	2
+UBERON:0000400_CL:0000235	jejunal epithelium macrophage	2
+UBERON:0000400_CL:0000492	jejunal epithelium CD4-positive helper T cell	4
+UBERON:0000400_CL:0000542	jejunal epithelium lymphocyte	2
+UBERON:0000400_CL:0000788	jejunal epithelium naive B cell	2
+UBERON:0000400_CL:0000789	jejunal epithelium alpha-beta T cell	4
+UBERON:0000400_CL:0000798	jejunal epithelium gamma-delta T cell	4
+UBERON:0000400_CL:0000895	jejunal epithelium naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0000400_CL:0000905	jejunal epithelium effector memory CD4-positive, alpha-beta T cell	2
+UBERON:0000400_CL:0000909	jejunal epithelium CD8-positive, alpha-beta memory T cell	4
+UBERON:0000400_CL:0000938	jejunal epithelium CD16-negative, CD56-bright natural killer cell	2
+UBERON:0000400_CL:0001062	jejunal epithelium effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0000945_CL:0000057	stomach fibroblast	2
+UBERON:0000945_CL:0000067	stomach ciliated epithelial cell	2
+UBERON:0000945_CL:0000115	stomach endothelial cell	2
+UBERON:0000945_CL:0000155	stomach peptic cell	2
+UBERON:0000945_CL:0000162	stomach parietal cell	2
+UBERON:0000945_CL:0000163	stomach endocrine cell	2
+UBERON:0000945_CL:0000192	stomach smooth muscle cell	2
+UBERON:0000945_CL:0000235	stomach macrophage	2
+UBERON:0000945_CL:0000312	stomach keratinocyte	2
+UBERON:0000945_CL:0000669	stomach pericyte	2
+UBERON:0000945_CL:0002088	stomach interstitial cell of Cajal	2
+UBERON:0000945_CL:0002138	stomach endothelial cell of lymphatic vessel	2
+UBERON:0000945_CL:0002204	stomach brush cell	2
+UBERON:0000945_CL:0007011	stomach enteric neuron	2
+UBERON:0000945_CL:1000490	stomach mesothelial cell of peritoneum	2
+UBERON:0000945_CL:4040002	stomach enteroglial cell	2
+UBERON:0000945_CL:4047001	stomach cycling stromal cell	2
+UBERON:0000948_CL:0000235	heart macrophage	2
+UBERON:0000948_CL:0000669	heart pericyte	2
+UBERON:0000948_CL:0002129	heart regular atrial cardiac myocyte	2
+UBERON:0000948_CL:0002350	heart endocardial cell	2
+UBERON:0000948_CL:0002548	heart fibroblast of cardiac tissue	2
+UBERON:0000948_CL:0010022	heart cardiac neuron	2
+UBERON:0000948_CL:1000309	heart epicardial adipocyte	2
+UBERON:0000948_CL:2000046	heart ventricular cardiac muscle cell	2
+UBERON:0000955_CL:0000030	brain glioblast	2
+UBERON:0000955_CL:0000099	brain interneuron	2
+UBERON:0000955_CL:0000115	brain endothelial cell	2
+UBERON:0000955_CL:0000121	brain Purkinje cell	2
+UBERON:0000955_CL:0000127	brain astrocyte	2
+UBERON:0000955_CL:0000192	brain smooth muscle cell	2
+UBERON:0000955_CL:0000235	brain macrophage	2
+UBERON:0000955_CL:0000338	brain neuroblast	2
+UBERON:0000955_CL:0000540	brain neuron	2
+UBERON:0000955_CL:0000617	brain GABAergic neuron	2
+UBERON:0000955_CL:0000679	brain glutamatergic neuron	2
+UBERON:0000955_CL:0000681	brain radial glial cell	4
+UBERON:0000955_CL:0000700	brain dopaminergic neuron	2
+UBERON:0000955_CL:0000850	brain serotonergic neuron	2
+UBERON:0000955_CL:0002453	brain oligodendrocyte precursor cell	4
+UBERON:0000955_CL:0011020	brain neural progenitor cell	2
+UBERON:0000955_CL:0011026	brain progenitor cell	2
+UBERON:0000955_CL:1001509	brain glycinergic neuron	2
+UBERON:0000955_CL:2000044	brain microvascular endothelial cell	2
+UBERON:0000970_CL:0000127	eye astrocyte	2
+UBERON:0000970_CL:0000188	eye cell of skeletal muscle	2
+UBERON:0000970_CL:0000192	eye smooth muscle cell	2
+UBERON:0000970_CL:0000235	eye macrophage	2
+UBERON:0000970_CL:0000561	eye amacrine cell	2
+UBERON:0000970_CL:0000573	eye retinal cone cell	2
+UBERON:0000970_CL:0000575	eye corneal epithelial cell	2
+UBERON:0000970_CL:0000604	eye retinal rod cell	2
+UBERON:0000970_CL:0000740	eye retinal ganglion cell	2
+UBERON:0000970_CL:0000745	eye retina horizontal cell	2
+UBERON:0000970_CL:0000748	eye retinal bipolar neuron	2
+UBERON:0000970_CL:0002303	eye pigmented ciliary epithelial cell	2
+UBERON:0000970_CL:0002367	eye trabecular meshwork cell	2
+UBERON:0000970_CL:0002376	eye non-myelinating Schwann cell	2
+UBERON:0000970_CL:0002586	eye retinal pigment epithelial cell	2
+UBERON:0000970_CL:0002672	eye retinal progenitor cell	2
+UBERON:0000970_CL:0008020	eye skeletal muscle satellite myogenic cell	2
+UBERON:0000970_CL:2000008	eye microvascular endothelial cell	2
+UBERON:0000970_CL:2000070	eye optic choroid fibroblast	2
+UBERON:0000970_CL:4030000	eye choroidal melanocyte	2
+UBERON:0000988_CL:0000030	pons glioblast	2
+UBERON:0000988_CL:0000115	pons endothelial cell	2
+UBERON:0000988_CL:0000128	pons oligodendrocyte	2
+UBERON:0000988_CL:0000129	pons microglial cell	2
+UBERON:0000988_CL:0000669	pons pericyte	2
+UBERON:0000988_CL:0000679	pons glutamatergic neuron	2
+UBERON:0000988_CL:0000700	pons dopaminergic neuron	2
+UBERON:0000988_CL:0002453	pons oligodendrocyte precursor cell	2
+UBERON:0000988_CL:0002573	pons Schwann cell	2
+UBERON:0000988_CL:0011020	pons neural progenitor cell	2
+UBERON:0000988_CL:0011026	pons progenitor cell	2
+UBERON:0000988_CL:1001451	pons sensory neuron of dorsal root ganglion	2
+UBERON:0000988_CL:1001509	pons glycinergic neuron	2
+UBERON:0000988_CL:4023051	pons vascular leptomeningeal cell	2
+UBERON:0000992_CL:0000115	ovary endothelial cell	2
+UBERON:0000992_CL:0000235	ovary macrophage	2
+UBERON:0000992_CL:0000359	ovary vascular associated smooth muscle cell	2
+UBERON:0000992_CL:0000542	ovary lymphocyte	2
+UBERON:0000992_CL:0002132	ovary stromal cell	2
+UBERON:0000992_CL:0002138	ovary endothelial cell of lymphatic vessel	2
+UBERON:0001040_CL:0000037	yolk sac hematopoietic stem cell	2
+UBERON:0001040_CL:0000050	yolk sac megakaryocyte-erythroid progenitor cell	4
+UBERON:0001040_CL:0000057	yolk sac fibroblast	4
+UBERON:0001040_CL:0000066	yolk sac epithelial cell	4
+UBERON:0001040_CL:0000077	yolk sac mesothelial cell	4
+UBERON:0001040_CL:0000091	yolk sac Kupffer-like cell	2
+UBERON:0001040_CL:0000094	yolk sac granulocyte	4
+UBERON:0001040_CL:0000097	yolk sac mast cell	4
+UBERON:0001040_CL:0000115	yolk sac endothelial cell	4
+UBERON:0001040_CL:0000182	yolk sac hepatocyte	4
+UBERON:0001040_CL:0000232	yolk sac erythrocyte	4
+UBERON:0001040_CL:0000235	yolk sac macrophage	4
+UBERON:0001040_CL:0000359	yolk sac vascular associated smooth muscle cell	4
+UBERON:0001040_CL:0000451	yolk sac dendritic cell	4
+UBERON:0001040_CL:0000499	yolk sac stromal cell	2
+UBERON:0001040_CL:0000556	yolk sac megakaryocyte	4
+UBERON:0001040_CL:0000559	yolk sac promonocyte	2
+UBERON:0001040_CL:0000576	yolk sac monocyte	4
+UBERON:0001040_CL:0000623	yolk sac natural killer cell	4
+UBERON:0001040_CL:0000837	yolk sac hematopoietic multipotent progenitor cell	4
+UBERON:0001040_CL:0000936	yolk sac early lymphoid progenitor	4
+UBERON:0001040_CL:0001071	yolk sac group 3 innate lymphoid cell	2
+UBERON:0001043_CL:0000057	esophagus fibroblast	2
+UBERON:0001043_CL:0000067	esophagus ciliated epithelial cell	2
+UBERON:0001043_CL:0000115	esophagus endothelial cell	2
+UBERON:0001043_CL:0000192	esophagus smooth muscle cell	2
+UBERON:0001043_CL:0000235	esophagus macrophage	2
+UBERON:0001043_CL:0000312	esophagus keratinocyte	2
+UBERON:0001043_CL:0000669	esophagus pericyte	2
+UBERON:0001043_CL:0002088	esophagus interstitial cell of Cajal	2
+UBERON:0001043_CL:0002138	esophagus endothelial cell of lymphatic vessel	2
+UBERON:0001043_CL:0002204	esophagus brush cell	2
+UBERON:0001043_CL:0007011	esophagus enteric neuron	2
+UBERON:0001043_CL:4040002	esophagus enteroglial cell	2
+UBERON:0001043_CL:4047001	esophagus cycling stromal cell	2
+UBERON:0001052_CL:0000066	rectum epithelial cell	2
+UBERON:0001052_CL:0000499	rectum stromal cell	2
+UBERON:0001052_CL:0000669	rectum pericyte	2
+UBERON:0001052_CL:0000682	rectum M cell of gut	2
+UBERON:0001052_CL:0002543	rectum vein endothelial cell	2
+UBERON:0001052_CL:0009010	rectum transit amplifying cell	4
+UBERON:0001052_CL:0011108	rectum colonocyte	4
+UBERON:0001052_CL:0019031	rectum intestine goblet cell	4
+UBERON:0001052_CL:1000413	rectum endothelial cell of artery	2
+UBERON:0001111_CL:0000057	intercostal muscle fibroblast	4
+UBERON:0001111_CL:0000071	intercostal muscle blood vessel endothelial cell	2
+UBERON:0001111_CL:0000077	intercostal muscle mesothelial cell	2
+UBERON:0001111_CL:0000096	intercostal muscle mature neutrophil	2
+UBERON:0001111_CL:0000097	intercostal muscle mast cell	4
+UBERON:0001111_CL:0000136	intercostal muscle adipocyte	2
+UBERON:0001111_CL:0000187	intercostal muscle cell	4
+UBERON:0001111_CL:0000192	intercostal muscle smooth muscle cell	4
+UBERON:0001111_CL:0000218	intercostal muscle myelinating Schwann cell	2
+UBERON:0001111_CL:0000235	intercostal muscle macrophage	4
+UBERON:0001111_CL:0000388	intercostal muscle tendon cell	4
+UBERON:0001111_CL:0000623	intercostal muscle natural killer cell	2
+UBERON:0001111_CL:0000624	intercostal muscle CD4-positive, alpha-beta T cell	4
+UBERON:0001111_CL:0000625	intercostal muscle CD8-positive, alpha-beta T cell	4
+UBERON:0001111_CL:0000669	intercostal muscle pericyte	4
+UBERON:0001111_CL:0000776	intercostal muscle immature neutrophil	2
+UBERON:0001111_CL:0000786	intercostal muscle plasma cell	2
+UBERON:0001111_CL:0000787	intercostal muscle memory B cell	2
+UBERON:0001111_CL:0000788	intercostal muscle naive B cell	2
+UBERON:0001111_CL:0000792	intercostal muscle CD4-positive, CD25-positive, alpha-beta regulatory T cell	2
+UBERON:0001111_CL:0000898	intercostal muscle naive T cell	2
+UBERON:0001111_CL:0000938	intercostal muscle CD16-negative, CD56-bright natural killer cell	2
+UBERON:0001111_CL:0000939	intercostal muscle CD16-positive, CD56-dim natural killer cell	4
+UBERON:0001111_CL:0000990	intercostal muscle conventional dendritic cell	4
+UBERON:0001111_CL:0001055	intercostal muscle CD14-positive, CD16-low monocyte	4
+UBERON:0001111_CL:0002138	intercostal muscle endothelial cell of lymphatic vessel	4
+UBERON:0001111_CL:0002144	intercostal muscle capillary endothelial cell	4
+UBERON:0001111_CL:0002211	intercostal muscle type I muscle cell	4
+UBERON:0001111_CL:0002212	intercostal muscle type II muscle cell	4
+UBERON:0001111_CL:0002376	intercostal muscle non-myelinating Schwann cell	2
+UBERON:0001111_CL:0002396	intercostal muscle CD14-low, CD16-positive monocyte	4
+UBERON:0001111_CL:0002543	intercostal muscle vein endothelial cell	4
+UBERON:0001111_CL:0002547	intercostal muscle fibroblast of the adventitia	4
+UBERON:0001111_CL:0002576	intercostal muscle perineurial cell	4
+UBERON:0001111_CL:0008011	intercostal muscle skeletal muscle satellite stem cell	4
+UBERON:0001111_CL:0008034	intercostal muscle mural cell	2
+UBERON:0001111_CL:1000412	intercostal muscle endothelial cell of arteriole	2
+UBERON:0001111_CL:1000413	intercostal muscle endothelial cell of artery	4
+UBERON:0001153_CL:0000034	caecum stem cell	2
+UBERON:0001153_CL:0000066	caecum epithelial cell	2
+UBERON:0001153_CL:0000125	caecum glial cell	4
+UBERON:0001153_CL:0000499	caecum stromal cell	4
+UBERON:0001153_CL:0000798	caecum gamma-delta T cell	2
+UBERON:0001153_CL:0000906	caecum activated CD8-positive, alpha-beta T cell	2
+UBERON:0001153_CL:0000987	caecum IgA plasma cell	2
+UBERON:0001153_CL:0009010	caecum transit amplifying cell	4
+UBERON:0001153_CL:0011108	caecum colonocyte	4
+UBERON:0001153_CL:0019031	caecum intestine goblet cell	2
+UBERON:0001154_CL:0000499	vermiform appendix stromal cell	2
+UBERON:0001154_CL:0000624	vermiform appendix CD4-positive, alpha-beta T cell	2
+UBERON:0001154_CL:0000787	vermiform appendix memory B cell	2
+UBERON:0001154_CL:0000788	vermiform appendix naive B cell	2
+UBERON:0001154_CL:0000815	vermiform appendix regulatory T cell	2
+UBERON:0001154_CL:0000896	vermiform appendix activated CD4-positive, alpha-beta T cell	2
+UBERON:0001154_CL:0000987	vermiform appendix IgA plasma cell	2
+UBERON:0001154_CL:0002138	vermiform appendix endothelial cell of lymphatic vessel	2
+UBERON:0001154_CL:0002543	vermiform appendix vein endothelial cell	2
+UBERON:0001154_CL:0009010	vermiform appendix transit amplifying cell	4
+UBERON:0001154_CL:0011108	vermiform appendix colonocyte	2
+UBERON:0001154_CL:1000413	vermiform appendix endothelial cell of artery	2
+UBERON:0001155_CL:0000031	colon neuroblast	4
+UBERON:0001155_CL:0000034	colon stem cell	4
+UBERON:0001155_CL:0000057	colon fibroblast	2
+UBERON:0001155_CL:0000066	colon epithelial cell	2
+UBERON:0001155_CL:0000077	colon mesothelial cell	4
+UBERON:0001155_CL:0000084	colon T cell	2
+UBERON:0001155_CL:0000100	colon motor neuron	4
+UBERON:0001155_CL:0000115	colon endothelial cell	2
+UBERON:0001155_CL:0000125	colon glial cell	4
+UBERON:0001155_CL:0000160	colon goblet cell	2
+UBERON:0001155_CL:0000164	colon enteroendocrine cell	2
+UBERON:0001155_CL:0000186	colon myofibroblast cell	6
+UBERON:0001155_CL:0000222	colon mesodermal cell	4
+UBERON:0001155_CL:0000232	colon erythrocyte	2
+UBERON:0001155_CL:0000235	colon macrophage	6
+UBERON:0001155_CL:0000236	colon B cell	2
+UBERON:0001155_CL:0000499	colon stromal cell	4
+UBERON:0001155_CL:0000531	colon primary sensory neuron	4
+UBERON:0001155_CL:0000576	colon monocyte	2
+UBERON:0001155_CL:0000577	colon type EC enteroendocrine cell	4
+UBERON:0001155_CL:0000584	colon enterocyte	2
+UBERON:0001155_CL:0000623	colon natural killer cell	2
+UBERON:0001155_CL:0000624	colon CD4-positive, alpha-beta T cell	2
+UBERON:0001155_CL:0000625	colon CD8-positive, alpha-beta T cell	2
+UBERON:0001155_CL:0000669	colon pericyte	6
+UBERON:0001155_CL:0000763	colon myeloid cell	2
+UBERON:0001155_CL:0000786	colon plasma cell	2
+UBERON:0001155_CL:0000826	colon pro-B cell	2
+UBERON:0001155_CL:0000990	colon conventional dendritic cell	4
+UBERON:0001155_CL:0002138	colon endothelial cell of lymphatic vessel	6
+UBERON:0001155_CL:0002144	colon capillary endothelial cell	4
+UBERON:0001155_CL:0002319	colon neural cell	2
+UBERON:0001155_CL:0002453	colon oligodendrocyte precursor cell	4
+UBERON:0001155_CL:0002504	colon enteric smooth muscle cell	4
+UBERON:0001155_CL:0002543	colon vein endothelial cell	4
+UBERON:0001155_CL:0002607	colon migratory enteric neural crest cell	4
+UBERON:0001155_CL:0005021	colon mesenchymal lymphangioblast	2
+UBERON:0001155_CL:0008015	colon inhibitory motor neuron	4
+UBERON:0001155_CL:0009010	colon transit amplifying cell	4
+UBERON:0001155_CL:0009011	colon transit amplifying cell of colon	2
+UBERON:0001155_CL:0009039	colon colon goblet cell	2
+UBERON:0001155_CL:0009041	colon tuft cell	2
+UBERON:0001155_CL:0009043	colon intestinal crypt stem cell	2
+UBERON:0001155_CL:0011026	colon progenitor cell	2
+UBERON:0001155_CL:0011108	colon colonic epithelial cell	4
+UBERON:0001155_CL:0019031	colon intestine goblet cell	2
+UBERON:0001155_CL:1000347	colon enterocyte of colon	4
+UBERON:0001155_CL:4030026	colon BEST4+ intestinal epithelial cell	2
+UBERON:0001156_CL:0000034	ascending colon stem cell	4
+UBERON:0001156_CL:0000066	ascending colon epithelial cell	2
+UBERON:0001156_CL:0000499	ascending colon stromal cell	2
+UBERON:0001156_CL:0000787	ascending colon memory B cell	2
+UBERON:0001156_CL:0000788	ascending colon naive B cell	2
+UBERON:0001156_CL:0000798	ascending colon gamma-delta T cell	2
+UBERON:0001156_CL:0000896	ascending colon activated CD4-positive, alpha-beta T cell	2
+UBERON:0001156_CL:0000906	ascending colon activated CD8-positive, alpha-beta T cell	2
+UBERON:0001156_CL:0000987	ascending colon IgA plasma cell	4
+UBERON:0001156_CL:0002543	ascending colon vein endothelial cell	2
+UBERON:0001156_CL:0009010	ascending colon transit amplifying cell	4
+UBERON:0001156_CL:0011108	ascending colon colonocyte	4
+UBERON:0001156_CL:0019031	ascending colon intestine goblet cell	2
+UBERON:0001156_CL:0019032	ascending colon intestinal tuft cell	2
+UBERON:0001156_CL:1000413	ascending colon endothelial cell of artery	2
+UBERON:0001157_CL:0000066	transverse colon epithelial cell	2
+UBERON:0001157_CL:0000125	transverse colon glial cell	2
+UBERON:0001157_CL:0000186	transverse colon myofibroblast cell	2
+UBERON:0001157_CL:0000235	transverse colon macrophage	2
+UBERON:0001157_CL:0000236	transverse colon B cell	2
+UBERON:0001157_CL:0000499	transverse colon stromal cell	2
+UBERON:0001157_CL:0000624	transverse colon CD4-positive, alpha-beta T cell	2
+UBERON:0001157_CL:0000669	transverse colon pericyte	2
+UBERON:0001157_CL:0000787	transverse colon memory B cell	2
+UBERON:0001157_CL:0000788	transverse colon naive B cell	2
+UBERON:0001157_CL:0000798	transverse colon gamma-delta T cell	2
+UBERON:0001157_CL:0000815	transverse colon regulatory T cell	2
+UBERON:0001157_CL:0000896	transverse colon activated CD4-positive, alpha-beta T cell	2
+UBERON:0001157_CL:0000906	transverse colon activated CD8-positive, alpha-beta T cell	2
+UBERON:0001157_CL:0000985	transverse colon IgG plasma cell	2
+UBERON:0001157_CL:0000987	transverse colon IgA plasma cell	2
+UBERON:0001157_CL:0000990	transverse colon conventional dendritic cell	2
+UBERON:0001157_CL:0002138	transverse colon endothelial cell of lymphatic vessel	2
+UBERON:0001157_CL:0002144	transverse colon capillary endothelial cell	2
+UBERON:0001157_CL:0002543	transverse colon vein endothelial cell	2
+UBERON:0001157_CL:0009010	transverse colon transit amplifying cell	2
+UBERON:0001157_CL:0011108	transverse colon colonocyte	2
+UBERON:0001157_CL:0019031	transverse colon intestine goblet cell	2
+UBERON:0001157_CL:0019032	transverse colon intestinal tuft cell	2
+UBERON:0001157_CL:1000413	transverse colon endothelial cell of artery	2
+UBERON:0001158_CL:0000066	descending colon epithelial cell	2
+UBERON:0001158_CL:0000499	descending colon stromal cell	2
+UBERON:0001158_CL:0000787	descending colon memory B cell	2
+UBERON:0001158_CL:0000798	descending colon gamma-delta T cell	2
+UBERON:0001158_CL:0000906	descending colon activated CD8-positive, alpha-beta T cell	2
+UBERON:0001158_CL:0000987	descending colon IgA plasma cell	2
+UBERON:0001158_CL:0009010	descending colon transit amplifying cell	2
+UBERON:0001158_CL:0011108	descending colon colonocyte	2
+UBERON:0001158_CL:0019031	descending colon intestine goblet cell	2
+UBERON:0001159_CL:0000066	sigmoid colon epithelial cell	4
+UBERON:0001159_CL:0000125	sigmoid colon glial cell	4
+UBERON:0001159_CL:0000235	sigmoid colon macrophage	2
+UBERON:0001159_CL:0000499	sigmoid colon stromal cell	4
+UBERON:0001159_CL:0000669	sigmoid colon pericyte	4
+UBERON:0001159_CL:0000787	sigmoid colon memory B cell	2
+UBERON:0001159_CL:0000788	sigmoid colon naive B cell	2
+UBERON:0001159_CL:0000798	sigmoid colon gamma-delta T cell	4
+UBERON:0001159_CL:0000896	sigmoid colon activated CD4-positive, alpha-beta T cell	2
+UBERON:0001159_CL:0000906	sigmoid colon activated CD8-positive, alpha-beta T cell	4
+UBERON:0001159_CL:0000985	sigmoid colon IgG plasma cell	2
+UBERON:0001159_CL:0000987	sigmoid colon IgA plasma cell	4
+UBERON:0001159_CL:0001071	sigmoid colon group 3 innate lymphoid cell	2
+UBERON:0001159_CL:0002138	sigmoid colon endothelial cell of lymphatic vessel	4
+UBERON:0001159_CL:0002543	sigmoid colon vein endothelial cell	4
+UBERON:0001159_CL:0009010	sigmoid colon transit amplifying cell	4
+UBERON:0001159_CL:0011108	sigmoid colon colonocyte	4
+UBERON:0001159_CL:0019031	sigmoid colon intestine goblet cell	4
+UBERON:0001225_CL:0000097	cortex of kidney mast cell	2
+UBERON:0001225_CL:0000115	cortex of kidney endothelial cell	2
+UBERON:0001225_CL:0000232	cortex of kidney erythrocyte	2
+UBERON:0001225_CL:0000235	cortex of kidney macrophage	2
+UBERON:0001225_CL:0000236	cortex of kidney B cell	2
+UBERON:0001225_CL:0000359	cortex of kidney vascular associated smooth muscle cell	2
+UBERON:0001225_CL:0000623	cortex of kidney natural killer cell	2
+UBERON:0001225_CL:0000650	cortex of kidney mesangial cell	2
+UBERON:0001225_CL:0000653	cortex of kidney podocyte	2
+UBERON:0001225_CL:0000786	cortex of kidney plasma cell	2
+UBERON:0001225_CL:0000860	cortex of kidney classical monocyte	2
+UBERON:0001225_CL:0000875	cortex of kidney non-classical monocyte	2
+UBERON:0001225_CL:0000895	cortex of kidney naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0001225_CL:0000913	cortex of kidney effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0001225_CL:0000940	cortex of kidney mucosal invariant T cell	2
+UBERON:0001225_CL:0001058	cortex of kidney plasmacytoid dendritic cell	2
+UBERON:0001225_CL:0001062	cortex of kidney effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0001225_CL:0002059	cortex of kidney conventional dendritic cell type 1	2
+UBERON:0001225_CL:0002306	cortex of kidney epithelial cell of proximal tubule	2
+UBERON:0001225_CL:0002319	cortex of kidney neural cell	2
+UBERON:0001225_CL:0002460	cortex of kidney conventional dendritic cell type 2	2
+UBERON:0001225_CL:0002543	cortex of kidney vein endothelial cell	2
+UBERON:0001225_CL:0002677	cortex of kidney naive regulatory T cell	2
+UBERON:0001225_CL:1000414	cortex of kidney endothelial cell of venule	2
+UBERON:0001225_CL:1000452	cortex of kidney parietal epithelial cell	2
+UBERON:0001225_CL:1000597	cortex of kidney papillary tips cell	2
+UBERON:0001225_CL:1000618	cortex of kidney juxtaglomerular complex cell	2
+UBERON:0001225_CL:1000691	cortex of kidney interstitial myofibroblast	2
+UBERON:0001225_CL:1000692	cortex of kidney interstitial fibroblast	2
+UBERON:0001225_CL:1000698	cortex of kidney resident macrophage	2
+UBERON:0001225_CL:1000714	cortex of kidney cortex collecting duct principal cell	2
+UBERON:0001225_CL:1000768	cortex of kidney connecting tubule epithelial cell	2
+UBERON:0001225_CL:1000849	cortex of kidney distal convoluted tubule epithelial cell	2
+UBERON:0001225_CL:1000850	cortex of kidney macula densa epithelial cell	2
+UBERON:0001225_CL:1001005	cortex of kidney glomerular capillary endothelial cell	2
+UBERON:0001225_CL:1001033	cortex of kidney peritubular capillary endothelial cell	2
+UBERON:0001225_CL:1001036	cortex of kidney vasa recta cell	2
+UBERON:0001225_CL:1001099	cortex of kidney efferent arteriole endothelial cell	2
+UBERON:0001225_CL:1001106	cortex of kidney loop of Henle thick ascending limb epithelial cell	2
+UBERON:0001225_CL:1001107	cortex of kidney loop of Henle thin ascending limb epithelial cell	2
+UBERON:0001225_CL:1001109	cortex of kidney loop of Henle cortical thick ascending limb epithelial cell	2
+UBERON:0001225_CL:1001111	cortex of kidney loop of Henle thin descending limb epithelial cell	2
+UBERON:0001225_CL:1001123	cortex of kidney outer medulla peritubular capillary cell	2
+UBERON:0001225_CL:1001124	cortex of kidney cortex peritubular capillary cell	2
+UBERON:0001225_CL:1001131	cortex of kidney vasa recta ascending limb cell	2
+UBERON:0001225_CL:1001285	cortex of kidney vasa recta descending limb cell	2
+UBERON:0001225_CL:1001318	cortex of kidney renal interstitial pericyte	2
+UBERON:0001225_CL:1001431	cortex of kidney collecting duct principal cell	2
+UBERON:0001225_CL:1001432	cortex of kidney collecting duct intercalated cell	2
+UBERON:0001225_CL:4030005	cortex of kidney collecting duct beta-intercalated cell	2
+UBERON:0001225_CL:4030009	cortex of kidney epithelial cell of proximal tubule segment 1	2
+UBERON:0001225_CL:4030010	cortex of kidney epithelial cell of proximal tubule segment 2	2
+UBERON:0001225_CL:4030011	cortex of kidney epithelial cell of proximal tubule segment 3	2
+UBERON:0001225_CL:4030015	cortex of kidney collecting duct alpha-intercalated cell	2
+UBERON:0001225_CL:4030018	cortex of kidney connecting tubule principal cell	2
+UBERON:0001225_CL:4030022	cortex of kidney renal medullary fibroblast	2
+UBERON:0001225_CL:4033069	cortex of kidney cycling T cell	2
+UBERON:0001225_CL:4033076	cortex of kidney cycling macrophage	2
+UBERON:0001225_CL:4047054	cortex of kidney migratory dendritic cell	2
+UBERON:0001225_CL:4052030	cortex of kidney adventitial fibroblast	2
+UBERON:0001228_CL:0000115	renal papilla endothelial cell	2
+UBERON:0001228_CL:0000235	renal papilla macrophage	2
+UBERON:0001228_CL:0000623	renal papilla natural killer cell	2
+UBERON:0001228_CL:0000653	renal papilla podocyte	2
+UBERON:0001228_CL:0000860	renal papilla classical monocyte	2
+UBERON:0001228_CL:0000875	renal papilla non-classical monocyte	2
+UBERON:0001228_CL:0000895	renal papilla naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0001228_CL:0000913	renal papilla effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0001228_CL:0000940	renal papilla mucosal invariant T cell	2
+UBERON:0001228_CL:0002306	renal papilla epithelial cell of proximal tubule	2
+UBERON:0001228_CL:0002460	renal papilla conventional dendritic cell type 2	2
+UBERON:0001228_CL:1000414	renal papilla endothelial cell of venule	2
+UBERON:0001228_CL:1000597	renal papilla papillary tips cell	2
+UBERON:0001228_CL:1000691	renal papilla interstitial myofibroblast	2
+UBERON:0001228_CL:1000692	renal papilla interstitial fibroblast	2
+UBERON:0001228_CL:1000698	renal papilla resident macrophage	2
+UBERON:0001228_CL:1000714	renal papilla kidney cortex collecting duct principal cell	2
+UBERON:0001228_CL:1000768	renal papilla connecting tubule epithelial cell	2
+UBERON:0001228_CL:1000849	renal papilla kidney distal convoluted tubule epithelial cell	2
+UBERON:0001228_CL:1000850	renal papilla macula densa epithelial cell	2
+UBERON:0001228_CL:1001033	renal papilla peritubular capillary endothelial cell	2
+UBERON:0001228_CL:1001036	renal papilla vasa recta cell	2
+UBERON:0001228_CL:1001106	renal papilla loop of Henle thick ascending limb epithelial cell	2
+UBERON:0001228_CL:1001107	renal papilla loop of Henle thin ascending limb epithelial cell	2
+UBERON:0001228_CL:1001109	renal papilla kidney loop of Henle cortical thick ascending limb epithelial cell	2
+UBERON:0001228_CL:1001111	renal papilla loop of Henle thin descending limb epithelial cell	2
+UBERON:0001228_CL:1001123	renal papilla kidney outer medulla peritubular capillary cell	2
+UBERON:0001228_CL:1001124	renal papilla kidney cortex peritubular capillary cell	2
+UBERON:0001228_CL:1001131	renal papilla vasa recta ascending limb cell	2
+UBERON:0001228_CL:1001285	renal papilla vasa recta descending limb cell	2
+UBERON:0001228_CL:1001318	renal papilla renal interstitial pericyte	2
+UBERON:0001228_CL:1001431	renal papilla collecting duct principal cell	2
+UBERON:0001228_CL:1001432	renal papilla collecting duct intercalated cell	2
+UBERON:0001228_CL:4030009	renal papilla epithelial cell of proximal tubule segment 1	2
+UBERON:0001228_CL:4030010	renal papilla epithelial cell of proximal tubule segment 2	2
+UBERON:0001228_CL:4030011	renal papilla epithelial cell of proximal tubule segment 3	2
+UBERON:0001228_CL:4030015	renal papilla collecting duct alpha-intercalated cell	2
+UBERON:0001228_CL:4030018	renal papilla connecting tubule principal cell	2
+UBERON:0001228_CL:4030022	renal papilla renal medullary fibroblast	2
+UBERON:0001228_CL:4052030	renal papilla adventitial fibroblast	2
+UBERON:0001264_CL:0000084	pancreas T cell	2
+UBERON:0001264_CL:0000115	pancreas endothelial cell	2
+UBERON:0001264_CL:0000169	pancreas type B pancreatic cell	2
+UBERON:0001264_CL:0000622	pancreas acinar cell	2
+UBERON:0001264_CL:0000738	pancreas leukocyte	2
+UBERON:0001264_CL:0000763	pancreas myeloid cell	2
+UBERON:0001264_CL:0002079	pancreas pancreatic ductal cell	2
+UBERON:0001264_CL:0002275	pancreas pancreatic PP cell	2
+UBERON:0001264_CL:0002410	pancreas pancreatic stellate cell	2
+UBERON:0001264_CL:0008024	pancreas pancreatic endocrine cell	2
+UBERON:0001384_CL:0000115	primary motor cortex endothelial cell	2
+UBERON:0001384_CL:0000127	primary motor cortex astrocyte	2
+UBERON:0001384_CL:0000128	primary motor cortex oligodendrocyte	2
+UBERON:0001384_CL:0000129	primary motor cortex microglial cell	2
+UBERON:0001384_CL:0002453	primary motor cortex oligodendrocyte precursor cell	2
+UBERON:0001384_CL:4023011	primary motor cortex lamp5 GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023015	primary motor cortex sncg GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023016	primary motor cortex vip GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023017	primary motor cortex sst GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023018	primary motor cortex pvalb GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023036	primary motor cortex chandelier pvalb GABAergic cortical interneuron	2
+UBERON:0001384_CL:4023038	primary motor cortex L6b glutamatergic cortical neuron	2
+UBERON:0001384_CL:4023041	primary motor cortex L5 extratelencephalic projecting glutamatergic cortical neuron	2
+UBERON:0001384_CL:4023042	primary motor cortex L6 corticothalamic-projecting glutamatergic cortical neuron	2
+UBERON:0001384_CL:4023051	primary motor cortex vascular leptomeningeal cell	2
+UBERON:0001384_CL:4030059	primary motor cortex L2/3 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0001384_CL:4030062	primary motor cortex L4/5 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0001384_CL:4030065	primary motor cortex L6 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0001384_CL:4030067	primary motor cortex L5/6 near-projecting glutamatergic neuron	2
+UBERON:0001384_CL:4030068	primary motor cortex L6 intratelencephalic projecting Car3 glutamatergic neuron	2
+UBERON:0001388_CL:0000084	gastrocnemius T cell	2
+UBERON:0001388_CL:0000145	gastrocnemius professional antigen presenting cell	2
+UBERON:0001388_CL:0000183	gastrocnemius contractile cell	2
+UBERON:0001388_CL:0000189	gastrocnemius slow muscle cell	2
+UBERON:0001388_CL:0000190	gastrocnemius fast muscle cell	2
+UBERON:0001388_CL:0000235	gastrocnemius macrophage	2
+UBERON:0001388_CL:0000594	gastrocnemius skeletal muscle satellite cell	2
+UBERON:0001388_CL:0000775	gastrocnemius neutrophil	2
+UBERON:0001388_CL:0002138	gastrocnemius endothelial cell of lymphatic vessel	2
+UBERON:0001388_CL:0002139	gastrocnemius endothelial cell of vascular tree	2
+UBERON:0001388_CL:0002521	gastrocnemius subcutaneous adipocyte	2
+UBERON:0001388_CL:0008002	gastrocnemius skeletal muscle fiber	2
+UBERON:0001388_CL:0011027	gastrocnemius skeletal muscle fibroblast	2
+UBERON:0001630_CL:0000115	muscle organ endothelial cell	2
+UBERON:0001630_CL:0000136	muscle organ adipocyte	2
+UBERON:0001630_CL:0000187	muscle organ muscle cell	2
+UBERON:0001630_CL:0000235	muscle organ macrophage	2
+UBERON:0001630_CL:0000542	muscle organ lymphocyte	2
+UBERON:0001630_CL:0000594	muscle organ skeletal muscle satellite cell	2
+UBERON:0001630_CL:0000669	muscle organ pericyte	2
+UBERON:0001630_CL:0002211	muscle organ type I muscle cell	2
+UBERON:0001630_CL:0002212	muscle organ type II muscle cell	2
+UBERON:0001630_CL:0009099	muscle organ fibro/adipogenic progenitor cell	2
+UBERON:0001786_CL:0000127	fovea centralis astrocyte	2
+UBERON:0001786_CL:0000129	fovea centralis microglial cell	2
+UBERON:0001786_CL:0000561	fovea centralis amacrine cell	2
+UBERON:0001786_CL:0000573	fovea centralis retinal cone cell	2
+UBERON:0001786_CL:0000604	fovea centralis retinal rod cell	2
+UBERON:0001786_CL:0000636	fovea centralis Mueller cell	2
+UBERON:0001786_CL:0000740	fovea centralis retinal ganglion cell	2
+UBERON:0001786_CL:0000748	fovea centralis retinal bipolar neuron	2
+UBERON:0001786_CL:0000751	fovea centralis rod bipolar cell	2
+UBERON:0001786_CL:0002586	fovea centralis retinal pigment epithelial cell	2
+UBERON:0001786_CL:0003050	fovea centralis S cone cell	2
+UBERON:0001786_CL:0004217	fovea centralis H1 horizontal cell	2
+UBERON:0001786_CL:0004218	fovea centralis H2 horizontal cell	2
+UBERON:0001786_CL:0004232	fovea centralis starburst amacrine cell	2
+UBERON:0001786_CL:4030027	fovea centralis GABAergic amacrine cell	2
+UBERON:0001786_CL:4030028	fovea centralis glycinergic amacrine cell	2
+UBERON:0001786_CL:4033019	fovea centralis ON-blue cone bipolar cell	2
+UBERON:0001786_CL:4033027	fovea centralis diffuse bipolar 1 cell	2
+UBERON:0001786_CL:4033028	fovea centralis diffuse bipolar 2 cell	2
+UBERON:0001786_CL:4033029	fovea centralis diffuse bipolar 3a cell	2
+UBERON:0001786_CL:4033030	fovea centralis diffuse bipolar 3b cell	2
+UBERON:0001786_CL:4033031	fovea centralis diffuse bipolar 4 cell	2
+UBERON:0001786_CL:4033032	fovea centralis diffuse bipolar 6 cell	2
+UBERON:0001786_CL:4033033	fovea centralis flat midget bipolar cell	2
+UBERON:0001786_CL:4033034	fovea centralis invaginating midget bipolar cell	2
+UBERON:0001786_CL:4033035	fovea centralis giant bipolar cell	2
+UBERON:0001786_CL:4033036	fovea centralis OFFx cell	2
+UBERON:0001786_CL:4033046	fovea centralis ON midget ganglion cell	2
+UBERON:0001786_CL:4033047	fovea centralis OFF midget ganglion cell	2
+UBERON:0001786_CL:4033051	fovea centralis OFF parasol ganglion cell	2
+UBERON:0001786_CL:4033052	fovea centralis ON parasol ganglion cell	2
+UBERON:0001891_CL:0000030	midbrain glioblast	2
+UBERON:0001891_CL:0000099	midbrain interneuron	2
+UBERON:0001891_CL:0000115	midbrain endothelial cell	2
+UBERON:0001891_CL:0000121	midbrain Purkinje cell	2
+UBERON:0001891_CL:0000128	midbrain oligodendrocyte	2
+UBERON:0001891_CL:0000129	midbrain microglial cell	2
+UBERON:0001891_CL:0000338	midbrain neuroblast	2
+UBERON:0001891_CL:0000359	midbrain vascular associated smooth muscle cell	2
+UBERON:0001891_CL:0000617	midbrain GABAergic neuron	2
+UBERON:0001891_CL:0000669	midbrain pericyte	2
+UBERON:0001891_CL:0000679	midbrain glutamatergic neuron	2
+UBERON:0001891_CL:0000681	midbrain radial glial cell	2
+UBERON:0001891_CL:0000700	midbrain dopaminergic neuron	2
+UBERON:0001891_CL:0000738	midbrain leukocyte	2
+UBERON:0001891_CL:0000881	midbrain perivascular macrophage	2
+UBERON:0001891_CL:0002453	midbrain oligodendrocyte precursor cell	2
+UBERON:0001891_CL:0011020	midbrain neural progenitor cell	2
+UBERON:0001891_CL:1001509	midbrain glycinergic neuron	2
+UBERON:0001891_CL:4023051	midbrain vascular leptomeningeal cell	2
+UBERON:0001893_CL:0000030	telencephalon glioblast	2
+UBERON:0001893_CL:0000099	telencephalon interneuron	2
+UBERON:0001893_CL:0000115	telencephalon endothelial cell	2
+UBERON:0001893_CL:0000121	telencephalon Purkinje cell	2
+UBERON:0001893_CL:0000128	telencephalon oligodendrocyte	2
+UBERON:0001893_CL:0000129	telencephalon microglial cell	2
+UBERON:0001893_CL:0000617	telencephalon GABAergic neuron	2
+UBERON:0001893_CL:0000669	telencephalon pericyte	2
+UBERON:0001893_CL:0000679	telencephalon glutamatergic neuron	2
+UBERON:0001893_CL:0000681	telencephalon radial glial cell	2
+UBERON:0001893_CL:0000738	telencephalon leukocyte	2
+UBERON:0001893_CL:0000850	telencephalon serotonergic neuron	2
+UBERON:0001893_CL:0002453	telencephalon oligodendrocyte precursor cell	2
+UBERON:0001893_CL:0011020	telencephalon neural progenitor cell	2
+UBERON:0001893_CL:0011026	telencephalon progenitor cell	2
+UBERON:0001893_CL:1001509	telencephalon glycinergic neuron	2
+UBERON:0001893_CL:4023051	telencephalon vascular leptomeningeal cell	2
+UBERON:0001894_CL:0000030	diencephalon glioblast	2
+UBERON:0001894_CL:0000099	diencephalon interneuron	2
+UBERON:0001894_CL:0000115	diencephalon endothelial cell	2
+UBERON:0001894_CL:0000121	diencephalon Purkinje cell	2
+UBERON:0001894_CL:0000128	diencephalon oligodendrocyte	2
+UBERON:0001894_CL:0000129	diencephalon microglial cell	2
+UBERON:0001894_CL:0000338	diencephalon neuroblast	2
+UBERON:0001894_CL:0000359	diencephalon vascular associated smooth muscle cell	2
+UBERON:0001894_CL:0000540	diencephalon neuron	2
+UBERON:0001894_CL:0000617	diencephalon GABAergic neuron	2
+UBERON:0001894_CL:0000669	diencephalon pericyte	2
+UBERON:0001894_CL:0000679	diencephalon glutamatergic neuron	2
+UBERON:0001894_CL:0000681	diencephalon radial glial cell	2
+UBERON:0001894_CL:0000700	diencephalon dopaminergic neuron	2
+UBERON:0001894_CL:0000738	diencephalon leukocyte	2
+UBERON:0001894_CL:0000850	diencephalon serotonergic neuron	2
+UBERON:0001894_CL:0002453	diencephalon oligodendrocyte precursor cell	2
+UBERON:0001894_CL:0011026	diencephalon progenitor cell	2
+UBERON:0001894_CL:1001509	diencephalon glycinergic neuron	2
+UBERON:0001894_CL:4023051	diencephalon vascular leptomeningeal cell	2
+UBERON:0001896_CL:0000030	medulla oblongata glioblast	2
+UBERON:0001896_CL:0000115	medulla oblongata endothelial cell	2
+UBERON:0001896_CL:0000128	medulla oblongata oligodendrocyte	2
+UBERON:0001896_CL:0000129	medulla oblongata microglial cell	2
+UBERON:0001896_CL:0000669	medulla oblongata pericyte	2
+UBERON:0001896_CL:0000679	medulla oblongata glutamatergic neuron	2
+UBERON:0001896_CL:0002453	medulla oblongata oligodendrocyte precursor cell	2
+UBERON:0001896_CL:0011020	medulla oblongata neural progenitor cell	2
+UBERON:0001896_CL:1001509	medulla oblongata glycinergic neuron	2
+UBERON:0001896_CL:4023051	medulla oblongata vascular leptomeningeal cell	2
+UBERON:0001987_CL:0000057	placenta fibroblast	2
+UBERON:0001987_CL:0000066	placenta epithelial cell	2
+UBERON:0001987_CL:0000084	placenta T cell	2
+UBERON:0001987_CL:0000094	placenta granulocyte	2
+UBERON:0001987_CL:0000235	placenta macrophage	2
+UBERON:0001987_CL:0000236	placenta B cell	2
+UBERON:0001987_CL:0000451	placenta dendritic cell	2
+UBERON:0001987_CL:0000499	placenta stromal cell	2
+UBERON:0001987_CL:0000525	placenta syncytiotrophoblast cell	4
+UBERON:0001987_CL:0000623	placenta natural killer cell	2
+UBERON:0001987_CL:0000738	placenta leukocyte	2
+UBERON:0001987_CL:0000815	placenta regulatory T cell	2
+UBERON:0001987_CL:0001078	placenta group 3 innate lymphoid cell	2
+UBERON:0001987_CL:0002138	placenta endothelial cell of lymphatic vessel	2
+UBERON:0001987_CL:0002343	placenta decidual natural killer cell	2
+UBERON:0001987_CL:0002601	placenta uterine smooth muscle cell	2
+UBERON:0001987_CL:0008036	placenta extravillous trophoblast	2
+UBERON:0001987_CL:0009092	placenta endothelial cell	4
+UBERON:0001987_CL:0009095	placenta endothelial cell of uterus	2
+UBERON:0001987_CL:2000042	placenta embryonic fibroblast	2
+UBERON:0001987_CL:2000060	placental villous trophoblast	4
+UBERON:0001987_CL:3000001	placenta Hofbauer cell	4
+UBERON:0002028_CL:0000030	hindbrain glioblast	2
+UBERON:0002028_CL:0000031	hindbrain neuroblast	2
+UBERON:0002028_CL:0000099	hindbrain interneuron	2
+UBERON:0002028_CL:0000115	hindbrain endothelial cell	2
+UBERON:0002028_CL:0000121	hindbrain Purkinje cell	2
+UBERON:0002028_CL:0000128	hindbrain oligodendrocyte	2
+UBERON:0002028_CL:0000129	hindbrain microglial cell	2
+UBERON:0002028_CL:0000338	hindbrain cerebellar neuroblast	2
+UBERON:0002028_CL:0000359	hindbrain vascular associated smooth muscle cell	2
+UBERON:0002028_CL:0000540	hindbrain neuron	2
+UBERON:0002028_CL:0000617	hindbrain GABAergic neuron	2
+UBERON:0002028_CL:0000669	hindbrain pericyte	2
+UBERON:0002028_CL:0000679	hindbrain glutamatergic neuron	2
+UBERON:0002028_CL:0000681	hindbrain radial glial cell	2
+UBERON:0002028_CL:0000738	hindbrain leukocyte	2
+UBERON:0002028_CL:0000850	hindbrain serotonergic neuron	2
+UBERON:0002028_CL:0000881	hindbrain perivascular macrophage	2
+UBERON:0002028_CL:0002453	hindbrain oligodendrocyte precursor cell	2
+UBERON:0002028_CL:0002573	hindbrain Schwann cell	2
+UBERON:0002028_CL:0011020	hindbrain neural progenitor cell	2
+UBERON:0002028_CL:0011026	hindbrain progenitor cell	2
+UBERON:0002028_CL:1001509	hindbrain glycinergic neuron	2
+UBERON:0002028_CL:4023051	hindbrain vascular leptomeningeal cell	2
+UBERON:0002028_CL:4023059	hindbrain differentiation-committed oligodendrocyte precursor	2
+UBERON:0002037_CL:0000030	cerebellum glioblast	2
+UBERON:0002037_CL:0000115	cerebellum endothelial cell	2
+UBERON:0002037_CL:0000121	cerebellum Purkinje cell	2
+UBERON:0002037_CL:0000129	cerebellum microglial cell	2
+UBERON:0002037_CL:0000338	cerebellum neuroblast	2
+UBERON:0002037_CL:0000617	cerebellum GABAergic neuron	2
+UBERON:0002037_CL:0000669	cerebellum pericyte	2
+UBERON:0002037_CL:0000679	cerebellum glutamatergic neuron	2
+UBERON:0002037_CL:0000681	cerebellum radial glial cell	2
+UBERON:0002037_CL:0000738	cerebellum leukocyte	2
+UBERON:0002037_CL:0002453	cerebellum oligodendrocyte precursor cell	2
+UBERON:0002037_CL:0011020	cerebellum neural progenitor cell	2
+UBERON:0002037_CL:0011026	cerebellum progenitor cell	2
+UBERON:0002037_CL:1001509	cerebellum glycinergic neuron	2
+UBERON:0002046_CL:0000057	thyroid gland fibroblast	2
+UBERON:0002046_CL:0000115	thyroid gland endothelial cell	2
+UBERON:0002046_CL:0000188	thyroid gland cell of skeletal muscle	2
+UBERON:0002046_CL:0000192	thyroid gland smooth muscle cell	2
+UBERON:0002046_CL:0000499	thyroid gland stromal cell	2
+UBERON:0002046_CL:0002258	thyroid gland thyroid follicular cell	2
+UBERON:0002048_CL:0000057	lung fibroblast	2
+UBERON:0002048_CL:0000064	lung ciliated cell	2
+UBERON:0002048_CL:0000071	lung blood vessel endothelial cell	2
+UBERON:0002048_CL:0000082	lung epithelial cell	2
+UBERON:0002048_CL:0000084	lung T cell	2
+UBERON:0002048_CL:0000097	lung mast cell	2
+UBERON:0002048_CL:0000138	lung chondrocyte	2
+UBERON:0002048_CL:0000158	lung club cell	2
+UBERON:0002048_CL:0000160	lung goblet cell	2
+UBERON:0002048_CL:0000185	lung myoepithelial cell	2
+UBERON:0002048_CL:0000186	lung myofibroblast cell	2
+UBERON:0002048_CL:0000192	lung smooth muscle cell	4
+UBERON:0002048_CL:0000235	lung macrophage	2
+UBERON:0002048_CL:0000359	lung vascular associated smooth muscle cell	2
+UBERON:0002048_CL:0000576	lung monocyte	2
+UBERON:0002048_CL:0000583	lung alveolar macrophage	2
+UBERON:0002048_CL:0000623	lung natural killer cell	4
+UBERON:0002048_CL:0000646	lung basal cell	2
+UBERON:0002048_CL:0000775	lung neutrophil	2
+UBERON:0002048_CL:0000784	lung plasmacytoid dendritic cell	2
+UBERON:0002048_CL:0000786	lung plasma cell	2
+UBERON:0002048_CL:0000787	lung memory B cell	2
+UBERON:0002048_CL:0000788	lung naive B cell	2
+UBERON:0002048_CL:0000798	lung gamma-delta T cell	2
+UBERON:0002048_CL:0000815	lung regulatory T cell	2
+UBERON:0002048_CL:0000895	lung naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0002048_CL:0000913	lung effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0002048_CL:0000940	lung mucosal invariant T cell	2
+UBERON:0002048_CL:0000985	lung IgG plasma cell	2
+UBERON:0002048_CL:0000987	lung IgA plasma cell	2
+UBERON:0002048_CL:0001044	lung effector CD4-positive, alpha-beta T cell	2
+UBERON:0002048_CL:0001054	lung CD14-positive monocyte	2
+UBERON:0002048_CL:0002062	lung type I pneumocyte	4
+UBERON:0002048_CL:0002063	lung type II pneumocyte	4
+UBERON:0002048_CL:0002138	lung endothelial cell of lymphatic vessel	6
+UBERON:0002048_CL:0002241	lung pulmonary interstitial fibroblast	2
+UBERON:0002048_CL:0002368	lung respiratory epithelial cell	2
+UBERON:0002048_CL:0002376	lung non-myelinating Schwann cell	2
+UBERON:0002048_CL:0002503	lung adventitial cell	2
+UBERON:0002048_CL:0002543	lung vein endothelial cell	4
+UBERON:0002048_CL:0002553	lung fibroblast of lung	4
+UBERON:0002048_CL:0002591	lung smooth muscle cell of the pulmonary artery	2
+UBERON:0002048_CL:0002633	lung respiratory basal cell	2
+UBERON:0002048_CL:0009089	lung lung pericyte	4
+UBERON:0002048_CL:0019018	lung blood vessel smooth muscle cell	2
+UBERON:0002048_CL:1000223	lung neuroendocrine cell	2
+UBERON:0002048_CL:1000271	lung lung ciliated cell	4
+UBERON:0002048_CL:1000272	lung secretory cell	2
+UBERON:0002048_CL:1000413	lung endothelial cell of artery	2
+UBERON:0002048_CL:1000491	lung mesothelial cell of pleura	2
+UBERON:0002048_CL:1001568	lung pulmonary artery endothelial cell	2
+UBERON:0002048_CL:1001603	lung lung macrophage	4
+UBERON:0002048_CL:2000016	lung microvascular endothelial cell	2
+UBERON:0002048_CL:2000093	lung bronchus fibroblast	2
+UBERON:0002048_CL:4028002	lung alveolar capillary type 1 endothelial cell	2
+UBERON:0002048_CL:4028003	lung alveolar capillary type 2 endothelial cell	2
+UBERON:0002048_CL:4028006	lung alveolar type 2 fibroblast cell	2
+UBERON:0002048_CL:4033005	lung serous secreting cell of bronchus submucosal gland	2
+UBERON:0002048_CL:4033018	lung megakaryocyte	2
+UBERON:0002048_CL:4033024	lung airway submucosal gland duct basal cell	2
+UBERON:0002048_CL:4033026	lung perichondrial fibroblast	2
+UBERON:0002048_CL:4033038	lung resident memory CD4-positive, alpha-beta T cell	2
+UBERON:0002048_CL:4033039	lung resident memory CD8-positive, alpha-beta T cell	2
+UBERON:0002048_CL:4033048	lung respiratory suprabasal cell	2
+UBERON:0002078_CL:0000057	right cardiac atrium fibroblast	4
+UBERON:0002078_CL:0000077	right cardiac atrium mesothelial cell	2
+UBERON:0002078_CL:0000125	right cardiac atrium glial cell	4
+UBERON:0002078_CL:0000136	right cardiac atrium adipocyte	2
+UBERON:0002078_CL:0000192	right cardiac atrium smooth muscle cell	4
+UBERON:0002078_CL:0000235	right cardiac atrium macrophage	4
+UBERON:0002078_CL:0000236	right cardiac atrium B cell	4
+UBERON:0002078_CL:0000625	right cardiac atrium CD8-positive, alpha-beta T cell	4
+UBERON:0002078_CL:0000669	right cardiac atrium pericyte	4
+UBERON:0002078_CL:0000786	right cardiac atrium plasma cell	4
+UBERON:0002078_CL:0000794	right cardiac atrium CD8-positive, alpha-beta cytotoxic T cell	2
+UBERON:0002078_CL:0000895	right cardiac atrium naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002078_CL:0000896	right cardiac atrium activated CD4-positive, alpha-beta T cell	4
+UBERON:0002078_CL:0000913	right cardiac atrium effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0002078_CL:0000938	right cardiac atrium CD16-negative, CD56-bright natural killer cell	2
+UBERON:0002078_CL:0000939	right cardiac atrium CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002078_CL:0001054	right cardiac atrium CD14-positive monocyte	4
+UBERON:0002078_CL:0001062	right cardiac atrium effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002078_CL:0002129	right cardiac atrium regular atrial cardiac myocyte	4
+UBERON:0002078_CL:0002144	right cardiac atrium capillary endothelial cell	4
+UBERON:0002078_CL:0002350	right cardiac atrium endocardial cell	4
+UBERON:0002078_CL:0002397	right cardiac atrium CD14-positive, CD16-positive monocyte	4
+UBERON:0002078_CL:0002543	right cardiac atrium vein endothelial cell	4
+UBERON:0002078_CL:0010008	right cardiac atrium cardiac endothelial cell	4
+UBERON:0002078_CL:1000413	right cardiac atrium endothelial cell of artery	4
+UBERON:0002078_NTR:0008000	right cardiac atrium activated fibroblast	4
+UBERON:0002079_CL:0000057	left cardiac atrium fibroblast	4
+UBERON:0002079_CL:0000077	left cardiac atrium mesothelial cell	4
+UBERON:0002079_CL:0000097	left cardiac atrium mast cell	2
+UBERON:0002079_CL:0000125	left cardiac atrium glial cell	4
+UBERON:0002079_CL:0000136	left cardiac atrium adipocyte	2
+UBERON:0002079_CL:0000192	left cardiac atrium smooth muscle cell	4
+UBERON:0002079_CL:0000235	left cardiac atrium macrophage	4
+UBERON:0002079_CL:0000236	left cardiac atrium B cell	4
+UBERON:0002079_CL:0000625	left cardiac atrium CD8-positive, alpha-beta T cell	4
+UBERON:0002079_CL:0000669	left cardiac atrium pericyte	4
+UBERON:0002079_CL:0000782	left cardiac atrium myeloid dendritic cell	2
+UBERON:0002079_CL:0000794	left cardiac atrium CD8-positive, alpha-beta cytotoxic T cell	4
+UBERON:0002079_CL:0000895	left cardiac atrium naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002079_CL:0000896	left cardiac atrium activated CD4-positive, alpha-beta T cell	4
+UBERON:0002079_CL:0000913	left cardiac atrium effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002079_CL:0000938	left cardiac atrium CD16-negative, CD56-bright natural killer cell	4
+UBERON:0002079_CL:0000939	left cardiac atrium CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002079_CL:0000940	left cardiac atrium mucosal invariant T cell	2
+UBERON:0002079_CL:0001054	left cardiac atrium CD14-positive monocyte	4
+UBERON:0002079_CL:0001062	left cardiac atrium effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002079_CL:0002129	left cardiac atrium regular atrial cardiac myocyte	4
+UBERON:0002079_CL:0002138	left cardiac atrium endothelial cell of lymphatic vessel	2
+UBERON:0002079_CL:0002144	left cardiac atrium capillary endothelial cell	4
+UBERON:0002079_CL:0002350	left cardiac atrium endocardial cell	4
+UBERON:0002079_CL:0002397	left cardiac atrium CD14-positive, CD16-positive monocyte	4
+UBERON:0002079_CL:0002543	left cardiac atrium vein endothelial cell	4
+UBERON:0002079_CL:0010008	left cardiac atrium cardiac endothelial cell	4
+UBERON:0002079_CL:1000413	left cardiac atrium endothelial cell of artery	4
+UBERON:0002079_NTR:0008000	left cardiac atrium activated fibroblast	4
+UBERON:0002080_CL:0000057	heart right ventricle fibroblast	4
+UBERON:0002080_CL:0000097	heart right ventricle mast cell	2
+UBERON:0002080_CL:0000125	heart right ventricle glial cell	4
+UBERON:0002080_CL:0000136	heart right ventricle adipocyte	2
+UBERON:0002080_CL:0000192	heart right ventricle smooth muscle cell	4
+UBERON:0002080_CL:0000235	heart right ventricle macrophage	4
+UBERON:0002080_CL:0000625	heart right ventricle CD8-positive, alpha-beta T cell	4
+UBERON:0002080_CL:0000669	heart right ventricle pericyte	4
+UBERON:0002080_CL:0000782	heart right ventricle myeloid dendritic cell	2
+UBERON:0002080_CL:0000794	heart right ventricle CD8-positive, alpha-beta cytotoxic T cell	4
+UBERON:0002080_CL:0000895	heart right ventricle naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002080_CL:0000896	heart right ventricle activated CD4-positive, alpha-beta T cell	4
+UBERON:0002080_CL:0000913	heart right ventricle effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0002080_CL:0000938	heart right ventricle CD16-negative, CD56-bright natural killer cell	2
+UBERON:0002080_CL:0000939	heart right ventricle CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002080_CL:0001054	heart right ventricle CD14-positive monocyte	2
+UBERON:0002080_CL:0001062	heart right ventricle effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002080_CL:0002131	heart right ventricle regular ventricular cardiac myocyte	4
+UBERON:0002080_CL:0002138	heart right ventricle endothelial cell of lymphatic vessel	2
+UBERON:0002080_CL:0002144	heart right ventricle capillary endothelial cell	4
+UBERON:0002080_CL:0002350	heart right ventricle endocardial cell	2
+UBERON:0002080_CL:0002397	heart right ventricle CD14-positive, CD16-positive monocyte	4
+UBERON:0002080_CL:0002543	heart right ventricle vein endothelial cell	4
+UBERON:0002080_CL:0010008	heart right ventricle cardiac endothelial cell	4
+UBERON:0002080_CL:1000413	heart right ventricle endothelial cell of artery	4
+UBERON:0002080_NTR:0008000	heart right ventricle activated fibroblast	2
+UBERON:0002080_NTR:0008001	heart right ventricle stressed ventricular cardiac myocyte	2
+UBERON:0002084_CL:0000057	heart left ventricle fibroblast	4
+UBERON:0002084_CL:0000097	heart left ventricle mast cell	2
+UBERON:0002084_CL:0000125	heart left ventricle glial cell	4
+UBERON:0002084_CL:0000136	heart left ventricle adipocyte	2
+UBERON:0002084_CL:0000192	heart left ventricle smooth muscle cell	4
+UBERON:0002084_CL:0000235	heart left ventricle macrophage	4
+UBERON:0002084_CL:0000236	heart left ventricle B cell	2
+UBERON:0002084_CL:0000625	heart left ventricle CD8-positive, alpha-beta T cell	4
+UBERON:0002084_CL:0000669	heart left ventricle pericyte	4
+UBERON:0002084_CL:0000782	heart left ventricle myeloid dendritic cell	4
+UBERON:0002084_CL:0000794	heart left ventricle CD8-positive, alpha-beta cytotoxic T cell	2
+UBERON:0002084_CL:0000895	heart left ventricle naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002084_CL:0000896	heart left ventricle activated CD4-positive, alpha-beta T cell	4
+UBERON:0002084_CL:0000913	heart left ventricle effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002084_CL:0000938	heart left ventricle CD16-negative, CD56-bright natural killer cell	4
+UBERON:0002084_CL:0000939	heart left ventricle CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002084_CL:0000940	heart left ventricle mucosal invariant T cell	2
+UBERON:0002084_CL:0001054	heart left ventricle CD14-positive monocyte	4
+UBERON:0002084_CL:0001062	heart left ventricle effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002084_CL:0002131	heart left ventricle regular ventricular cardiac myocyte	4
+UBERON:0002084_CL:0002138	heart left ventricle endothelial cell of lymphatic vessel	2
+UBERON:0002084_CL:0002144	heart left ventricle capillary endothelial cell	4
+UBERON:0002084_CL:0002350	heart left ventricle endocardial cell	2
+UBERON:0002084_CL:0002397	heart left ventricle CD14-positive, CD16-positive monocyte	4
+UBERON:0002084_CL:0002543	heart left ventricle vein endothelial cell	4
+UBERON:0002084_CL:0010008	heart left ventricle cardiac endothelial cell	4
+UBERON:0002084_CL:1000413	heart left ventricle endothelial cell of artery	4
+UBERON:0002084_NTR:0008000	heart left ventricle activated fibroblast	4
+UBERON:0002084_NTR:0008001	heart left ventricle stressed ventricular cardiac myocyte	2
+UBERON:0002094_CL:0000057	interventricular septum fibroblast	4
+UBERON:0002094_CL:0000097	interventricular septum mast cell	2
+UBERON:0002094_CL:0000125	interventricular septum glial cell	2
+UBERON:0002094_CL:0000136	interventricular septum adipocyte	2
+UBERON:0002094_CL:0000192	interventricular septum smooth muscle cell	4
+UBERON:0002094_CL:0000235	interventricular septum macrophage	4
+UBERON:0002094_CL:0000236	interventricular septum B cell	2
+UBERON:0002094_CL:0000625	interventricular septum CD8-positive, alpha-beta T cell	4
+UBERON:0002094_CL:0000669	interventricular septum pericyte	4
+UBERON:0002094_CL:0000782	interventricular septum myeloid dendritic cell	2
+UBERON:0002094_CL:0000794	interventricular septum CD8-positive, alpha-beta cytotoxic T cell	2
+UBERON:0002094_CL:0000895	interventricular septum naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002094_CL:0000896	interventricular septum activated CD4-positive, alpha-beta T cell	4
+UBERON:0002094_CL:0000913	interventricular septum effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002094_CL:0000938	interventricular septum CD16-negative, CD56-bright natural killer cell	4
+UBERON:0002094_CL:0000939	interventricular septum CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002094_CL:0000940	interventricular septum mucosal invariant T cell	2
+UBERON:0002094_CL:0001054	interventricular septum CD14-positive monocyte	2
+UBERON:0002094_CL:0001062	interventricular septum effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0002094_CL:0002131	interventricular septum regular ventricular cardiac myocyte	4
+UBERON:0002094_CL:0002138	interventricular septum endothelial cell of lymphatic vessel	4
+UBERON:0002094_CL:0002144	interventricular septum capillary endothelial cell	4
+UBERON:0002094_CL:0002350	interventricular septum endocardial cell	2
+UBERON:0002094_CL:0002397	interventricular septum CD14-positive, CD16-positive monocyte	4
+UBERON:0002094_CL:0002543	interventricular septum vein endothelial cell	4
+UBERON:0002094_CL:0010008	interventricular septum cardiac endothelial cell	4
+UBERON:0002094_CL:1000413	interventricular septum endothelial cell of artery	4
+UBERON:0002094_NTR:0008000	interventricular septum activated fibroblast	2
+UBERON:0002094_NTR:0008001	interventricular septum stressed ventricular cardiac myocyte	2
+UBERON:0002097_CL:0000050	skin of body megakaryocyte-erythroid progenitor cell	2
+UBERON:0002097_CL:0000057	skin of body fibroblast	4
+UBERON:0002097_CL:0000084	skin of body T cell	4
+UBERON:0002097_CL:0000094	skin of body granulocyte	4
+UBERON:0002097_CL:0000097	skin of body mast cell	4
+UBERON:0002097_CL:0000115	skin of body endothelial cell	4
+UBERON:0002097_CL:0000125	skin of body glial cell	4
+UBERON:0002097_CL:0000148	skin of body melanocyte	4
+UBERON:0002097_CL:0000186	skin of body myofibroblast cell	4
+UBERON:0002097_CL:0000188	skin of body cell of skeletal muscle	4
+UBERON:0002097_CL:0000232	skin of body erythrocyte	4
+UBERON:0002097_CL:0000235	skin of body macrophage	6
+UBERON:0002097_CL:0000312	skin of body keratinocyte	6
+UBERON:0002097_CL:0000359	skin of body vascular associated smooth muscle cell	4
+UBERON:0002097_CL:0000451	skin of body dendritic cell	4
+UBERON:0002097_CL:0000540	skin of body neuron	4
+UBERON:0002097_CL:0000556	skin of body megakaryocyte	2
+UBERON:0002097_CL:0000557	skin of body granulocyte monocyte progenitor cell	2
+UBERON:0002097_CL:0000559	skin of body promonocyte	4
+UBERON:0002097_CL:0000576	skin of body monocyte	4
+UBERON:0002097_CL:0000594	skin of body skeletal muscle satellite cell	4
+UBERON:0002097_CL:0000623	skin of body natural killer cell	4
+UBERON:0002097_CL:0000669	skin of body pericyte	2
+UBERON:0002097_CL:0000784	skin of body plasmacytoid dendritic cell	4
+UBERON:0002097_CL:0000809	skin of body double-positive, alpha-beta thymocyte	2
+UBERON:0002097_CL:0000815	skin of body regulatory T cell	4
+UBERON:0002097_CL:0000816	skin of body immature B cell	2
+UBERON:0002097_CL:0000819	skin of body B-1 B cell	2
+UBERON:0002097_CL:0000822	skin of body B-2 B cell	4
+UBERON:0002097_CL:0000826	skin of body pro-B cell	2
+UBERON:0002097_CL:0000881	skin of body perivascular macrophage	4
+UBERON:0002097_CL:0000895	skin of body naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002097_CL:0000900	skin of body naive thymus-derived CD8-positive, alpha-beta T cell	4
+UBERON:0002097_CL:0000936	skin of body early lymphoid progenitor	2
+UBERON:0002097_CL:0000954	skin of body small pre-B-II cell	2
+UBERON:0002097_CL:0000957	skin of body large pre-B-II cell	2
+UBERON:0002097_CL:0001065	skin of body innate lymphoid cell	2
+UBERON:0002097_CL:0001069	skin of body group 2 innate lymphoid cell	4
+UBERON:0002097_CL:0001071	skin of body group 3 innate lymphoid cell	4
+UBERON:0002097_CL:0002045	skin of body fraction A pre-pro B cell	2
+UBERON:0002097_CL:0002048	skin of body late pro-B cell	2
+UBERON:0002097_CL:0002138	skin of body endothelial cell of lymphatic vessel	2
+UBERON:0002097_CL:0002187	skin of body basal cell	2
+UBERON:0002097_CL:0002573	skin of body Schwann cell	2
+UBERON:0002097_CL:0002620	skin of body skin fibroblast	2
+UBERON:0002097_CL:0011030	skin of body dermal microvascular endothelial cell	2
+UBERON:0002097_CL:1000449	skin of body epithelial cell of nephron	2
+UBERON:0002097_CL:1000458	skin of body melanocyte of skin	2
+UBERON:0002098_CL:0000057	apex of heart fibroblast	4
+UBERON:0002098_CL:0000097	apex of heart mast cell	2
+UBERON:0002098_CL:0000121	apex of heart Purkinje cell	2
+UBERON:0002098_CL:0000125	apex of heart glial cell	2
+UBERON:0002098_CL:0000136	apex of heart adipocyte	2
+UBERON:0002098_CL:0000192	apex of heart smooth muscle cell	4
+UBERON:0002098_CL:0000235	apex of heart macrophage	4
+UBERON:0002098_CL:0000236	apex of heart B cell	2
+UBERON:0002098_CL:0000625	apex of heart CD8-positive, alpha-beta T cell	4
+UBERON:0002098_CL:0000669	apex of heart pericyte	4
+UBERON:0002098_CL:0000782	apex of heart myeloid dendritic cell	2
+UBERON:0002098_CL:0000794	apex of heart CD8-positive, alpha-beta cytotoxic T cell	2
+UBERON:0002098_CL:0000895	apex of heart naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002098_CL:0000896	apex of heart activated CD4-positive, alpha-beta T cell	4
+UBERON:0002098_CL:0000913	apex of heart effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002098_CL:0000938	apex of heart CD16-negative, CD56-bright natural killer cell	4
+UBERON:0002098_CL:0000939	apex of heart CD16-positive, CD56-dim natural killer cell	2
+UBERON:0002098_CL:0000940	apex of heart mucosal invariant T cell	2
+UBERON:0002098_CL:0001054	apex of heart CD14-positive monocyte	2
+UBERON:0002098_CL:0001062	apex of heart effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002098_CL:0002131	apex of heart regular ventricular cardiac myocyte	4
+UBERON:0002098_CL:0002138	apex of heart endothelial cell of lymphatic vessel	4
+UBERON:0002098_CL:0002144	apex of heart capillary endothelial cell	4
+UBERON:0002098_CL:0002350	apex of heart endocardial cell	2
+UBERON:0002098_CL:0002397	apex of heart CD14-positive, CD16-positive monocyte	4
+UBERON:0002098_CL:0002543	apex of heart vein endothelial cell	4
+UBERON:0002098_CL:0010008	apex of heart cardiac endothelial cell	4
+UBERON:0002098_CL:1000413	apex of heart endothelial cell of artery	4
+UBERON:0002098_NTR:0008000	apex of heart activated fibroblast	4
+UBERON:0002098_NTR:0008001	apex of heart stressed ventricular cardiac myocyte	2
+UBERON:0002106_CL:0000097	spleen mast cell	2
+UBERON:0002106_CL:0000235	spleen macrophage	4
+UBERON:0002106_CL:0000236	spleen B cell	2
+UBERON:0002106_CL:0000492	spleen CD4-positive helper T cell	4
+UBERON:0002106_CL:0000542	spleen lymphocyte	4
+UBERON:0002106_CL:0000556	spleen megakaryocyte	2
+UBERON:0002106_CL:0000669	spleen pericyte	2
+UBERON:0002106_CL:0000765	spleen erythroblast	2
+UBERON:0002106_CL:0000784	spleen plasmacytoid dendritic cell	2
+UBERON:0002106_CL:0000786	spleen plasma cell	4
+UBERON:0002106_CL:0000787	spleen memory B cell	4
+UBERON:0002106_CL:0000788	spleen naive B cell	4
+UBERON:0002106_CL:0000789	spleen alpha-beta T cell	4
+UBERON:0002106_CL:0000798	spleen gamma-delta T cell	4
+UBERON:0002106_CL:0000814	spleen mature NK T cell	2
+UBERON:0002106_CL:0000815	spleen regulatory T cell	4
+UBERON:0002106_CL:0000844	spleen germinal center B cell	2
+UBERON:0002106_CL:0000860	spleen classical monocyte	4
+UBERON:0002106_CL:0000875	spleen non-classical monocyte	2
+UBERON:0002106_CL:0000895	spleen naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002106_CL:0000900	spleen naive thymus-derived CD8-positive, alpha-beta T cell	4
+UBERON:0002106_CL:0000905	spleen effector memory CD4-positive, alpha-beta T cell	4
+UBERON:0002106_CL:0000909	spleen CD8-positive, alpha-beta memory T cell	4
+UBERON:0002106_CL:0000938	spleen CD16-negative, CD56-bright natural killer cell	4
+UBERON:0002106_CL:0000939	spleen CD16-positive, CD56-dim natural killer cell	4
+UBERON:0002106_CL:0000940	spleen mucosal invariant T cell	4
+UBERON:0002106_CL:0000980	spleen plasmablast	4
+UBERON:0002106_CL:0000990	spleen conventional dendritic cell	2
+UBERON:0002106_CL:0001062	spleen effector memory CD8-positive, alpha-beta T cell, terminally differentiated	4
+UBERON:0002106_CL:0001071	spleen group 3 innate lymphoid cell	4
+UBERON:0002106_CL:0001203	spleen CD8-positive, alpha-beta memory T cell, CD45RO-positive	4
+UBERON:0002106_CL:0002038	spleen T follicular helper cell	4
+UBERON:0002106_CL:0011026	spleen progenitor cell	2
+UBERON:0002106_CL:2000051	spleen splenic fibroblast	2
+UBERON:0002106_CL:2000053	spleen splenic endothelial cell	2
+UBERON:0002107_CL:0000057	liver fibroblast	4
+UBERON:0002107_CL:0000084	liver T cell	4
+UBERON:0002107_CL:0000091	liver Kupffer cell	2
+UBERON:0002107_CL:0000115	liver endothelial cell	8
+UBERON:0002107_CL:0000182	liver hepatocyte	6
+UBERON:0002107_CL:0000235	liver macrophage	6
+UBERON:0002107_CL:0000236	liver B cell	2
+UBERON:0002107_CL:0000556	liver megakaryocyte	2
+UBERON:0002107_CL:0000576	liver monocyte	2
+UBERON:0002107_CL:0000623	liver natural killer cell	2
+UBERON:0002107_CL:0000632	liver hepatic stellate cell	4
+UBERON:0002107_CL:0000765	liver erythroblast	2
+UBERON:0002107_CL:0000767	liver basophil	2
+UBERON:0002107_CL:0000775	liver neutrophil	2
+UBERON:0002107_CL:0000784	liver plasmacytoid dendritic cell	2
+UBERON:0002107_CL:0000786	liver plasma cell	2
+UBERON:0002107_CL:0000826	liver pro-B cell	2
+UBERON:0002107_CL:0000990	liver conventional dendritic cell	2
+UBERON:0002107_CL:1000488	liver cholangiocyte	8
+UBERON:0002108_CL:1000347	small intestine enterocyte	2
+UBERON:0002113_CL:0000115	kidney endothelial cell	4
+UBERON:0002113_CL:0000235	kidney macrophage	4
+UBERON:0002113_CL:0000236	kidney B cell	4
+UBERON:0002113_CL:0000359	kidney vascular associated smooth muscle cell	2
+UBERON:0002113_CL:0000623	kidney natural killer cell	4
+UBERON:0002113_CL:0000650	kidney mesangial cell	2
+UBERON:0002113_CL:0000653	kidney podocyte	4
+UBERON:0002113_CL:0000786	kidney plasma cell	4
+UBERON:0002113_CL:0000860	kidney classical monocyte	4
+UBERON:0002113_CL:0000875	kidney non-classical monocyte	2
+UBERON:0002113_CL:0000895	kidney naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002113_CL:0000913	kidney effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002113_CL:0000940	kidney mucosal invariant T cell	2
+UBERON:0002113_CL:0001058	kidney plasmacytoid dendritic cell	2
+UBERON:0002113_CL:0001062	kidney effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0002113_CL:0002059	kidney conventional dendritic cell type 1	2
+UBERON:0002113_CL:0002306	kidney epithelial cell of proximal tubule	4
+UBERON:0002113_CL:0002319	kidney neural cell	2
+UBERON:0002113_CL:0002460	kidney conventional dendritic cell type 2	4
+UBERON:0002113_CL:0002543	kidney vein endothelial cell	2
+UBERON:0002113_CL:0002677	kidney naive regulatory T cell	2
+UBERON:0002113_CL:1000414	kidney endothelial cell of venule	2
+UBERON:0002113_CL:1000452	kidney parietal epithelial cell	4
+UBERON:0002113_CL:1000597	kidney papillary tips cell	2
+UBERON:0002113_CL:1000618	kidney juxtaglomerular complex cell	2
+UBERON:0002113_CL:1000691	kidney interstitial myofibroblast	2
+UBERON:0002113_CL:1000692	kidney interstitial fibroblast	4
+UBERON:0002113_CL:1000698	kidney resident macrophage	4
+UBERON:0002113_CL:1000714	kidney cortex collecting duct principal cell	2
+UBERON:0002113_CL:1000768	kidney connecting tubule epithelial cell	4
+UBERON:0002113_CL:1000849	kidney distal convoluted tubule epithelial cell	4
+UBERON:0002113_CL:1000850	kidney macula densa epithelial cell	2
+UBERON:0002113_CL:1001005	kidney glomerular capillary endothelial cell	2
+UBERON:0002113_CL:1001033	kidney peritubular capillary endothelial cell	2
+UBERON:0002113_CL:1001099	kidney efferent arteriole endothelial cell	2
+UBERON:0002113_CL:1001106	kidney loop of Henle thick ascending limb epithelial cell	4
+UBERON:0002113_CL:1001107	kidney loop of Henle thin ascending limb epithelial cell	2
+UBERON:0002113_CL:1001109	kidney loop of Henle cortical thick ascending limb epithelial cell	2
+UBERON:0002113_CL:1001111	kidney loop of Henle thin descending limb epithelial cell	4
+UBERON:0002113_CL:1001124	kidney cortex peritubular capillary cell	2
+UBERON:0002113_CL:1001131	kidney vasa recta ascending limb cell	2
+UBERON:0002113_CL:1001285	kidney vasa recta descending limb cell	2
+UBERON:0002113_CL:1001318	kidney renal interstitial pericyte	4
+UBERON:0002113_CL:1001431	kidney collecting duct principal cell	4
+UBERON:0002113_CL:1001432	kidney collecting duct intercalated cell	2
+UBERON:0002113_CL:4030005	kidney collecting duct beta-intercalated cell	2
+UBERON:0002113_CL:4030009	kidney epithelial cell of proximal tubule segment 1	2
+UBERON:0002113_CL:4030010	kidney epithelial cell of proximal tubule segment 2	2
+UBERON:0002113_CL:4030011	kidney epithelial cell of proximal tubule segment 3	2
+UBERON:0002113_CL:4030015	kidney collecting duct alpha-intercalated cell	2
+UBERON:0002113_CL:4030018	kidney connecting tubule principal cell	2
+UBERON:0002113_CL:4030022	kidney renal medullary fibroblast	2
+UBERON:0002113_CL:4033076	kidney cycling macrophage	2
+UBERON:0002113_CL:4047054	kidney migratory dendritic cell	2
+UBERON:0002113_CL:4052030	kidney adventitial fibroblast	2
+UBERON:0002114_CL:0000031	duodenum neuroblast	4
+UBERON:0002114_CL:0000034	duodenum stem cell	4
+UBERON:0002114_CL:0000066	duodenum epithelial cell	4
+UBERON:0002114_CL:0000077	duodenum mesothelial cell	4
+UBERON:0002114_CL:0000084	duodenum T cell	4
+UBERON:0002114_CL:0000100	duodenum motor neuron	4
+UBERON:0002114_CL:0000125	duodenum glial cell	4
+UBERON:0002114_CL:0000164	duodenum enteroendocrine cell	2
+UBERON:0002114_CL:0000186	duodenum myofibroblast cell	4
+UBERON:0002114_CL:0000222	duodenum mesodermal cell	4
+UBERON:0002114_CL:0000232	duodenum erythrocyte	4
+UBERON:0002114_CL:0000235	duodenum macrophage	4
+UBERON:0002114_CL:0000499	duodenum stromal cell	4
+UBERON:0002114_CL:0000531	duodenum primary sensory neuron	4
+UBERON:0002114_CL:0000576	duodenum monocyte	4
+UBERON:0002114_CL:0000577	duodenum type EC enteroendocrine cell	4
+UBERON:0002114_CL:0000623	duodenum natural killer cell	4
+UBERON:0002114_CL:0000669	duodenum pericyte	4
+UBERON:0002114_CL:0000682	duodenum M cell of gut	4
+UBERON:0002114_CL:0000798	duodenum gamma-delta T cell	2
+UBERON:0002114_CL:0000816	duodenum immature B cell	2
+UBERON:0002114_CL:0000817	duodenum precursor B cell	2
+UBERON:0002114_CL:0000826	duodenum pro-B cell	4
+UBERON:0002114_CL:0000990	duodenum conventional dendritic cell	4
+UBERON:0002114_CL:0001074	duodenum CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor	4
+UBERON:0002114_CL:0001079	duodenum NKp44-positive group 3 innate lymphoid cell	2
+UBERON:0002114_CL:0001080	duodenum NKp44-negative group 3 innate lymphoid cell	4
+UBERON:0002114_CL:0002088	duodenum interstitial cell of Cajal	4
+UBERON:0002114_CL:0002138	duodenum endothelial cell of lymphatic vessel	4
+UBERON:0002114_CL:0002144	duodenum capillary endothelial cell	4
+UBERON:0002114_CL:0002277	duodenum type I enteroendocrine cell	2
+UBERON:0002114_CL:0002351	duodenum endocrine progenitor cell	2
+UBERON:0002114_CL:0002453	duodenum oligodendrocyte precursor cell	4
+UBERON:0002114_CL:0002504	duodenum enteric smooth muscle cell	4
+UBERON:0002114_CL:0002543	duodenum vein endothelial cell	4
+UBERON:0002114_CL:0002607	duodenum migratory enteric neural crest cell	4
+UBERON:0002114_CL:0008015	duodenum inhibitory motor neuron	4
+UBERON:0002114_CL:0009010	duodenum transit amplifying cell	4
+UBERON:0002114_CL:0011026	duodenum progenitor cell	4
+UBERON:0002114_CL:0011108	duodenum colonocyte	2
+UBERON:0002114_CL:0019031	duodenum intestine goblet cell	4
+UBERON:0002114_CL:1000347	duodenum enterocyte	4
+UBERON:0002114_CL:1000413	duodenum endothelial cell of artery	2
+UBERON:0002115_CL:0000066	jejunum epithelial cell	2
+UBERON:0002115_CL:0000125	jejunum glial cell	2
+UBERON:0002115_CL:0000499	jejunum stromal cell	2
+UBERON:0002115_CL:0000798	jejunum gamma-delta T cell	2
+UBERON:0002115_CL:0000906	jejunum activated CD8-positive, alpha-beta T cell	2
+UBERON:0002115_CL:0002138	jejunum endothelial cell of lymphatic vessel	2
+UBERON:0002115_CL:0002543	jejunum vein endothelial cell	2
+UBERON:0002115_CL:0009010	jejunum transit amplifying cell	2
+UBERON:0002115_CL:1000347	jejunum enterocyte	2
+UBERON:0002115_CL:1000413	jejunum endothelial cell of artery	2
+UBERON:0002116_CL:0000031	ileum neuroblast	4
+UBERON:0002116_CL:0000034	ileum stem cell	4
+UBERON:0002116_CL:0000066	ileum epithelial cell	4
+UBERON:0002116_CL:0000077	ileum mesothelial cell	4
+UBERON:0002116_CL:0000084	ileum T cell	4
+UBERON:0002116_CL:0000097	ileum mast cell	2
+UBERON:0002116_CL:0000099	ileum interneuron	2
+UBERON:0002116_CL:0000100	ileum motor neuron	4
+UBERON:0002116_CL:0000125	ileum glial cell	4
+UBERON:0002116_CL:0000164	ileum enteroendocrine cell	4
+UBERON:0002116_CL:0000186	ileum myofibroblast cell	4
+UBERON:0002116_CL:0000222	ileum mesodermal cell	4
+UBERON:0002116_CL:0000232	ileum erythrocyte	4
+UBERON:0002116_CL:0000235	ileum macrophage	4
+UBERON:0002116_CL:0000236	ileum B cell	2
+UBERON:0002116_CL:0000432	ileum reticular cell	2
+UBERON:0002116_CL:0000442	ileum follicular dendritic cell	2
+UBERON:0002116_CL:0000499	ileum stromal cell	4
+UBERON:0002116_CL:0000531	ileum primary sensory neuron	4
+UBERON:0002116_CL:0000576	ileum monocyte	4
+UBERON:0002116_CL:0000577	ileum type EC enteroendocrine cell	4
+UBERON:0002116_CL:0000623	ileum natural killer cell	4
+UBERON:0002116_CL:0000624	ileum CD4-positive, alpha-beta T cell	4
+UBERON:0002116_CL:0000625	ileum CD8-positive, alpha-beta T cell	4
+UBERON:0002116_CL:0000669	ileum pericyte	4
+UBERON:0002116_CL:0000682	ileum M cell of gut	4
+UBERON:0002116_CL:0000784	ileum plasmacytoid dendritic cell	2
+UBERON:0002116_CL:0000786	ileum plasma cell	2
+UBERON:0002116_CL:0000787	ileum memory B cell	4
+UBERON:0002116_CL:0000788	ileum naive B cell	4
+UBERON:0002116_CL:0000798	ileum gamma-delta T cell	4
+UBERON:0002116_CL:0000814	ileum mature NK T cell	4
+UBERON:0002116_CL:0000815	ileum regulatory T cell	4
+UBERON:0002116_CL:0000816	ileum immature B cell	2
+UBERON:0002116_CL:0000826	ileum pro-B cell	4
+UBERON:0002116_CL:0000844	ileum germinal center B cell	2
+UBERON:0002116_CL:0000863	ileum inflammatory macrophage	2
+UBERON:0002116_CL:0000896	ileum activated CD4-positive, alpha-beta T cell	4
+UBERON:0002116_CL:0000899	ileum T-helper 17 cell	2
+UBERON:0002116_CL:0000906	ileum activated CD8-positive, alpha-beta T cell	4
+UBERON:0002116_CL:0000909	ileum CD8-positive, alpha-beta memory T cell	2
+UBERON:0002116_CL:0000985	ileum IgG plasma cell	4
+UBERON:0002116_CL:0000986	ileum IgM plasma cell	2
+UBERON:0002116_CL:0000987	ileum IgA plasma cell	4
+UBERON:0002116_CL:0000990	ileum conventional dendritic cell	4
+UBERON:0002116_CL:0001071	ileum group 3 innate lymphoid cell	2
+UBERON:0002116_CL:0001074	ileum CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor	2
+UBERON:0002116_CL:0001079	ileum NKp44-positive group 3 innate lymphoid cell	4
+UBERON:0002116_CL:0001080	ileum NKp44-negative group 3 innate lymphoid cell	4
+UBERON:0002116_CL:0002038	ileum T follicular helper cell	2
+UBERON:0002116_CL:0002088	ileum interstitial cell of Cajal	4
+UBERON:0002116_CL:0002138	ileum endothelial cell of lymphatic vessel	4
+UBERON:0002116_CL:0002144	ileum capillary endothelial cell	4
+UBERON:0002116_CL:0002277	ileum type I enteroendocrine cell	2
+UBERON:0002116_CL:0002351	ileum endocrine progenitor cell	2
+UBERON:0002116_CL:0002453	ileum oligodendrocyte precursor cell	4
+UBERON:0002116_CL:0002504	ileum enteric smooth muscle cell	4
+UBERON:0002116_CL:0002543	ileum vein endothelial cell	4
+UBERON:0002116_CL:0002607	ileum migratory enteric neural crest cell	4
+UBERON:0002116_CL:0008015	ileum inhibitory motor neuron	4
+UBERON:0002116_CL:0009010	ileum transit amplifying cell	4
+UBERON:0002116_CL:0011026	ileum progenitor cell	4
+UBERON:0002116_CL:0019031	ileum intestine goblet cell	4
+UBERON:0002116_CL:0019032	ileum intestinal tuft cell	4
+UBERON:0002116_CL:1000347	ileum enterocyte	4
+UBERON:0002116_CL:1000413	ileum endothelial cell of artery	4
+UBERON:0002185_CL:0000064	bronchus ciliated cell	4
+UBERON:0002185_CL:0000071	bronchus blood vessel endothelial cell	2
+UBERON:0002185_CL:0000097	bronchus mast cell	4
+UBERON:0002185_CL:0000138	bronchus chondrocyte	2
+UBERON:0002185_CL:0000158	bronchus club cell	2
+UBERON:0002185_CL:0000160	bronchus goblet cell	4
+UBERON:0002185_CL:0000185	bronchus myoepithelial cell	2
+UBERON:0002185_CL:0000451	bronchus dendritic cell	2
+UBERON:0002185_CL:0000576	bronchus monocyte	2
+UBERON:0002185_CL:0000583	bronchus alveolar macrophage	2
+UBERON:0002185_CL:0000623	bronchus natural killer cell	2
+UBERON:0002185_CL:0000646	bronchus basal cell	4
+UBERON:0002185_CL:0000784	bronchus plasmacytoid dendritic cell	2
+UBERON:0002185_CL:0000787	bronchus memory B cell	2
+UBERON:0002185_CL:0000788	bronchus naive B cell	2
+UBERON:0002185_CL:0000798	bronchus gamma-delta T cell	2
+UBERON:0002185_CL:0000815	bronchus regulatory T cell	4
+UBERON:0002185_CL:0000895	bronchus naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0002185_CL:0000913	bronchus effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0002185_CL:0000940	bronchus mucosal invariant T cell	2
+UBERON:0002185_CL:0000985	bronchus IgG plasma cell	2
+UBERON:0002185_CL:0000987	bronchus IgA plasma cell	4
+UBERON:0002185_CL:0000990	bronchus conventional dendritic cell	2
+UBERON:0002185_CL:0001044	bronchus effector CD4-positive, alpha-beta T cell	4
+UBERON:0002185_CL:0001054	bronchus CD14-positive monocyte	2
+UBERON:0002185_CL:0001065	bronchus innate lymphoid cell	2
+UBERON:0002185_CL:0002062	bronchus type I pneumocyte	2
+UBERON:0002185_CL:0002063	bronchus type II pneumocyte	2
+UBERON:0002185_CL:0002138	bronchus endothelial cell of lymphatic vessel	2
+UBERON:0002185_CL:0002503	bronchus adventitial cell	4
+UBERON:0002185_CL:0002543	bronchus vein endothelial cell	2
+UBERON:0002185_CL:0002553	bronchus fibroblast	4
+UBERON:0002185_CL:0002591	bronchus smooth muscle cell of the pulmonary artery	2
+UBERON:0002185_CL:0009089	bronchus pericyte	2
+UBERON:0002185_CL:1000272	bronchus secretory cell	2
+UBERON:0002185_CL:1001568	bronchus pulmonary artery endothelial cell	2
+UBERON:0002185_CL:1001603	bronchus macrophage	4
+UBERON:0002185_CL:2000093	bronchus fibroblast of lung	4
+UBERON:0002185_CL:4033005	serous secreting cell of bronchus submucosal gland	2
+UBERON:0002185_CL:4033024	bronchus airway submucosal gland duct basal cell	4
+UBERON:0002185_CL:4033026	bronchus perichondrial fibroblast	2
+UBERON:0002185_CL:4033038	bronchus resident memory CD4-positive, alpha-beta T cell	2
+UBERON:0002185_CL:4033039	bronchus resident memory CD8-positive, alpha-beta T cell	4
+UBERON:0002185_CL:4033042	bronchus metallothionein-positive alveolar macrophage	2
+UBERON:0002185_CL:4033043	bronchus interstitial macrophage	2
+UBERON:0002185_CL:4033048	bronchus respiratory suprabasal cell	4
+UBERON:0002190_CL:0000084	subcutaneous adipose tissue T cell	2
+UBERON:0002190_CL:0000097	subcutaneous adipose tissue mast cell	2
+UBERON:0002190_CL:0000115	subcutaneous adipose tissue endothelial cell	2
+UBERON:0002190_CL:0000235	subcutaneous adipose tissue macrophage	2
+UBERON:0002190_CL:0000236	subcutaneous adipose tissue B cell	2
+UBERON:0002190_CL:0000451	subcutaneous adipose tissue dendritic cell	2
+UBERON:0002190_CL:0002138	subcutaneous adipose tissue endothelial cell of lymphatic vessel	2
+UBERON:0002190_CL:0002521	subcutaneous adipose tissue subcutaneous adipocyte	2
+UBERON:0002190_CL:0002570	subcutaneous adipose tissue mesenchymal stem cell	2
+UBERON:0002190_CL:0008034	subcutaneous adipose tissue mural cell	2
+UBERON:0002317_CL:0000127	white matter of cerebellum astrocyte	2
+UBERON:0002317_CL:0000128	white matter of cerebellum oligodendrocyte	2
+UBERON:0002317_CL:0000129	white matter of cerebellum microglial cell	2
+UBERON:0002317_CL:0000359	white matter of cerebellum vascular associated smooth muscle cell	2
+UBERON:0002317_CL:0000617	white matter of cerebellum GABAergic neuron	2
+UBERON:0002317_CL:0000679	white matter of cerebellum glutamatergic neuron	2
+UBERON:0002317_CL:0000738	white matter of cerebellum leukocyte	2
+UBERON:0002317_CL:0000878	white matter of cerebellum central nervous system macrophage	2
+UBERON:0002317_CL:0001031	white matter of cerebellum cerebellar granule cell	2
+UBERON:0002317_CL:0002144	white matter of cerebellum capillary endothelial cell	2
+UBERON:0002317_CL:0002453	white matter of cerebellum oligodendrocyte precursor cell	2
+UBERON:0002317_CL:0008034	white matter of cerebellum mural cell	2
+UBERON:0002317_CL:1000413	white matter of cerebellum endothelial cell of artery	2
+UBERON:0002317_CL:4023059	white matter of cerebellum differentiation-committed oligodendrocyte precursor	2
+UBERON:0002351_CL:0000057	sinoatrial node fibroblast	2
+UBERON:0002351_CL:0000097	sinoatrial node mast cell	2
+UBERON:0002351_CL:0000125	sinoatrial node glial cell	2
+UBERON:0002351_CL:0000136	sinoatrial node adipocyte	2
+UBERON:0002351_CL:0000192	sinoatrial node smooth muscle cell	2
+UBERON:0002351_CL:0000235	sinoatrial node macrophage	2
+UBERON:0002351_CL:0000236	sinoatrial node B cell	2
+UBERON:0002351_CL:0000625	sinoatrial node CD8-positive, alpha-beta T cell	2
+UBERON:0002351_CL:0000669	sinoatrial node pericyte	2
+UBERON:0002351_CL:0000782	sinoatrial node myeloid dendritic cell	2
+UBERON:0002351_CL:0000895	sinoatrial node naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0002351_CL:0000896	sinoatrial node activated CD4-positive, alpha-beta T cell	2
+UBERON:0002351_CL:0000913	sinoatrial node effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0002351_CL:0000938	sinoatrial node CD16-negative, CD56-bright natural killer cell	2
+UBERON:0002351_CL:0000939	sinoatrial node CD16-positive, CD56-dim natural killer cell	2
+UBERON:0002351_CL:0000940	sinoatrial node mucosal invariant T cell	2
+UBERON:0002351_CL:0001054	sinoatrial node CD14-positive monocyte	2
+UBERON:0002351_CL:0001062	sinoatrial node effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0002351_CL:0002129	sinoatrial node regular atrial cardiac myocyte	2
+UBERON:0002351_CL:0002138	sinoatrial node endothelial cell of lymphatic vessel	2
+UBERON:0002351_CL:0002144	sinoatrial node capillary endothelial cell	2
+UBERON:0002351_CL:0002350	sinoatrial node endocardial cell	2
+UBERON:0002351_CL:0002397	sinoatrial node CD14-positive, CD16-positive monocyte	2
+UBERON:0002351_CL:0002543	sinoatrial node vein endothelial cell	2
+UBERON:0002351_CL:0010008	sinoatrial node cardiac endothelial cell	2
+UBERON:0002351_CL:1000413	sinoatrial node endothelial cell of artery	2
+UBERON:0002351_CL:1000477	sinoatrial node cardiac pacemaker cell	2
+UBERON:0002351_NTR:0008000	sinoatrial node activated fibroblast	2
+UBERON:0002352_CL:0000057	atrioventricular node fibroblast	2
+UBERON:0002352_CL:0000125	atrioventricular node glial cell	2
+UBERON:0002352_CL:0000136	atrioventricular node adipocyte	2
+UBERON:0002352_CL:0000192	atrioventricular node smooth muscle cell	2
+UBERON:0002352_CL:0000235	atrioventricular node macrophage	2
+UBERON:0002352_CL:0000236	atrioventricular node B cell	2
+UBERON:0002352_CL:0000625	atrioventricular node CD8-positive, alpha-beta T cell	2
+UBERON:0002352_CL:0000669	atrioventricular node pericyte	2
+UBERON:0002352_CL:0000782	atrioventricular node myeloid dendritic cell	2
+UBERON:0002352_CL:0000786	atrioventricular node plasma cell	2
+UBERON:0002352_CL:0000895	atrioventricular node naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0002352_CL:0000896	atrioventricular node activated CD4-positive, alpha-beta T cell	2
+UBERON:0002352_CL:0000913	atrioventricular node effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0002352_CL:0000938	atrioventricular node CD16-negative, CD56-bright natural killer cell	2
+UBERON:0002352_CL:0000939	atrioventricular node CD16-positive, CD56-dim natural killer cell	2
+UBERON:0002352_CL:0001054	atrioventricular node CD14-positive monocyte	2
+UBERON:0002352_CL:0001062	atrioventricular node effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0002352_CL:0002129	atrioventricular node regular atrial cardiac myocyte	2
+UBERON:0002352_CL:0002131	atrioventricular node regular ventricular cardiac myocyte	2
+UBERON:0002352_CL:0002138	atrioventricular node endothelial cell of lymphatic vessel	2
+UBERON:0002352_CL:0002144	atrioventricular node capillary endothelial cell	2
+UBERON:0002352_CL:0002350	atrioventricular node endocardial cell	2
+UBERON:0002352_CL:0002397	atrioventricular node CD14-positive, CD16-positive monocyte	2
+UBERON:0002352_CL:0002543	atrioventricular node vein endothelial cell	2
+UBERON:0002352_CL:0010008	atrioventricular node cardiac endothelial cell	2
+UBERON:0002352_CL:1000410	atrioventricular node myocyte	2
+UBERON:0002352_CL:1000413	atrioventricular node endothelial cell of artery	2
+UBERON:0002352_NTR:0008000	atrioventricular node activated fibroblast	2
+UBERON:0002352_NTR:0008001	atrioventricular node stressed ventricular cardiac myocyte	2
+UBERON:0002367_CL:0000084	prostate gland T cell	2
+UBERON:0002367_CL:0000165	prostate gland neuroendocrine cell	2
+UBERON:0002367_CL:0000183	prostate gland contractile cell	2
+UBERON:0002367_CL:0000235	prostate gland macrophage	2
+UBERON:0002367_CL:0000775	prostate gland neutrophil	2
+UBERON:0002367_CL:0002138	prostate gland endothelial cell of lymphatic vessel	2
+UBERON:0002367_CL:0002139	prostate gland endothelial cell of vascular tree	2
+UBERON:0002367_CL:0002231	prostate gland epithelial cell	2
+UBERON:0002367_CL:0002236	prostate gland basal epithelial cell of prostatic duct	2
+UBERON:0002367_CL:0002340	prostate gland luminal cell of prostate epithelium	2
+UBERON:0002367_CL:0002573	prostate gland Schwann cell	2
+UBERON:0002367_CL:0002620	prostate gland fibroblast	2
+UBERON:0002367_CL:1000487	prostate gland smooth muscle cell	2
+UBERON:0002369_CL:0000084	adrenal gland T cell	2
+UBERON:0002369_CL:0000115	adrenal gland endothelial cell	2
+UBERON:0002369_CL:0000182	adrenal gland hepatocyte	2
+UBERON:0002369_CL:0000235	adrenal gland macrophage	4
+UBERON:0002369_CL:0000336	adrenal gland adrenal medulla chromaffin cell	2
+UBERON:0002369_CL:0000359	adrenal gland vascular associated smooth muscle cell	2
+UBERON:0002369_CL:0000499	adrenal gland stromal cell	2
+UBERON:0002369_CL:0000738	adrenal gland leukocyte	2
+UBERON:0002369_CL:0002097	adrenal gland cortical cell	4
+UBERON:0002369_CL:0002099	adrenal gland type I cell of adrenal cortex	2
+UBERON:0002369_CL:0002136	adrenal gland type II cell of adrenal cortex	2
+UBERON:0002369_CL:0002137	adrenal gland type III cell of adrenal cortex	2
+UBERON:0002369_CL:0002138	adrenal gland endothelial cell of lymphatic vessel	2
+UBERON:0002369_CL:0002573	adrenal gland Schwann cell	2
+UBERON:0002369_CL:0008019	adrenal gland mesenchymal cell	2
+UBERON:0002369_CL:0011012	adrenal gland neural crest cell	2
+UBERON:0002369_CL:2000008	adrenal gland microvascular endothelial cell	2
+UBERON:0002370_CL:0000057	thymus fibroblast	4
+UBERON:0002370_CL:0000067	thymus ciliated epithelial cell	2
+UBERON:0002370_CL:0000077	thymus mesothelial cell	2
+UBERON:0002370_CL:0000084	thymus T cell	4
+UBERON:0002370_CL:0000097	thymus mast cell	4
+UBERON:0002370_CL:0000115	thymus endothelial cell	2
+UBERON:0002370_CL:0000192	thymus smooth muscle cell	4
+UBERON:0002370_CL:0000232	thymus erythrocyte	2
+UBERON:0002370_CL:0000235	thymus macrophage	4
+UBERON:0002370_CL:0000236	thymus B cell	4
+UBERON:0002370_CL:0000359	thymus vascular associated smooth muscle cell	2
+UBERON:0002370_CL:0000451	thymus dendritic cell	2
+UBERON:0002370_CL:0000557	thymus granulocyte monocyte progenitor cell	2
+UBERON:0002370_CL:0000576	thymus monocyte	4
+UBERON:0002370_CL:0000623	thymus natural killer cell	4
+UBERON:0002370_CL:0000624	thymus CD4-positive, alpha-beta T cell	4
+UBERON:0002370_CL:0000625	thymus CD8-positive, alpha-beta T cell	4
+UBERON:0002370_CL:0000669	thymus pericyte	4
+UBERON:0002370_CL:0000784	thymus plasmacytoid dendritic cell	4
+UBERON:0002370_CL:0000786	thymus plasma cell	2
+UBERON:0002370_CL:0000787	thymus memory B cell	4
+UBERON:0002370_CL:0000788	thymus naive B cell	4
+UBERON:0002370_CL:0000790	thymus immature alpha-beta T cell	6
+UBERON:0002370_CL:0000795	thymus CD8-positive, alpha-beta regulatory T cell	4
+UBERON:0002370_CL:0000798	thymus gamma-delta T cell	4
+UBERON:0002370_CL:0000809	thymus double-positive, alpha-beta thymocyte	4
+UBERON:0002370_CL:0000815	thymus regulatory T cell	4
+UBERON:0002370_CL:0000826	thymus pro-B cell	2
+UBERON:0002370_CL:0000866	thymus thymic macrophage	2
+UBERON:0002370_CL:0000909	thymus CD8-positive, alpha-beta memory T cell	2
+UBERON:0002370_CL:0000954	thymus small pre-B-II cell	4
+UBERON:0002370_CL:0000990	thymus conventional dendritic cell	4
+UBERON:0002370_CL:0002048	thymus late pro-B cell	2
+UBERON:0002370_CL:0002138	thymus endothelial cell of lymphatic vessel	4
+UBERON:0002370_CL:0002144	thymus capillary endothelial cell	4
+UBERON:0002370_CL:0002193	thymus myelocyte	2
+UBERON:0002370_CL:0002364	thymus cortical thymic epithelial cell	6
+UBERON:0002370_CL:0002365	thymus medullary thymic epithelial cell	2
+UBERON:0002370_CL:0002425	thymus early T lineage precursor	2
+UBERON:0002370_CL:0002489	thymus double negative thymocyte	4
+UBERON:0002370_CL:0002543	thymus vein endothelial cell	4
+UBERON:0002370_CL:0002573	thymus Schwann cell	2
+UBERON:0002370_CL:0009070	thymus corticomedullary thymic epithelial cell	4
+UBERON:0002370_CL:0009071	thymus medullary thymic epithelial cell type 1	6
+UBERON:0002370_CL:0009072	thymus medullary thymic epithelial cell type 2	6
+UBERON:0002370_CL:0009073	thymus medullary thymic epithelial cell type 3	4
+UBERON:0002370_CL:0009075	thymus myo-medullary thymic epithelial cell	4
+UBERON:0002370_CL:0009076	thymus neuro-medullary thymic epithelial cell	6
+UBERON:0002370_CL:0009078	thymus thymic fibroblast type 1	4
+UBERON:0002370_CL:0009079	thymus thymic fibroblast type 2	4
+UBERON:0002370_CL:1000413	thymus endothelial cell of artery	4
+UBERON:0002370_CL:4030001	thymus stromal cell	2
+UBERON:0002371_CL:0000037	bone marrow hematopoietic stem cell	2
+UBERON:0002371_CL:0000050	bone marrow megakaryocyte-erythroid progenitor cell	2
+UBERON:0002371_CL:0000547	bone marrow proerythroblast	2
+UBERON:0002371_CL:0000552	bone marrow orthochromatic erythroblast	2
+UBERON:0002371_CL:0000557	bone marrow granulocyte monocyte progenitor cell	2
+UBERON:0002371_CL:0000623	bone marrow natural killer cell	2
+UBERON:0002371_CL:0000765	bone marrow erythroblast	2
+UBERON:0002371_CL:0000784	bone marrow plasmacytoid dendritic cell	2
+UBERON:0002371_CL:0000786	bone marrow plasma cell	2
+UBERON:0002371_CL:0000788	bone marrow naive B cell	2
+UBERON:0002371_CL:0000818	bone marrow transitional stage B cell	2
+UBERON:0002371_CL:0000819	bone marrow B-1 B cell	2
+UBERON:0002371_CL:0000838	bone marrow lymphoid lineage restricted progenitor cell	2
+UBERON:0002371_CL:0000895	bone marrow naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0002371_CL:0000896	bone marrow activated CD4-positive, alpha-beta T cell	2
+UBERON:0002371_CL:0000900	bone marrow naive thymus-derived CD8-positive, alpha-beta T cell	2
+UBERON:0002371_CL:0000906	bone marrow activated CD8-positive, alpha-beta T cell	2
+UBERON:0002371_CL:0000990	bone marrow conventional dendritic cell	2
+UBERON:0002371_CL:0001054	bone marrow CD14-positive monocyte	2
+UBERON:0002371_CL:0001065	bone marrow innate lymphoid cell	2
+UBERON:0002371_CL:0002396	bone marrow CD14-low, CD16-positive monocyte	2
+UBERON:0002385_CL:0000056	muscle tissue myoblast	2
+UBERON:0002385_CL:0000115	muscle tissue endothelial cell	2
+UBERON:0002385_CL:0000187	muscle tissue muscle cell	2
+UBERON:0002385_CL:0000192	muscle tissue smooth muscle cell	2
+UBERON:0002385_CL:0000235	muscle tissue macrophage	2
+UBERON:0002385_CL:0000312	muscle tissue keratinocyte	2
+UBERON:0002385_CL:0000388	muscle tissue tendon cell	2
+UBERON:0002385_CL:0000669	muscle tissue pericyte	2
+UBERON:0002385_CL:0000680	muscle tissue muscle precursor cell	2
+UBERON:0002385_CL:1001609	muscle tissue muscle fibroblast	2
+UBERON:0002394_CL:0000071	bile duct blood vessel endothelial cell	2
+UBERON:0002394_CL:0000084	bile duct T cell	2
+UBERON:0002394_CL:0000097	bile duct mast cell	2
+UBERON:0002394_CL:0000136	bile duct adipocyte	2
+UBERON:0002394_CL:0000182	bile duct hepatocyte	2
+UBERON:0002394_CL:0000235	bile duct macrophage	2
+UBERON:0002394_CL:0000359	bile duct vascular associated smooth muscle cell	2
+UBERON:0002394_CL:0000576	bile duct monocyte	2
+UBERON:0002394_CL:0002138	bile duct endothelial cell of lymphatic vessel	2
+UBERON:0002394_CL:0009100	bile duct hepatic portal fibroblast	2
+UBERON:0002394_CL:1000488	bile duct cholangiocyte	2
+UBERON:0002394_CL:2000032	bile duct peripheral nervous system neuron	2
+UBERON:0002450_CL:0000066	decidua epithelial cell	4
+UBERON:0002450_CL:0000084	decidua T cell	4
+UBERON:0002450_CL:0000094	decidua granulocyte	2
+UBERON:0002450_CL:0000235	decidua macrophage	4
+UBERON:0002450_CL:0000236	decidua B cell	2
+UBERON:0002450_CL:0000451	decidua dendritic cell	4
+UBERON:0002450_CL:0000499	decidua stromal cell	4
+UBERON:0002450_CL:0000525	decidua syncytiotrophoblast cell	2
+UBERON:0002450_CL:0000623	decidua natural killer cell	4
+UBERON:0002450_CL:0000815	decidua regulatory T cell	4
+UBERON:0002450_CL:0001078	decidua group 3 innate lymphoid cell	4
+UBERON:0002450_CL:0002138	decidua endothelial cell of lymphatic vessel	4
+UBERON:0002450_CL:0002343	decidua decidual natural killer cell	4
+UBERON:0002450_CL:0002601	decidua uterine smooth muscle cell	2
+UBERON:0002450_CL:0008036	decidua extravillous trophoblast	4
+UBERON:0002450_CL:0009092	decidua endothelial cell of placenta	4
+UBERON:0002450_CL:0009095	decidua endothelial cell of uterus	4
+UBERON:0002450_CL:2000042	decidua embryonic fibroblast	2
+UBERON:0002450_CL:2000060	decidua placental villous trophoblast	2
+UBERON:0002450_CL:3000001	decidua Hofbauer cell	4
+UBERON:0002509_CL:0000235	mesenteric lymph node macrophage	2
+UBERON:0002509_CL:0000492	mesenteric lymph node CD4-positive helper T cell	2
+UBERON:0002509_CL:0000542	mesenteric lymph node lymphocyte	2
+UBERON:0002509_CL:0000787	mesenteric lymph node memory B cell	2
+UBERON:0002509_CL:0000788	mesenteric lymph node naive B cell	2
+UBERON:0002509_CL:0000789	mesenteric lymph node alpha-beta T cell	2
+UBERON:0002509_CL:0000798	mesenteric lymph node gamma-delta T cell	2
+UBERON:0002509_CL:0000815	mesenteric lymph node regulatory T cell	2
+UBERON:0002509_CL:0000844	mesenteric lymph node germinal center B cell	2
+UBERON:0002509_CL:0000895	mesenteric lymph node naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0002509_CL:0000900	mesenteric lymph node naive thymus-derived CD8-positive, alpha-beta T cell	2
+UBERON:0002509_CL:0000905	mesenteric lymph node effector memory CD4-positive, alpha-beta T cell	2
+UBERON:0002509_CL:0000909	mesenteric lymph node CD8-positive, alpha-beta memory T cell	2
+UBERON:0002509_CL:0000938	mesenteric lymph node CD16-negative, CD56-bright natural killer cell	2
+UBERON:0002509_CL:0000939	mesenteric lymph node CD16-positive, CD56-dim natural killer cell	2
+UBERON:0002509_CL:0000940	mesenteric lymph node mucosal invariant T cell	2
+UBERON:0002509_CL:0000990	mesenteric lymph node conventional dendritic cell	2
+UBERON:0002509_CL:0001062	mesenteric lymph node effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0002509_CL:0001071	mesenteric lymph node group 3 innate lymphoid cell	2
+UBERON:0002509_CL:0001203	mesenteric lymph node CD8-positive, alpha-beta memory T cell, CD45RO-positive	2
+UBERON:0002509_CL:0002038	mesenteric lymph node T follicular helper cell	2
+UBERON:0002771_CL:0000128	middle temporal gyrus oligodendrocyte	2
+UBERON:0002771_CL:0000129	middle temporal gyrus microglial cell	2
+UBERON:0002771_CL:0002453	middle temporal gyrus oligodendrocyte precursor cell	2
+UBERON:0002771_CL:0002605	middle temporal gyrus astrocyte of the cerebral cortex	2
+UBERON:0002771_CL:1001602	middle temporal gyrus cerebral cortex endothelial cell	2
+UBERON:0002771_CL:4023011	middle temporal gyrus lamp5 GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023012	middle temporal gyrus near-projecting glutamatergic cortical neuron	2
+UBERON:0002771_CL:4023013	middle temporal gyrus corticothalamic-projecting glutamatergic cortical neuron	2
+UBERON:0002771_CL:4023015	middle temporal gyrus sncg GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023016	middle temporal gyrus vip GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023017	middle temporal gyrus sst GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023018	middle temporal gyrus pvalb GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023036	middle temporal gyrus chandelier pvalb GABAergic cortical interneuron	2
+UBERON:0002771_CL:4023038	middle temporal gyrus L6b glutamatergic cortical neuron	2
+UBERON:0002771_CL:4023041	middle temporal gyrus L5 extratelencephalic projecting glutamatergic cortical neuron	2
+UBERON:0002771_CL:4023051	middle temporal gyrus vascular leptomeningeal cell	2
+UBERON:0002771_CL:4023064	middle temporal gyrus caudal ganglionic eminence derived interneuron	2
+UBERON:0002771_CL:4023121	middle temporal gyrus sst chodl GABAergic cortical interneuron	2
+UBERON:0002771_CL:4030059	middle temporal gyrus L2/3 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0002771_CL:4030063	middle temporal gyrus L4 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0002771_CL:4030064	middle temporal gyrus L5 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0002771_CL:4030065	middle temporal gyrus L6 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0002771_CL:4030068	middle temporal gyrus L6 intratelencephalic projecting Car3 glutamatergic neuron	2
+UBERON:0002771_CL:4042013	middle temporal gyrus Lamp5 Lhx6 neuron	2
+UBERON:0002822_CL:0000127	macula lutea proper astrocyte	2
+UBERON:0002822_CL:0000129	macula lutea proper microglial cell	2
+UBERON:0002822_CL:0000561	macula lutea proper amacrine cell	2
+UBERON:0002822_CL:0000573	macula lutea proper retinal cone cell	2
+UBERON:0002822_CL:0000604	macula lutea proper retinal rod cell	2
+UBERON:0002822_CL:0000636	macula lutea proper Mueller cell	2
+UBERON:0002822_CL:0000740	macula lutea proper retinal ganglion cell	2
+UBERON:0002822_CL:0000748	macula lutea proper retinal bipolar neuron	2
+UBERON:0002822_CL:0000751	macula lutea proper rod bipolar cell	2
+UBERON:0002822_CL:0003050	macula lutea proper S cone cell	2
+UBERON:0002822_CL:0004217	macula lutea proper H1 horizontal cell	2
+UBERON:0002822_CL:0004218	macula lutea proper H2 horizontal cell	2
+UBERON:0002822_CL:0004232	macula lutea proper starburst amacrine cell	2
+UBERON:0002822_CL:4030027	macula lutea proper GABAergic amacrine cell	2
+UBERON:0002822_CL:4030028	macula lutea proper glycinergic amacrine cell	2
+UBERON:0002822_CL:4033027	macula lutea proper diffuse bipolar 1 cell	2
+UBERON:0002822_CL:4033028	macula lutea proper diffuse bipolar 2 cell	2
+UBERON:0002822_CL:4033029	macula lutea proper diffuse bipolar 3a cell	2
+UBERON:0002822_CL:4033030	macula lutea proper diffuse bipolar 3b cell	2
+UBERON:0002822_CL:4033031	macula lutea proper diffuse bipolar 4 cell	2
+UBERON:0002822_CL:4033032	macula lutea proper diffuse bipolar 6 cell	2
+UBERON:0002822_CL:4033033	macula lutea proper flat midget bipolar cell	2
+UBERON:0002822_CL:4033034	macula lutea proper invaginating midget bipolar cell	2
+UBERON:0002822_CL:4033035	macula lutea proper giant bipolar cell	2
+UBERON:0002822_CL:4033036	macula lutea proper OFFx cell	2
+UBERON:0002822_CL:4033046	macula lutea proper ON midget ganglion cell	2
+UBERON:0002822_CL:4033047	macula lutea proper OFF midget ganglion cell	2
+UBERON:0003126_CL:0000064	trachea ciliated cell	4
+UBERON:0003126_CL:0000071	trachea blood vessel endothelial cell	4
+UBERON:0003126_CL:0000097	trachea mast cell	4
+UBERON:0003126_CL:0000138	trachea chondrocyte	2
+UBERON:0003126_CL:0000158	trachea club cell	4
+UBERON:0003126_CL:0000160	trachea goblet cell	4
+UBERON:0003126_CL:0000185	trachea myoepithelial cell	2
+UBERON:0003126_CL:0000186	trachea myofibroblast cell	2
+UBERON:0003126_CL:0000192	trachea smooth muscle cell	2
+UBERON:0003126_CL:0000576	trachea monocyte	4
+UBERON:0003126_CL:0000583	trachea alveolar macrophage	4
+UBERON:0003126_CL:0000623	trachea natural killer cell	4
+UBERON:0003126_CL:0000646	trachea basal cell	6
+UBERON:0003126_CL:0000784	trachea plasmacytoid dendritic cell	2
+UBERON:0003126_CL:0000787	trachea memory B cell	2
+UBERON:0003126_CL:0000798	trachea gamma-delta T cell	4
+UBERON:0003126_CL:0000895	trachea naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0003126_CL:0000913	trachea effector memory CD8-positive, alpha-beta T cell	6
+UBERON:0003126_CL:0000940	trachea mucosal invariant T cell	2
+UBERON:0003126_CL:0000985	trachea IgG plasma cell	2
+UBERON:0003126_CL:0001044	trachea effector CD4-positive, alpha-beta T cell	6
+UBERON:0003126_CL:0001054	trachea CD14-positive monocyte	4
+UBERON:0003126_CL:0002138	trachea endothelial cell of lymphatic vessel	4
+UBERON:0003126_CL:0002503	trachea adventitial cell	6
+UBERON:0003126_CL:0002543	trachea vein endothelial cell	4
+UBERON:0003126_CL:0002553	trachea fibroblast of lung	4
+UBERON:0003126_CL:0002591	trachea smooth muscle cell of the pulmonary artery	2
+UBERON:0003126_CL:0009089	trachea pericyte	6
+UBERON:0003126_CL:0019018	trachea blood vessel smooth muscle cell	2
+UBERON:0003126_CL:1000272	trachea secretory cell	4
+UBERON:0003126_CL:1000413	trachea endothelial cell of artery	2
+UBERON:0003126_CL:1001568	trachea pulmonary artery endothelial cell	2
+UBERON:0003126_CL:1001603	trachea macrophage	6
+UBERON:0003126_CL:2000093	trachea bronchus fibroblast	4
+UBERON:0003126_CL:4033005	trachea serous secreting cell of submucosal gland	4
+UBERON:0003126_CL:4033024	trachea airway submucosal gland duct basal cell	4
+UBERON:0003126_CL:4033026	trachea perichondrial fibroblast	2
+UBERON:0003126_CL:4033038	trachea resident memory CD4-positive, alpha-beta T cell	4
+UBERON:0003126_CL:4033039	trachea resident memory CD8-positive, alpha-beta T cell	6
+UBERON:0003126_CL:4033048	trachea respiratory suprabasal cell	6
+UBERON:0003889_CL:0000057	fallopian tube fibroblast	2
+UBERON:0003889_CL:0000115	fallopian tube endothelial cell	2
+UBERON:0003889_CL:0000186	fallopian tube myofibroblast cell	2
+UBERON:0003889_CL:0000192	fallopian tube smooth muscle cell	2
+UBERON:0003889_CL:0000235	fallopian tube macrophage	2
+UBERON:0003889_CL:0000542	fallopian tube lymphocyte	2
+UBERON:0003889_CL:0000669	fallopian tube pericyte	2
+UBERON:0003889_CL:0002138	fallopian tube endothelial cell of lymphatic vessel	2
+UBERON:0003889_CL:4030006	fallopian tube secretory epithelial cell	2
+UBERON:0003889_CL:4030007	fallopian tube ciliated cell	2
+UBERON:0004648_CL:0000057	esophagus muscularis mucosa fibroblast	2
+UBERON:0004648_CL:0000084	esophagus muscularis mucosa T cell	2
+UBERON:0004648_CL:0000097	esophagus muscularis mucosa mast cell	2
+UBERON:0004648_CL:0000136	esophagus muscularis mucosa adipocyte	2
+UBERON:0004648_CL:0000183	esophagus muscularis mucosa contractile cell	2
+UBERON:0004648_CL:0000192	esophagus muscularis mucosa smooth muscle cell	2
+UBERON:0004648_CL:0000235	esophagus muscularis mucosa macrophage	2
+UBERON:0004648_CL:0000451	esophagus muscularis mucosa dendritic cell	2
+UBERON:0004648_CL:0002088	esophagus muscularis mucosa interstitial cell of Cajal	2
+UBERON:0004648_CL:0002138	esophagus muscularis mucosa endothelial cell of lymphatic vessel	2
+UBERON:0004648_CL:0002139	esophagus muscularis mucosa endothelial cell of vascular tree	2
+UBERON:0004648_CL:0002504	esophagus muscularis mucosa enteric smooth muscle cell	2
+UBERON:0004648_CL:0002573	esophagus muscularis mucosa Schwann cell	2
+UBERON:0005343_CL:0000129	cortical plate microglial cell	2
+UBERON:0005343_CL:0000498	cortical plate inhibitory interneuron	2
+UBERON:0005343_CL:0000679	cortical plate glutamatergic neuron	2
+UBERON:0005343_CL:0000681	cortical plate radial glial cell	2
+UBERON:0005343_CL:0002453	cortical plate oligodendrocyte precursor cell	2
+UBERON:0005343_CL:0011020	cortical plate neural progenitor cell	2
+UBERON:0007644_CL:0000097	thoracic lymph node mast cell	2
+UBERON:0007644_CL:0000235	thoracic lymph node macrophage	2
+UBERON:0007644_CL:0000492	thoracic lymph node CD4-positive helper T cell	4
+UBERON:0007644_CL:0000542	thoracic lymph node lymphocyte	4
+UBERON:0007644_CL:0000583	thoracic lymph node alveolar macrophage	2
+UBERON:0007644_CL:0000784	thoracic lymph node plasmacytoid dendritic cell	2
+UBERON:0007644_CL:0000786	thoracic lymph node plasma cell	4
+UBERON:0007644_CL:0000787	thoracic lymph node memory B cell	4
+UBERON:0007644_CL:0000788	thoracic lymph node naive B cell	4
+UBERON:0007644_CL:0000789	thoracic lymph node alpha-beta T cell	4
+UBERON:0007644_CL:0000798	thoracic lymph node gamma-delta T cell	4
+UBERON:0007644_CL:0000815	thoracic lymph node regulatory T cell	4
+UBERON:0007644_CL:0000844	thoracic lymph node germinal center B cell	2
+UBERON:0007644_CL:0000860	thoracic lymph node classical monocyte	2
+UBERON:0007644_CL:0000895	thoracic lymph node naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0007644_CL:0000900	thoracic lymph node naive thymus-derived CD8-positive, alpha-beta T cell	4
+UBERON:0007644_CL:0000905	thoracic lymph node effector memory CD4-positive, alpha-beta T cell	4
+UBERON:0007644_CL:0000909	thoracic lymph node CD8-positive, alpha-beta memory T cell	2
+UBERON:0007644_CL:0000938	thoracic lymph node CD16-negative, CD56-bright natural killer cell	4
+UBERON:0007644_CL:0000940	thoracic lymph node mucosal invariant T cell	4
+UBERON:0007644_CL:0000980	thoracic lymph node plasmablast	4
+UBERON:0007644_CL:0000990	thoracic lymph node conventional dendritic cell	2
+UBERON:0007644_CL:0001056	thoracic lymph node dendritic cell	2
+UBERON:0007644_CL:0001062	thoracic lymph node effector memory CD8-positive, alpha-beta T cell, terminally differentiated	2
+UBERON:0007644_CL:0001071	thoracic lymph node group 3 innate lymphoid cell	4
+UBERON:0007644_CL:0001203	thoracic lymph node CD8-positive, alpha-beta memory T cell, CD45RO-positive	4
+UBERON:0007644_CL:0002038	thoracic lymph node T follicular helper cell	4
+UBERON:0008952_CL:0000064	upper lobe of left lung ciliated cell	4
+UBERON:0008952_CL:0000071	upper lobe of left lung blood vessel endothelial cell	4
+UBERON:0008952_CL:0000097	upper lobe of left lung mast cell	2
+UBERON:0008952_CL:0000158	upper lobe of left lung club cell	4
+UBERON:0008952_CL:0000160	upper lobe of left lung goblet cell	2
+UBERON:0008952_CL:0000232	upper lobe of left lung erythrocyte	2
+UBERON:0008952_CL:0000451	upper lobe of left lung dendritic cell	2
+UBERON:0008952_CL:0000576	upper lobe of left lung monocyte	2
+UBERON:0008952_CL:0000583	upper lobe of left lung alveolar macrophage	4
+UBERON:0008952_CL:0000623	upper lobe of left lung natural killer cell	2
+UBERON:0008952_CL:0000646	upper lobe of left lung basal cell	2
+UBERON:0008952_CL:0000784	upper lobe of left lung plasmacytoid dendritic cell	2
+UBERON:0008952_CL:0000787	upper lobe of left lung memory B cell	2
+UBERON:0008952_CL:0000788	upper lobe of left lung naive B cell	2
+UBERON:0008952_CL:0000798	upper lobe of left lung gamma-delta T cell	2
+UBERON:0008952_CL:0000815	upper lobe of left lung regulatory T cell	2
+UBERON:0008952_CL:0000895	upper lobe of left lung naive thymus-derived CD4-positive, alpha-beta T cell	2
+UBERON:0008952_CL:0000913	upper lobe of left lung effector memory CD8-positive, alpha-beta T cell	2
+UBERON:0008952_CL:0000940	upper lobe of left lung mucosal invariant T cell	2
+UBERON:0008952_CL:0000985	upper lobe of left lung IgG plasma cell	2
+UBERON:0008952_CL:0000987	upper lobe of left lung IgA plasma cell	2
+UBERON:0008952_CL:0000990	upper lobe of left lung conventional dendritic cell	2
+UBERON:0008952_CL:0001044	upper lobe of left lung effector CD4-positive, alpha-beta T cell	2
+UBERON:0008952_CL:0001054	upper lobe of left lung CD14-positive monocyte	2
+UBERON:0008952_CL:0002062	upper lobe of left lung type I pneumocyte	4
+UBERON:0008952_CL:0002063	upper lobe of left lung type II pneumocyte	4
+UBERON:0008952_CL:0002138	upper lobe of left lung endothelial cell of lymphatic vessel	4
+UBERON:0008952_CL:0002503	upper lobe of left lung adventitial cell	2
+UBERON:0008952_CL:0002543	upper lobe of left lung vein endothelial cell	2
+UBERON:0008952_CL:0002553	upper lobe of left lung fibroblast	4
+UBERON:0008952_CL:0002591	upper lobe of left lung smooth muscle cell of the pulmonary artery	2
+UBERON:0008952_CL:0009089	upper lobe of left lung pericyte	2
+UBERON:0008952_CL:1000272	upper lobe of left lung secretory cell	2
+UBERON:0008952_CL:1001568	upper lobe of left lung pulmonary artery endothelial cell	4
+UBERON:0008952_CL:1001603	upper lobe of left lung macrophage	2
+UBERON:0008952_CL:4033038	upper lobe of left lung resident memory CD4-positive, alpha-beta T cell	2
+UBERON:0008952_CL:4033039	upper lobe of left lung resident memory CD8-positive, alpha-beta T cell	2
+UBERON:0008952_CL:4033042	upper lobe of left lung metallothionein-positive alveolar macrophage	2
+UBERON:0008952_CL:4033043	upper lobe of left lung interstitial macrophage	2
+UBERON:0008953_CL:0000064	lower lobe of left lung ciliated cell	6
+UBERON:0008953_CL:0000071	lower lobe of left lung blood vessel endothelial cell	6
+UBERON:0008953_CL:0000097	lower lobe of left lung mast cell	4
+UBERON:0008953_CL:0000158	lower lobe of left lung club cell	4
+UBERON:0008953_CL:0000160	lower lobe of left lung goblet cell	2
+UBERON:0008953_CL:0000186	lower lobe of left lung myofibroblast cell	4
+UBERON:0008953_CL:0000451	lower lobe of left lung dendritic cell	2
+UBERON:0008953_CL:0000576	lower lobe of left lung monocyte	4
+UBERON:0008953_CL:0000583	lower lobe of left lung alveolar macrophage	4
+UBERON:0008953_CL:0000623	lower lobe of left lung natural killer cell	4
+UBERON:0008953_CL:0000646	lower lobe of left lung basal cell	2
+UBERON:0008953_CL:0000784	lower lobe of left lung plasmacytoid dendritic cell	2
+UBERON:0008953_CL:0000787	lower lobe of left lung memory B cell	4
+UBERON:0008953_CL:0000798	lower lobe of left lung gamma-delta T cell	4
+UBERON:0008953_CL:0000815	lower lobe of left lung regulatory T cell	4
+UBERON:0008953_CL:0000895	lower lobe of left lung naive thymus-derived CD4-positive, alpha-beta T cell	4
+UBERON:0008953_CL:0000913	lower lobe of left lung effector memory CD8-positive, alpha-beta T cell	4
+UBERON:0008953_CL:0000940	lower lobe of left lung mucosal invariant T cell	4
+UBERON:0008953_CL:0000985	lower lobe of left lung IgG plasma cell	4
+UBERON:0008953_CL:0000987	lower lobe of left lung IgA plasma cell	2
+UBERON:0008953_CL:0000990	lower lobe of left lung conventional dendritic cell	2
+UBERON:0008953_CL:0001044	lower lobe of left lung effector CD4-positive, alpha-beta T cell	4
+UBERON:0008953_CL:0001054	lower lobe of left lung CD14-positive monocyte	4
+UBERON:0008953_CL:0001065	lower lobe of left lung innate lymphoid cell	4
+UBERON:0008953_CL:0002062	lower lobe of left lung type I pneumocyte	6
+UBERON:0008953_CL:0002063	lower lobe of left lung type II pneumocyte	6
+UBERON:0008953_CL:0002138	lower lobe of left lung endothelial cell of lymphatic vessel	6
+UBERON:0008953_CL:0002503	lower lobe of left lung adventitial cell	6
+UBERON:0008953_CL:0002543	lower lobe of left lung vein endothelial cell	4
+UBERON:0008953_CL:0002553	lower lobe of left lung fibroblast	6
+UBERON:0008953_CL:0002591	lower lobe of left lung smooth muscle cell of the pulmonary artery	4
+UBERON:0008953_CL:0009089	lower lobe of left lung pericyte	4
+UBERON:0008953_CL:1001568	lower lobe of left lung pulmonary artery endothelial cell	4
+UBERON:0008953_CL:1001603	lower lobe of left lung macrophage	4
+UBERON:0008953_CL:2000093	lower lobe of left lung bronchus fibroblast	2
+UBERON:0008953_CL:4033038	lower lobe of left lung resident memory CD4-positive, alpha-beta T cell	4
+UBERON:0008953_CL:4033039	lower lobe of left lung resident memory CD8-positive, alpha-beta T cell	4
+UBERON:0008953_CL:4033042	lower lobe of left lung metallothionein-positive alveolar macrophage	2
+UBERON:0009834_CL:0000115	dorsolateral prefrontal cortex endothelial cell	2
+UBERON:0009834_CL:0000127	dorsolateral prefrontal cortex astrocyte	2
+UBERON:0009834_CL:0000128	dorsolateral prefrontal cortex oligodendrocyte	2
+UBERON:0009834_CL:0000129	dorsolateral prefrontal cortex microglial cell	2
+UBERON:0009834_CL:0000359	dorsolateral prefrontal cortex vascular associated smooth muscle cell	2
+UBERON:0009834_CL:0000669	dorsolateral prefrontal cortex pericyte	2
+UBERON:0009834_CL:0000679	dorsolateral prefrontal cortex glutamatergic neuron	2
+UBERON:0009834_CL:0002453	dorsolateral prefrontal cortex oligodendrocyte precursor cell	2
+UBERON:0009834_CL:0002605	dorsolateral prefrontal cortex astrocyte of the cerebral cortex	2
+UBERON:0009834_CL:1001602	dorsolateral prefrontal cortex cerebral cortex endothelial cell	2
+UBERON:0009834_CL:4023011	dorsolateral prefrontal cortex lamp5 GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023012	dorsolateral prefrontal cortex near-projecting glutamatergic cortical neuron	2
+UBERON:0009834_CL:4023013	dorsolateral prefrontal cortex corticothalamic-projecting glutamatergic cortical neuron	2
+UBERON:0009834_CL:4023015	dorsolateral prefrontal cortex sncg GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023016	dorsolateral prefrontal cortex vip GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023017	dorsolateral prefrontal cortex sst GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023018	dorsolateral prefrontal cortex pvalb GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023036	dorsolateral prefrontal cortex chandelier pvalb GABAergic cortical interneuron	2
+UBERON:0009834_CL:4023038	dorsolateral prefrontal cortex L6b glutamatergic cortical neuron	2
+UBERON:0009834_CL:4023041	dorsolateral prefrontal cortex L5 extratelencephalic projecting glutamatergic cortical neuron	2
+UBERON:0009834_CL:4023051	dorsolateral prefrontal cortex vascular leptomeningeal cell	2
+UBERON:0009834_CL:4023063	dorsolateral prefrontal cortex medial ganglionic eminence derived interneuron	2
+UBERON:0009834_CL:4023064	dorsolateral prefrontal cortex caudal ganglionic eminence derived interneuron	2
+UBERON:0009834_CL:4023121	dorsolateral prefrontal cortex sst chodl GABAergic cortical interneuron	2
+UBERON:0009834_CL:4030059	dorsolateral prefrontal cortex L2/3 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0009834_CL:4030063	dorsolateral prefrontal cortex L4 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0009834_CL:4030064	dorsolateral prefrontal cortex L5 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0009834_CL:4030065	dorsolateral prefrontal cortex L6 intratelencephalic projecting glutamatergic neuron	2
+UBERON:0009834_CL:4030068	dorsolateral prefrontal cortex L6 intratelencephalic projecting Car3 glutamatergic neuron	2
+UBERON:0009834_CL:4042013	dorsolateral prefrontal cortex Lamp5 Lhx6 neuron	2
+UBERON:0013535_CL:0000127	Brodmann (1909) area 4 astrocyte	2
+UBERON:0013535_CL:0000128	Brodmann (1909) area 4 oligodendrocyte	2
+UBERON:0013535_CL:0000129	Brodmann (1909) area 4 microglial cell	2
+UBERON:0013535_CL:0000359	Brodmann (1909) area 4 vascular associated smooth muscle cell	2
+UBERON:0013535_CL:0000617	Brodmann (1909) area 4 GABAergic neuron	2
+UBERON:0013535_CL:0000679	Brodmann (1909) area 4 glutamatergic neuron	2
+UBERON:0013535_CL:0001031	Brodmann (1909) area 4 cerebellar granule cell	2
+UBERON:0013535_CL:0002144	Brodmann (1909) area 4 capillary endothelial cell	2
+UBERON:0013535_CL:0002453	Brodmann (1909) area 4 oligodendrocyte precursor cell	2
+UBERON:0013535_CL:0008034	Brodmann (1909) area 4 mural cell	2
+UBERON:0013535_CL:1000413	Brodmann (1909) area 4 endothelial cell of artery	2
+UBERON:0013535_CL:4023059	Brodmann (1909) area 4 differentiation-committed oligodendrocyte precursor	2
+UBERON:0013682_CL:0000127	peripheral region of retina astrocyte	2
+UBERON:0013682_CL:0000129	peripheral region of retina microglial cell	2
+UBERON:0013682_CL:0000561	peripheral region of retina amacrine cell	2
+UBERON:0013682_CL:0000573	peripheral region of retina retinal cone cell	2
+UBERON:0013682_CL:0000604	peripheral region of retina retinal rod cell	2
+UBERON:0013682_CL:0000636	peripheral region of retina Mueller cell	2
+UBERON:0013682_CL:0000740	peripheral region of retina retinal ganglion cell	2
+UBERON:0013682_CL:0000748	peripheral region of retina retinal bipolar neuron	2
+UBERON:0013682_CL:0000751	peripheral region of retina rod bipolar cell	2
+UBERON:0013682_CL:0002586	peripheral region of retina retinal pigment epithelial cell	2
+UBERON:0013682_CL:0003050	peripheral region of retina S cone cell	2
+UBERON:0013682_CL:0004217	peripheral region of retina H1 horizontal cell	2
+UBERON:0013682_CL:0004218	peripheral region of retina H2 horizontal cell	2
+UBERON:0013682_CL:0004232	peripheral region of retina starburst amacrine cell	2
+UBERON:0013682_CL:4030027	peripheral region of retina GABAergic amacrine cell	2
+UBERON:0013682_CL:4030028	peripheral region of retina glycinergic amacrine cell	2
+UBERON:0013682_CL:4033019	peripheral region of retina ON-blue cone bipolar cell	2
+UBERON:0013682_CL:4033027	peripheral region of retina diffuse bipolar 1 cell	2
+UBERON:0013682_CL:4033028	peripheral region of retina diffuse bipolar 2 cell	2
+UBERON:0013682_CL:4033029	peripheral region of retina diffuse bipolar 3a cell	2
+UBERON:0013682_CL:4033030	peripheral region of retina diffuse bipolar 3b cell	2
+UBERON:0013682_CL:4033031	peripheral region of retina diffuse bipolar 4 cell	2
+UBERON:0013682_CL:4033032	peripheral region of retina diffuse bipolar 6 cell	2
+UBERON:0013682_CL:4033033	peripheral region of retina flat midget bipolar cell	2
+UBERON:0013682_CL:4033034	peripheral region of retina invaginating midget bipolar cell	2
+UBERON:0013682_CL:4033035	peripheral region of retina giant bipolar cell	2
+UBERON:0013682_CL:4033036	peripheral region of retina OFFx cell	2
+UBERON:0013682_CL:4033046	peripheral region of retina ON midget ganglion cell	2
+UBERON:0013682_CL:4033047	peripheral region of retina OFF midget ganglion cell	2
+UBERON:0013682_CL:4033051	peripheral region of retina OFF parasol ganglion cell	2
+UBERON:0013682_CL:4033052	peripheral region of retina ON parasol ganglion cell	2
+UBERON:0014614_CL:0000127	cervical spinal cord white matter astrocyte	2
+UBERON:0014614_CL:0000128	cervical spinal cord white matter oligodendrocyte	2
+UBERON:0014614_CL:0000129	cervical spinal cord white matter microglial cell	2
+UBERON:0014614_CL:0000359	cervical spinal cord white matter vascular associated smooth muscle cell	2
+UBERON:0014614_CL:0000540	cervical spinal cord white matter neuron	2
+UBERON:0014614_CL:0000617	cervical spinal cord white matter GABAergic neuron	2
+UBERON:0014614_CL:0000679	cervical spinal cord white matter glutamatergic neuron	2
+UBERON:0014614_CL:0000738	cervical spinal cord white matter leukocyte	2
+UBERON:0014614_CL:0000878	cervical spinal cord white matter central nervous system macrophage	2
+UBERON:0014614_CL:0001031	cervical spinal cord white matter cerebellar granule cell	2
+UBERON:0014614_CL:0002144	cervical spinal cord white matter capillary endothelial cell	2
+UBERON:0014614_CL:0002453	cervical spinal cord white matter oligodendrocyte precursor cell	2
+UBERON:0014614_CL:0008034	cervical spinal cord white matter mural cell	2
+UBERON:0014614_CL:1000413	cervical spinal cord white matter endothelial cell of artery	2
+UBERON:0014614_CL:4023059	cervical spinal cord white matter differentiation-committed oligodendrocyte precursor	2
+UBERON:0018707_CL:0000057	bladder organ fibroblast	2
+UBERON:0018707_CL:0000084	bladder organ T cell	2
+UBERON:0018707_CL:0000097	bladder organ mast cell	2
+UBERON:0018707_CL:0000186	bladder organ myofibroblast cell	2
+UBERON:0018707_CL:0000192	bladder organ smooth muscle cell	2
+UBERON:0018707_CL:0000232	bladder organ erythrocyte	2
+UBERON:0018707_CL:0000235	bladder organ macrophage	2
+UBERON:0018707_CL:0000236	bladder organ B cell	2
+UBERON:0018707_CL:0000576	bladder organ monocyte	2
+UBERON:0018707_CL:0000624	bladder organ CD4-positive, alpha-beta T cell	2
+UBERON:0018707_CL:0000625	bladder organ CD8-positive, alpha-beta T cell	2
+UBERON:0018707_CL:0000669	bladder organ pericyte	2
+UBERON:0018707_CL:0002138	bladder organ endothelial cell of lymphatic vessel	2
+UBERON:0018707_CL:0002543	bladder organ vein endothelial cell	2
+UBERON:0018707_CL:1001428	bladder organ bladder urothelial cell	2
+UBERON:0035328_CL:0000057	upper outer quadrant of breast fibroblast	2
+UBERON:0035328_CL:0000084	upper outer quadrant of breast T cell	2
+UBERON:0035328_CL:0000115	upper outer quadrant of breast endothelial cell	2
+UBERON:0035328_CL:0000136	upper outer quadrant of breast adipocyte	2
+UBERON:0035328_CL:0000235	upper outer quadrant of breast macrophage	2
+UBERON:0035328_CL:0002324	upper outer quadrant of breast myoepithelial cell of mammary gland	2
+UBERON:0035328_CL:4033057	upper outer quadrant of breast luminal adaptive secretory precursor cell of mammary gland	2
+UBERON:0035328_CL:4033058	upper outer quadrant of breast luminal hormone-sensing cell of mammary gland	2
+UBERON:0035818_CL:0000077	visceral fat mesothelial cell	2
+UBERON:0035818_CL:0000084	visceral fat T cell	2
+UBERON:0035818_CL:0000097	visceral fat mast cell	2
+UBERON:0035818_CL:0000115	visceral fat endothelial cell	2
+UBERON:0035818_CL:0000136	visceral fat adipocyte	2
+UBERON:0035818_CL:0000235	visceral fat macrophage	2
+UBERON:0035818_CL:0000236	visceral fat B cell	2
+UBERON:0035818_CL:0000576	visceral fat monocyte	2
+UBERON:0035818_CL:0000839	visceral fat myeloid lineage restricted progenitor cell	2
+UBERON:0035818_CL:0002138	visceral fat endothelial cell of lymphatic vessel	2
+UBERON:0035818_CL:0002570	visceral fat mesenchymal stem cell	2
+UBERON:0035818_CL:0008034	visceral fat mural cell	2

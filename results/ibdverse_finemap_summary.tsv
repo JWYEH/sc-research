@@ -1,0 +1,73 @@
+dataset_id	cell_type	sample_group	N	n_cs	n_egenes	n_pip90	n_pip90_unique
+QTD000796	colonocyte	Colonocyte RBFOX1	257	6038	4870	772	349.0
+QTD000794	colonocyte	Colonocyte CEACAM7lo KRT20lo IFI27lo	255	5449	4391	677	275.0
+QTD000800	enterocyte of epithelium proper of ileum	Enterocyte progenitor/precursor crypt OLFM4lo	324	4841	4009	583	214.0
+QTD000804	enterocyte of epithelium proper of ileum	Enterocyte top villus	328	4263	3584	471	241.0
+QTD000786	anorectum goblet cell	Colon goblet MUC2int SPDEFhi	255	3712	3086	425	192.0
+QTD000774	intermediate monocyte	Intermediate monocyte	93	1515	926	411	325.0
+QTD000787	early colonocyte	Colonocyte progenitor OLFM4lo	253	3397	2872	393	135.0
+QTD000805	intestinal crypt stem cell of small intestine	Enterocyte progenitor crypt OLFM4hi	303	3496	2991	374	123.0
+QTD000773	classical monocyte	Classical monocyte	95	1466	913	360	272.0
+QTD000811	anorectum goblet cell	Ileum goblet MUC2hi SPINK4hi	291	2580	2225	280	101.0
+QTD000802	intestinal crypt stem cell of small intestine	Enterocyte stem MKI67	280	2564	2221	263	60.0
+QTD000797	intestinal crypt stem cell of colon	Colonocyte stem LGR5lo	239	2307	1999	262	92.0
+QTD000809	ileal goblet cell	Ileum goblet MUC2hi BCAS1hi	286	2424	2089	255	100.0
+QTD000795	early colonocyte	Colonocyte progenitor OLFM4hi MKI67hi	233	1984	1745	226	68.0
+QTD000770	central memory CD4-positive, alpha-beta T cell	CD4 CM	133	1061	808	207	134.0
+QTD000776	non-classical monocyte	Non-classical monocyte	92	744	454	191	134.0
+QTD000803	intestinal crypt stem cell of small intestine	Enterocyte stem OLFM4lo LGR5hi	273	2003	1774	188	44.0
+QTD000810	ileal goblet cell	Ileum goblet MUC2lo BCAS1int	346	1653	1450	178	79.0
+QTD000826	CD8-positive, alpha-beta memory T cell, CD45RO-positive	CD8 TRM TRGC2	339	1526	1331	175	78.0
+QTD000836	plasma cell	Plasma B CD38int	359	1924	1667	174	94.0
+QTD000792	BEST4+ colonocyte	Colonocyte BEST4	224	1587	1403	156	59.0
+QTD000832	memory B cell	Memory B PTPRJ	313	1318	1144	143	65.0
+QTD000808	ileal goblet cell	Ileum goblet MUC2int	189	1310	1168	139	68.0
+QTD000834	naive B cell	Naive B	307	1323	1165	138	64.0
+QTD000769	central memory CD4-positive, alpha-beta T cell	CD4 CM/naive	230	955	824	134	60.0
+QTD000799	enterocyte of epithelium proper of ileum	Enterocyte progenitor OLFM4int MKI67	220	1186	1069	117	33.0
+QTD000793	colonocyte	Colonocyte CEACAM7hi KRT20hi IFI27hi	197	1031	915	112	43.0
+QTD000775	natural killer cell	NK1	82	343	167	111	95.0
+QTD000839	intestinal tuft cell	Tuft	245	890	804	103	61.0
+QTD000781	CD4-positive, alpha-beta memory T cell	CD4 memory	318	858	761	98	23.0
+QTD000823	CD4-positive, alpha-beta T cell	CD4 PASK	286	788	710	85	30.0
+QTD000840	conventional dendritic cell	cDC2	127	495	409	83	45.0
+QTD000825	CD4-positive, alpha-beta memory T cell, CD45RO-positive	CD4 memory CXCR6	295	754	683	83	21.0
+QTD000828	tissue-resident macrophage	Macrophage CD163hi	218	817	733	82	39.0
+QTD000783	naive thymus-derived CD8-positive, alpha-beta T cell	CD8 naive	144	550	467	78	34.0
+QTD000831	memory B cell	Memory B PDE4D TEX9	301	687	621	74	18.0
+QTD000789	early colonocyte	Colonocyte progenitor OLFM4lo MKI67lo	230	813	735	71	15.0
+QTD000791	intestinal enteroendocrine cell	Enteroendocrine NTS PYY GCG ISL1	231	686	629	65	20.0
+QTD000821	plasmablast	B germinal centre/plasmablast proliferating	114	373	293	64	42.0
+QTD000771	effector memory CD8-positive, alpha-beta T cell	CD8 EM THEMIS	86	210	122	59	46.0
+QTD000838	gamma-delta T cell	Tissue resident GD T	272	556	510	57	16.0
+QTD000782	granzyme K-associated CD8 T cell	CD8 GZMKint	260	520	463	57	17.0
+QTD000837	plasma cell	Plasma B CD38hi IgG IgA	147	416	366	51	21.0
+QTD000780	CD4-positive, CD25-positive, alpha-beta regulatory T cell	CD4 Treg	149	352	290	51	23.0
+QTD000820	plasmablast	B germinal centre/plasmablast	135	369	325	48	28.0
+QTD000784	anorectum goblet cell	Colon goblet ATOH1lo MUC2lo	210	431	395	41	13.0
+QTD000778	plasmacytoid dendritic cell	pDC	90	131	78	39	33.0
+QTD000813	ileal goblet cell	Ileum goblet MKI67	185	407	367	38	11.0
+QTD000801	enterocyte of epithelium proper of ileum	Enterocyte progenitor/precursor crypt OLFM4hi	182	408	367	36	14.0
+QTD000790	enterochromaffin-like cell	Colon ileum enterochromaffin TPH1 CES1	229	398	360	35	16.0
+QTD000819	gamma-delta T cell	GD T KLRG1	100	194	138	34	20.0
+QTD000788	early colonocyte	Epithelial progenitor OLFM4hi	88	138	84	31	26.0
+QTD000772	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	CD8 EM TIGIT	79	74	34	30	27.0
+QTD000798	BEST4+ enterocyte	Enterocyte BEST4	166	260	232	26	11.0
+QTD000824	CD4-positive, CD25-positive, alpha-beta regulatory T cell	Tissue CD4 Treg	173	193	171	26	10.0
+QTD000827	tissue-resident macrophage	Macrophage CD163lo	298	156	132	21	7.0
+QTD000777	B cell	Atypical B	121	107	83	18	10.0
+QTD000812	paneth cell of epithelium of small intestine	Ileum paneth DEFA6	130	102	89	16	7.0
+QTD000818	platelet	Platelet	83	44	21	16	12.0
+QTD000817	natural killer cell	NK2	188	113	100	16	8.0
+QTD000815	mast cell	Mast	243	116	109	13	7.0
+QTD000830	memory B cell	Memory B CD27lo	227	89	85	11	5.0
+QTD000807	innate lymphoid cell	ILC NCR2	197	92	88	6	2.0
+QTD000835	plasma cell	Plasma B CD38lo	162	72	63	4	1.0
+QTD000779	gamma-delta T cell	GD T LEF1	91	24	15	3	1.0
+QTD000806	fibroblast	Fibroblast CPM	131	14	14	3	2.0
+QTD000829	tissue-resident macrophage	Macrophage proliferating	125	8	6	2	2.0
+QTD000785	anorectum goblet cell	Colon goblet MUC2hi BCAS1int	53	0	0	0	0.0
+QTD000822	tissue-resident macrophage	Macrophage CCL3/4 CXCL9/10	45	0	0	0	0.0
+QTD000816	myofibroblast cell	Myofibroblast ADGRL3	50	0	0	0	0.0
+QTD000814	fibroblast	LP fibroblast ADAMDEC1	90	4	4	0	0.0
+QTD000833	monocyte	Monocyte S100A8/9	65	0	0	0	0.0
