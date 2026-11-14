@@ -85,3 +85,38 @@
 - `scripts/05_build_eval_set.py` -> `results/eval_set_v1.tsv.gz`, `figures/05_eval_set_v1.png`: 6,319 positive rows (3,107 SNVs, 2,388 genes, 65 datasets) but only 805 negatives. Reason: PIP>0.9 credible sets are tiny, so low-PIP same-gene negatives mostly come from other credible sets (median 47 kb away). Not good enough.
 
 **Fix for next run.** eQTL Catalogue also ships `*.lbf_variable.parquet` per dataset with every cis variant (~318 MB each; 23 GB for all 72, too much). Download ~8 representative datasets (top colonocyte, enterocyte, goblet, stem, T, B/plasma, macrophage, monocyte), take negatives = PIP<0.01 in all, distance-matched to positives (±10 kb bins), 1:1 or 1:2. Then pilot-score ~100 pairs with AG2 (matched condition vs mismatched condition) to estimate call time before scaling.
+
+## 2026-11-13 PM (America/Los_Angeles) — Analysis step 3: matched negatives (eval set v2)
+
+**Done.**
+- Downloaded `lbf_variable.parquet` for 8 representative IBDverse datasets to `data/lbf/` (6.7 GB total; files are 0.3–1.6 GB, larger than the 318 MB estimate; two needed resumed downloads). Classical monocyte QTD000773, Colon goblet MUC2int SPDEFhi QTD000786, Colonocyte RBFOX1 QTD000796, Colonocyte stem LGR5lo QTD000797, Enterocyte progenitor crypt OLFM4lo QTD000800, CD8 TRM TRGC2 QTD000826, Macrophage CD163hi QTD000828, Plasma B CD38int QTD000836.
+- `scripts/06_matched_negatives.py`: recompute PIP from SuSiE lbfs (PIP>0.9 counts per dataset match the credible-set files, sanity check OK). Negatives = SNVs for the same gene, PIP<0.01 in all 8 datasets, never a positive anywhere, 1–50 kb from the positive, closest distance bin, 1:2.
+- Output `results/eval_set_v2.tsv.gz`, `results/eval_set_v2_summary.tsv`, `figures/06_eval_set_v2.png`: **1,887 SNV positives, 3,751 negatives**; 1,884/1,887 positives have matched negatives; median negative distance 3.0 kb.
+
+**Caveat.** Negatives are matched on distance to the positive, not on distance to the TSS; same-gene, nearby negatives are a hard, LD-adjacent control (good for testing fine-scale resolution). Add a TSS-distance matched set later if reviewers need it.
+
+**Next.** AG2 pilot: score ~100 positive + ~200 matched-negative SNVs in 2 datasets (Colonocyte RBFOX1 -> rectum colonocyte; Classical monocyte -> ileum monocyte), under the matched condition and one mismatched condition; time the calls, then compute AUROC / AUPRC and sign concordance with the eQTL beta.
+
+## 2026-11-13 evening (America/Los_Angeles) — Analysis step 4: AG2 pilot
+
+**Done.**
+- `scripts/07_ag2_pilot.py` (installed scikit-learn in `.venv`): 50 positives + up to 2 matched negatives each, in Colonocyte RBFOX1 (QTD000796) and Classical monocyte (QTD000773); `SC_GENE_EXPRESSION` scorer, target-gene score = mean over the condition's tracks, ranked by |score|. Each variant scored under the matched condition and one mismatched condition (rectum colonocyte <-> ileum monocyte).
+- 596 calls in ~10 min (~1.0 s/call incl. overhead). 68 scores missing because the target gene was not in AG2's returned gene set; dropped (pairs kept: 46/92 colonocyte, 42/84 monocyte).
+- Outputs: `results/ag2_pilot_scores.tsv.gz`, `results/ag2_pilot_summary.tsv`, `results/ag2_pilot.log`.
+- Results (base rate 0.33): Colonocyte RBFOX1 matched AUROC 0.763 / AUPRC 0.753 vs mismatched 0.638 / 0.542. Classical monocyte matched 0.654 / 0.603 vs mismatched 0.560 / 0.492. Matched condition beats mismatched in both. Small n, no CIs yet.
+
+**Not done.** Sign concordance with eQTL beta (beta not carried in eval set v2; needs to be pulled from the SuSiE/lbf files).
+
+**Next.** Bootstrap CIs; add beta and sign concordance; scale to all 8 datasets (~11k calls, roughly 3 h at this rate); check why the missing target genes are absent.
+
+## 2026-11-14 AM (America/Los_Angeles) — Analysis step 5: pilot bootstrap CIs (no new AG2 calls)
+
+**Done.**
+- `scripts/08_pilot_bootstrap_ci.py`: locus-cluster bootstrap (resample positive loci with their matched negatives, B=2000) on `results/ag2_pilot_scores.tsv.gz`; paired delta AUROC (matched - mismatched) on the same resampled loci; within-locus accuracy (fraction of pos/neg pairs where the positive's |score| is higher).
+- Outputs: `results/ag2_pilot_ci.tsv`, `figures/08_ag2_pilot_ci.png`.
+- Colonocyte RBFOX1: matched AUROC 0.763 [0.669–0.846] vs mismatched 0.638 [0.552–0.720]; delta 0.124 [0.033–0.211], one-sided bootstrap p=0.005; within-locus acc 0.79 vs 0.70.
+- Classical monocyte: matched 0.654 [0.546–0.761] vs mismatched 0.560 [0.459–0.664]; delta 0.092 [-0.024–0.207], p=0.06; within-locus acc 0.67 vs 0.60.
+
+**Interpretation.** The cell-type-specificity signal is significant in colonocytes, but at n≈45 loci it only trends in monocytes. Scaling up is justified.
+
+**Next.** Pull eQTL beta for sign concordance; scale to all 8 datasets (~11k calls, ~3 h; run in background); look into the missing target genes (~11% of calls).

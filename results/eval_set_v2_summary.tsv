@@ -1,0 +1,9 @@
+dataset_id	sample_group	neg	pos	pos_with_neg
+QTD000773	Classical monocyte	390	196	196
+QTD000786	Colon goblet MUC2int SPDEFhi	615	308	308
+QTD000796	Colonocyte RBFOX1	999	500	500
+QTD000797	Colonocyte stem LGR5lo	359	181	180
+QTD000800	Enterocyte progenitor/precursor crypt OLFM4lo	764	386	386
+QTD000826	CD8 TRM TRGC2	244	123	122
+QTD000828	Macrophage CD163hi	113	58	58
+QTD000836	Plasma B CD38int	267	135	134

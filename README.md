@@ -24,7 +24,7 @@ Large downloads (IBDverse SuSiE files, etc.), `.venv/`, and compressed result ta
 - `README.md` — goal, phases, pending decisions
 - `log.md` — dated work log
 - `topics.md` — preliminary research-gap candidates (not locked)
-- `scripts/` — analysis (01 fine-map summary, 02 AG2 smoke test, 03 AG2 conditions, 04 cell-type mapping, 05 eval set); run with `.venv/bin/python`
+- `scripts/` — analysis (01 fine-map summary, 02 AG2 smoke test, 03 AG2 conditions, 04 cell-type mapping, 05 eval set v1, 06 matched negatives -> eval set v2, 07 AG2 pilot, 08 pilot bootstrap CIs); run with `.venv/bin/python`
 - `results/`, `figures/` — outputs; AG outputs are non-commercial and must not be used to train other ML models
 
 ## Ground rules
