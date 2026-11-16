@@ -1,0 +1,17 @@
+study	cell_type	stim_condition	unstim_id	stim_id	n_donors_unstim	n_donors_stim	n_genes_tested_unstim	stim_pip90_snv	stim_pip90_genes	stim_pip90_gene_tested_in_unstim	stim_pip90_gene_not_tested_in_unstim	n_intermediate	stim_specific_loci	stim_specific_genes	shared_loci	shared_genes	stim_specific_loci_tenk_pip90	stim_specific_genes_tenk_pip90	shared_loci_tenk_pip90	shared_genes_tenk_pip90	stim_specific_loci_tenk_cs	shared_loci_tenk_cs
+QTS000050	Regulatory T cells	anti-CD3/CD28 16h	QTD000907	QTD000904	96	97	10	57	53	3	54	0	1	1	2	2	1	1	0	0	1	0
+QTS000050	Regulatory T cells	anti-CD3/CD28 40h	QTD000907	QTD000905	96	95	10	99	90	3	96	1	0	0	2	2	0	0	0	0	0	0
+QTS000050	Regulatory T cells	anti-CD3/CD28 5d	QTD000907	QTD000906	96	94	10	205	174	3	202	0	1	1	2	2	0	0	0	0	0	0
+QTS000050	CD4+ TCM (Tcm/Naive helper)	anti-CD3/CD28 16h	QTD000914	QTD000911	106	99	1359	25	25	22	3	3	10	10	9	9	9	9	3	3	5	2
+QTS000050	CD4+ TCM (Tcm/Naive helper)	anti-CD3/CD28 40h	QTD000914	QTD000912	106	84	1359	7	7	7	0	1	3	3	3	3	3	3	1	1	3	0
+QTS000050	CD4+ TCM (Tcm/Naive helper)	anti-CD3/CD28 5d	QTD000914	QTD000913	106	84	1359	8	8	8	0	3	4	4	1	1	3	3	0	0	2	0
+QTS000050	CD4+ TEM (Tem/Effector helper)	anti-CD3/CD28 16h	QTD000916	QTD000915	93	59	54	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+QTS000046	CD16+ NK cells	influenza 6h	QTD000842	QTD000843	56	60	3	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0
+QTS000046	Memory B cells	influenza 6h	QTD000847	QTD000848	79	57	22	2	2	1	1	0	1	1	0	0	1	1	0	0	0	0
+QTS000046	Naive B cells	influenza 6h	QTD000849	QTD000850	81	82	31	4	4	2	2	0	1	1	1	1	1	1	1	1	0	1
+QTS000046	Regulatory T cells	influenza 6h	QTD000851	QTD000852	70	79	5	3	2	3	0	2	1	1	0	0	1	1	0	0	1	0
+QTS000046	CD8+ TCM (Tcm/Naive cytotoxic)	influenza 6h	QTD000853	QTD000854	88	72	31	3	3	2	1	0	1	1	1	1	1	1	0	0	1	0
+QTS000046	CD4+ TCM (Tcm/Naive helper)	influenza 6h	QTD000855	QTD000856	89	89	408	70	67	52	18	9	10	10	33	33	10	10	20	20	6	8
+QTS000046	CD4+ TEM (Tem/Effector helper)	influenza 6h	QTD000857	QTD000858	89	89	96	19	18	12	7	3	3	3	6	6	3	3	4	4	2	3
+QTS000046	Tem/Temra cytotoxic T cells	influenza 6h	QTD000859	QTD000860	72	59	15	4	3	2	2	0	1	1	1	1	1	1	1	1	1	1
+QTS000046	CD8+ TEM (Tem/Trm cytotoxic)	influenza 6h	QTD000861	QTD000862	87	75	28	1	1	1	0	0	1	1	0	0	1	1	0	0	1	0

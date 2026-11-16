@@ -1,0 +1,9 @@
+Cell_type	Cell_state	Time_point	n_cells	n_donors	median_total_counts	median_n_counts
+CD4_Memory	stim	16h	88439	101	5547.0	5548.0
+CD4_Memory	stim	40h	82868	94	14037.0	14039.0
+CD4_Memory	stim	5d	86745	93	9639.0	9641.0
+CD4_Memory	uns	16h	90746	106	2484.0	2484.5
+CD4_Naive	stim	16h	91987	105	6132.0	6133.0
+CD4_Naive	stim	40h	89665	94	18448.0	18451.0
+CD4_Naive	stim	5d	87045	88	10205.0	10208.0
+CD4_Naive	uns	16h	95908	105	2336.0	2337.0

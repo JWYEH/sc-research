@@ -120,3 +120,39 @@
 **Interpretation.** The cell-type-specificity signal is significant in colonocytes, but at n≈45 loci it only trends in monocytes. Scaling up is justified.
 
 **Next.** Pull eQTL beta for sign concordance; scale to all 8 datasets (~11k calls, ~3 h; run in background); look into the missing target genes (~11% of calls).
+
+## 2026-11-14 PM (America/Los_Angeles) — Interaction-estimand feasibility (no AG2 calls)
+
+**Done.** The estimand was redefined: for the same variants, delta = AG2 score under the stimulated-cell condition minus the score under the resting condition of the same lineage. Test whether delta is larger for stim-specific eQTLs than for shared eQTLs. Resting controls are same-lineage unstimulated cells, not a mismatched cell type. Both conditions must use `cell_conditioning` with raw UMI counts (AG2 blood T-cell reference conditions have no in-vitro-stimulated state). Definitions use eQTL Catalogue paired datasets, not Soskic's 2,265 dynamic genes. Script `scripts/09_interaction_feasibility.py`; plot `figures/09_interaction_feasibility.png`; tables under `results/09_*`.
+
+**Catalogue pairs (r8 metadata).** QTS000050 (Cytoimmgen_reannotated, 106-donor naive vs anti-CD3/CD28) has 15 gene-expression datasets. Same-cell-type pairs: Regulatory T cells (UNS_16h QTD000907 n=96 vs STIM 16h/40h/5d), CD4+ TCM / Tcm-Naive helper (UNS_16h QTD000914 n=106 vs STIM 16h/40h/5d), CD4+ TEM / Tem-Effector helper (UNS_16h QTD000916 n=93 vs STIM 16h QTD000915, which is an empty SuSiE file). Unpaired: Cycling T cells (STIM 40h/5d) and T agonist (STIM 16h/40h/5d; tissue_label is regulatory T cell but there is no same sample_group unstim; not force-paired with Treg UNS). QTS000046 (Randolph_2021_reannotated) has 22 datasets and 9 same-cell-type NI vs influenza-6h pairs (NK, memory B, naive B, Treg, CD8 TCM, CD4 TCM, CD4 TEM, Tem/Temra cytotoxic, CD8 TEM). Unpaired: alveolar macrophages NI, classical monocytes NI, intermediate macrophages flu, MAIT NI.
+
+**SuSiE counts (SNV, PIP from CS for stim; unstim PIP recomputed from lbf as in script 06).** A stim-specific positive is PIP>0.9 in stim, PIP<0.01 in the paired unstim file, and the gene tested in both. Shared is PIP>0.9 in both. TenK10K filter: public `susie_summary.zip` from Zenodo [18221260](https://zenodo.org/records/18221260) (28 cell-type CS files; 1,022,946 unique CS variants; 11,546 with PIP>0.9). Variant IDs harmonized from `chr1_pos_ref_alt` (Catalogue) and `1:pos:ref:alt` (TenK10K). GTEx / AG2-eval overlap was not applied (feasible later via Catalogue QTS000015; no separate public AG2 evaluation variant list was found).
+
+Unique SNV–gene loci (genes in parentheses):
+
+| Cohort | Stim-specific | Shared | After TenK10K PIP>0.9, stim-specific | After TenK10K, shared |
+|---|---:|---:|---:|---:|
+| Cytoimmgen (QTS000050) | 19 (19) | 9 (9) | 16 (16) | 3 (3) |
+| Randolph (QTS000046) | 19 (14) | 33 (33) | 18 (14) | 20 (20) |
+| Combined unique | 38 (31) | 42 (40) | 34 (30) | 23 (23) |
+
+Best-powered pairs: Cytoimmgen CD4 TCM 16h (10 stim-specific, 9 shared before the filter; 9 and 3 after) and Randolph CD4 TCM (10 and 33; 10 and 20 after). Treg in Cytoimmgen is almost unusable: the unstim lbf tests only **10 genes**, so 333/401 stim PIP>0.9 SNVs in the three Treg timepoints are dropped as untested in resting cells. Cytoimmgen TEM stim is empty. Unpaired Cycling + T agonist still have 121+91+139+154 PIP>0.9 SNVs that cannot enter the estimand without a same-cell-type unstim PIP.
+
+**Cytoimmgen counts (public; EGA not required).** “Almost raw data” on the Trynka lab site, not downloaded this run except the two small metadata files. MTX: https://trynkalab.cog.sanger.ac.uk/3obj/phase2_data_qced_cells_cellCycleScored.mtx.gz — HEAD 200, 5,211,165,392 bytes (5.21 GB gzip). Cell metadata: `..._cellMetadata.csv.gz` (60 MB; 713,403 cells, 106 donors). Gene metadata: `..._geneMetadata.csv.gz` (1.2 MB; 23,537 genes, Ensembl IDs in `gene_ids`). `total_counts` / `n_counts` are integer UMIs (stored as float). Do not use the `*_HVGs_processed.h5ad` files or per-cell-type averages. Both resting and stimulated cells must be sampled from this same matrix (≤256 cells per state), so both sides use `cell_conditioning`. Cell table labels are only `CD4_Naive` / `CD4_Memory` × `Cell_state` (stim/uns) × `Time_point` (16h, 40h, 5d). All uns cells are at 16h (culture without beads). Counts:
+
+| Cell_type | Cell_state | Time_point | n_cells | n_donors | median UMIs |
+|---|---|---|---:|---:|---:|
+| CD4_Memory | stim | 16h | 88,439 | 101 | 5,547 |
+| CD4_Memory | stim | 40h | 82,868 | 94 | 14,037 |
+| CD4_Memory | stim | 5d | 86,745 | 93 | 9,639 |
+| CD4_Memory | uns | 16h | 90,746 | 106 | 2,484 |
+| CD4_Naive | stim | 16h | 91,987 | 105 | 6,132 |
+| CD4_Naive | stim | 40h | 89,665 | 94 | 18,448 |
+| CD4_Naive | stim | 5d | 87,045 | 88 | 10,205 |
+| CD4_Naive | uns | 16h | 95,908 | 105 | 2,336 |
+
+**Randolph GEO GSE162632 (replication).** Raw UMI 10x MTX are public: `GSE162632_RAW.tar` is 789 MB (827,238,400 bytes) with 30 captures (B1–B15 × c1/c2), each barcodes + features + matrix.mtx. Not downloaded. Captures are multiplexed mock+IAV; GEO/HCA do not include souporcell donor/condition calls or cell-type labels (HCA project c211fd49-d980-4ba1-8c6a-c24254a3cb52 has the same 30 mtx + 60 tsv + one 100 KB ingest xlsx). Cell_conditioning on Randolph therefore needs author annotations or a re-demux/re-cluster, unlike Cytoimmgen.
+
+**Recommendation.** No-go for a year-end short paper under this strict Catalogue-paired definition: Cytoimmgen does **not** yield several hundred stim-specific loci (only 19 unique, 16 after the TenK10K PIP>0.9 filter). Randolph is also tens, as expected (19 unique stim-specific, 18 after the filter), and is not analysis-ready for cell_conditioning. The interaction estimand is the right question; the sample size is not. Minimum viable design if we still score anything: a Cytoimmgen-first API pilot using the public MTX, sampling ≤256 uns and stim cells of the matching broad lineage (Naive vs Memory; Catalogue Treg/TCM/TEM do not exist as labels in the public cell table), scoring the 16 remaining stim-specific and 3 shared Cytoimmgen loci (optionally pooling Randolph’s 18+20 if labels can be obtained). That is a methods check, not a paper-sized interaction test.
+

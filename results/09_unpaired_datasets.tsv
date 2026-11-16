@@ -1,0 +1,10 @@
+study	dataset_id	cell_type	condition	n_donors	pip90_snv	pip90_genes	reason
+QTS000050	QTD000902	Cycling T cells	anti-CD3/CD28 40h	94	121	106	no same-cell-type unstim in the Catalogue
+QTS000050	QTD000903	Cycling T cells	anti-CD3/CD28 5d	91	91	76	no same-cell-type unstim in the Catalogue
+QTS000050	QTD000908	T agonist (labelled regulatory T cell)	anti-CD3/CD28 16h	100	139	128	no same-cell-type unstim; not paired with Treg UNS
+QTS000050	QTD000909	T agonist (labelled regulatory T cell)	anti-CD3/CD28 40h	94	154	138	no same-cell-type unstim; not paired with Treg UNS
+QTS000050	QTD000910	T agonist (labelled regulatory T cell)	anti-CD3/CD28 5d	59	0	0	empty SuSiE file; no same-cell-type unstim
+QTS000046	QTD000841	Alveolar macrophages	naive	65	0	0	unstim only
+QTS000046	QTD000844	Classical monocytes	naive	71	2	2	unstim only
+QTS000046	QTD000845	Intermediate macrophages	influenza 6h	83	4	4	stim only; not the same cell type as classical monocytes NI
+QTS000046	QTD000846	MAIT cells	naive	55	2	2	unstim only
