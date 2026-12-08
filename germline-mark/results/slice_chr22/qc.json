@@ -1,0 +1,15 @@
+{
+ "n_markers": 236,
+ "n_bg": 1180,
+ "n_candidates": 6000,
+ "gnomad_records": 150308,
+ "gnomad_nonpass_frac": 0.2332410783191846,
+ "common_old_rule": 7085,
+ "common_new_rule": 5276,
+ "common_joint": 4671,
+ "new_rule_in_1kg_frac": 0.8853297952994693,
+ "old_not_new": 1809,
+ "markers_with_1kg_SV": 32,
+ "bg_with_1kg_SV": 210,
+ "marker_bg_mean_median": 0.901
+}

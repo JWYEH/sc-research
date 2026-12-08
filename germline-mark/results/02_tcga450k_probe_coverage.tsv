@@ -1,0 +1,4 @@
+panel	n	ge1_probe	frac_ge1	ge3_probe	frac_ge3	ge3_unmasked	frac_ge3_unmasked
+UXM_U250_hg38	9520	935	0.098	100	0.011	77	0.008
+UXM_U25_hg38	900	113	0.126	15	0.017	11	0.012
+cfMeDIP_panCancer_hyper	14202	10005	0.704	2073	0.146	1889	0.133

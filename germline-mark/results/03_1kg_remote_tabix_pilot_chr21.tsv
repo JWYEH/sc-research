@@ -1,0 +1,3 @@
+panel	chr	n_markers	with_any_var	with_common_var	with_SV_or_ge50bp_indel	n_var_records	seconds
+UXM_U250	chr21	141	138	91	13	1190	211.9
+cfMeDIP_panCancer_hyper	chr21	209	198	149	11	1685	127.5
