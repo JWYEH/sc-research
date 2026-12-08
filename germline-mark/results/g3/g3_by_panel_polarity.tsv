@@ -1,0 +1,8 @@
+panel	polarity	n	L0	L1	L2	L2_flank2kb	SVbp_in_marker250
+CancerLocator	mixed	42104	24088	1966	63	216	71
+MethylScan_S3	hyper	15146	9694	268	2	13	2
+UXM_U250	U	9473	202	53	7	18	8
+UXM_U25_atlas	U	893	33	7	1	2	1
+cfMeDIP_cancerSpecific	hyper	26220	12129	672	29	67	35
+cfMeDIP_cancerSpecific	hypo	19303	11013	635	17	39	18
+cfMeDIP_panCancer	hyper	14144	8220	381	12	26	12

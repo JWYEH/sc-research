@@ -1,0 +1,11 @@
+panel	SV_set	n_chr21_markers	n_overlap_SV	pct
+UXM_U250	any_present	141	13	9.2
+cfMeDIP_panCancer	any_present	209	11	5.3
+cfMeDIP_cancerSpecific	any_present	651	53	8.1
+MethylScan_S3	any_present	189	4	2.1
+CancerLocator	any_present	389	46	11.8
+UXM_U250	AF_unrel>=1%	141	0	0.0
+cfMeDIP_panCancer	AF_unrel>=1%	209	0	0.0
+cfMeDIP_cancerSpecific	AF_unrel>=1%	651	10	1.5
+MethylScan_S3	AF_unrel>=1%	189	1	0.5
+CancerLocator	AF_unrel>=1%	389	8	2.1

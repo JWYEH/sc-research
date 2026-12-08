@@ -45,3 +45,27 @@
 | chr22 slice 快取 | `data/slice_cache/` | 約 55 MB | 衍生 |
 
 完整清單（含 sha256）：`data/MANIFEST.tsv`（committed）。
+
+
+## 2026-12-08 上午（使用者核准約 5 GB 大檔後）新增
+
+依 gate 相依性順序下載。**全部在 `data/`（gitignored）**；sha256／URL／版本在 `data/MANIFEST.tsv`（由 `tools/make_manifest.py` 產生，162 列）。**未下載：Wreath 權重（597 MB，等 G3 判斷並再確認）、HPRC2 methylome tracks（477 MB，跳過）。**
+
+| 順序 | 項目 | 本地路徑 | 大小 | 來源／驗證 |
+|---|---|---|---|---|
+| 1 | PanCGI catalogue（loci、alleles、members、membership） | `data/pancgi/PanCGI_catalogue_v1.0.0.tar.gz`；解壓於 `data/pancgi/PanCGI_resource_v1.0.0/catalogue/` | 615 MB（解壓後 members 387 MB、membership 254 MB、alleles 4.3 MB、loci 0.56 MB） | github.com/tianjie16/PanCGI release `resource-v1.0.0`；md5 `1242d947…` 與 MD5SUMS.txt 相符 |
+| 2 | hg38 no-alt analysis set FASTA（UCSC chr 命名，soft-masked） | `data/ref/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz`（原檔）；`GRCh38_no_alt_analysis_set.fa.gz`＋`.fai`＋`.gzi`（bgzip，`samtools faidx` 可用） | 873 MB／791 MB | NCBI `seqs_for_alignment_pipelines.ucsc_ids/`；md5 `a08035b6…` 與 md5checksums.txt 相符 |
+| 3 | HPRC2 mQTL／isoQTL／sQTL leads＋variant dictionary（CHM13 v2.0） | `data/hprc2/HPRC2_molQTL_leads_v1.0.0.tar.gz`、`HPRC2_variant_dictionary_v1.0.0.tar.gz`；解壓於 `data/hprc2/HPRC2_resources_v1.0.0/` | 170 MB＋150 MB | github.com/tianjie16/HPRC2_methylation_framework release `resource-v1.0.0`；模組 md5（`checksums/*.md5`）全部 OK |
+| 3b | 衍生：dictionary 非 SNV 變異＋leads 的 hg38 座標 | `data/hprc2/derived/*.tsv.gz` | 35 MB＋22 MB | `scripts/12_hprc2_dictionary_liftover.py`（hs1ToHg38 chain） |
+| 4 | 1000G 30× chr21 phased VCF＋index | `data/1kg/1kGP_high_coverage_Illumina.chr21.filtered.SNV_INDEL_SV_phased_panel.vcf.gz`（＋`.tbi`） | 427 MB | EBI FTP 20220422；3,202 樣本 |
+| 4b | 2,504 無親緣樣本清單 | `data/1kg/unrelated_2504.samples.txt` | 20 KB | 取自 `integrated_call_samples_v3.20130502.ALL.panel` 第 1 欄；**2,504 全部在 30x VCF 表頭內，另有 698 個（親緣／trio 擴充）不得用於頻率與模擬**；頻率直接用 `*_unrel` INFO 欄 |
+| 5 | gnomAD v4.1 chr21 tabix index（VCF 只做 remote tabix） | `data/gnomad/gnomad.genomes.v4.1.sites.chr21.vcf.bgz.tbi` | 37 KB | storage.googleapis.com gnomad release 4.1 |
+| 6 | hs1 染色體大小（衍生） | `data/chains/hs1.chrom.sizes` | <1 KB | 由 hg38ToHs1 chain 取出 |
+
+### Remote tabix 來源（MANIFEST 以 `remote:` 開頭的列）
+gnomAD v4.1 genomes chr21／chr22（7.76／8.73 GB，Last-Modified 2024-04-17）、1000G 30× chr22（446 MB，2022-04-25）；列內 sha256＝本地 index 檔，size＝遠端 VCF 大小。其他染色體尚未使用，用到時再加列。
+
+### 備註
+- `pip install pyarrow`（germline_env，讀 parquet）；`env/germline_env.yml` 已補。
+- `data/` 根目錄有兩個舊的 `.tbi`（chr22，與 `data/1kg/`、`data/gnomad/` 內的 byte-identical 重複），MANIFEST 已標註，沒有刪除。
+- `data/` 現約 4.1 GB。

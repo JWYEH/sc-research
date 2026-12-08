@@ -28,3 +28,33 @@
 **沒做／阻塞**
 - 血液 β、精子 β 小檔：未找到可直接下載的小 summary → TBD。
 - 沒有 git commit／push（依指示只讓目錄可 commit）。根目錄外的舊研究資料夾未動。
+
+
+## 2026-12-08 11:00（Day 1 續：大檔下載＋G3 正式計算）
+
+使用者核准約 5 GB 下載（`t31u`）。依 gate 相依性：PanCGI catalogue → G3 → hg38 FASTA → HPRC2 → 1000G chr21。Wreath 權重與 HPRC2 tracks **未下載**。下載清單與驗證見 `notes/01_downloads.md`、`data/MANIFEST.tsv`。
+
+**G3（`scripts/11_g3_pancgi_overlap.py`，定義在跑之前寫死；`results/g3/`）**
+- panel marker 從 hg38 liftOver 到 CHM13（UXM U250 99.5%、cfMeDIP pan-cancer 99.6%、MethylScan 99.95%、CancerLocator 99.4%）；未對應者算「無重疊」（保守）。
+- PanCGI：33,463 loci；多型（HPRC 陽性與陰性單倍型各 ≥5／462）6,793；多型且有 ≥5 單倍型帶的 SV 等位基因（L2）786。CHM13 無座標的 loci（2,395，多為插入造成的非參考 locus）改用 SV breakpoint ±250 bp 當錨點。
+- **L2（主要層）marker 數**：UXM U250 **7**（hyper／hypo 極性＝U）、cfMeDIP pan-cancer **12**（hyper）、MethylScan **2**（hyper）、CancerLocator **63**（mixed）→ 主要 4 panel 合計 **84**；cfMeDIP 癌別專一 46（hyper 29／hypo 17）→ 合計 130。UXM U25 atlas 1（為 U250 子集，不重複計）。
+- 判定：**G3 通過**（≥50 markers、≥2 panels）。保留：(1) 63／84 來自 CancerLocator；排除後 21（未達 50）；(2) 獨立 L2 locus 很少（UXM 4＋2、cfMeDIP pan-cancer 7＋3、MethylScan 1、CancerLocator 47＋16）；(3) 放寬到 L1（多型但不要求 SV）有 3,975，加 ±2 kb 側翼 L2＝379，是敏感度分析。
+- **1000G chr21 交叉檢查**（`scripts/13_…`，只用 2,504 無親緣的 `*_unrel` 頻率）：chr21 上 SV／≥50 bp indel 共 3,184（無親緣中有出現 3,149；AF_unrel ≥1%：534）。與 marker 重疊（任何出現）：UXM 9.2%、cfMeDIP pan-cancer 5.3%、MethylScan 2.1%、CancerLocator 11.8%；**AF_unrel ≥1% 時：UXM 0／141、cfMeDIP pan-cancer 0／209、MethylScan 1／189、CancerLocator 8／389**。這修正了早先「chr21 外推 >880／>750 個」的樂觀估計——該估計用的是「任何出現」。
+- 結論：G3 形式上過關，但 Aim 3 的 SV 事件池偏小且集中在 CancerLocator／cfMeDIP；是否值得下載 Wreath 權重要看這個，**需使用者確認再下載**。
+
+**hg38 FASTA 與 contig 檢查**
+- NCBI GRCh38 no-alt analysis set（UCSC 命名，195 條序列；chr1–22、X、Y、M 加 unlocalized／unplaced／random）；bgzip＋`samtools faidx` 完成。
+- gnomAD v4.1 chr22 表頭與 1000G 30× chr22 表頭各列 24 條 contig（chr1–22、X、Y）：名稱與長度與 FASTA **全部一致（24／24，0 不符）**；兩者都沒有 chrM。
+- 1000G chr21 本地 VCF：3,202 樣本；2,504 無親緣清單全部在內；frequencies 一律用 `*_unrel` INFO，模擬時用 `data/1kg/unrelated_2504.samples.txt` 篩樣本。
+
+**HPRC2 dictionary → hg38（`scripts/12_…`，`results/g5/`）**
+- dictionary 8,086,336 變異（SNV 6.68M、indel<50 bp 1.25M、complex 105k、SV 49,454、≥50 bp indel 1,906）。
+- liftover（CHM13→hg38，UCSC hs1ToHg38 chain）breakpoint（1 bp）：全部 98.62%；SNV 99.13%；indel<50 96.44%；complex 96.26%；**SV 91.02%**；≥50 bp indel 89.45%。span 全長（minMatch 0.95）：SV 78.05%、≥50 bp indel 82.69%、complex 94.74%。
+- mQTL leads 1,641,874 筆（全部對得上 dictionary）：SV 32,097（15,252 個 SV）、≥50 bp indel 472、complex 14,332、indel<50 300,480、SNV 1,294,493。可用於 hg38 的 pair（200 bp bin 與 breakpoint 都 lift 成功）：SV 28,934、≥50 bp indel 400。AF 介於 1–99%（230 人）：SV 22,842。→ G5 退路事件數遠超過 100。
+- 注意：SV 的 span 在 hg38 lift 失敗率 22%（多為重複／非 syntenic 區），分析時 breakpoint 與 span 要分開處理。
+- dictionary 的 AF 來自 230 位 HPRC 個體，與 1000G 的頻率不可混用。
+
+**問題／待辦**
+- MANIFEST 先前有 `TBD` 列（v5src、hprc2search 快照），已補來源；`data/` 根目錄兩個重複 `.tbi` 保留未刪。
+- 1000G 其他染色體、gnomAD 其他染色體尚未下載或取 index。
+- 未做：Wreath 權重、HPRC2 tracks（依指示）。

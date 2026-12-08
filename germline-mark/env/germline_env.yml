@@ -21,3 +21,5 @@ dependencies:
   - openpyxl
   - pyliftover
   - pip
+  - pip:
+      - pyarrow   # HPRC2 variant dictionary parquet (added 2026-12-08, installed via pip)
