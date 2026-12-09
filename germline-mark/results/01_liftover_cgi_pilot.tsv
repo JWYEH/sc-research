@@ -1,0 +1,5 @@
+panel	build	n	lift_hg38ToHs1_ok	lift_hg38ToHs1_frac	overlap_any_UCSC_CGI	frac_in_CGI	lift_hg19ToHg38_ok	lift_hg19ToHg38_frac	lift_hg19ToHs1_ok	lift_hg19ToHs1_frac
+UXM_U250_hg38	hg38	9520	9489.0	0.9967	170	0.0179				
+UXM_U25_hg38	hg38	900	895.0	0.9944	27	0.03				
+cfMeDIP_panCancer_hyper	hg38	14202	14169.0	0.9977	8040	0.5661				
+CancerLocator_clusters	hg19	42374			23674	0.5587	42362.0	0.9997	42213.0	0.9962

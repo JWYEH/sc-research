@@ -1,0 +1,6 @@
+data/
+*.gz
+*.log
+.venv/
+__pycache__/
+*.xlsx~
