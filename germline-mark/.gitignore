@@ -1,0 +1,12 @@
+# Raw/local data never goes to git; only the manifest does
+data/*
+!data/MANIFEST.tsv
+*.gz
+*.vcf*
+*.bgz
+*.tbi
+*.zip
+*.log
+.venv/
+__pycache__/
+*.xlsx~

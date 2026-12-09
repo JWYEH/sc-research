@@ -1,0 +1,25 @@
+# GermlineMark analysis environment (separate from sc_env / the old study).
+# Create:  micromamba create -y -f env/germline_env.yml   (or: conda env create -f ...)
+# torch (CPU) is added later for Aim 3 only:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+name: germline_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - bedtools=2.31
+  - htslib=1.21
+  - bcftools=1.21
+  - samtools=1.21
+  - ucsc-liftover
+  - pysam=0.22
+  - pyranges=0.1
+  - pandas=2.2
+  - numpy
+  - scipy
+  - matplotlib
+  - openpyxl
+  - pyliftover
+  - pip
+  - pip:
+      - pyarrow   # HPRC2 variant dictionary parquet (added 2026-12-08, installed via pip)
