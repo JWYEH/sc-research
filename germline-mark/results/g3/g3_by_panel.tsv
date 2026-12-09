@@ -1,0 +1,7 @@
+panel	n_markers	n_lifted_chm13	L0	L1	L2	L2_flank2kb	SVbp_in_marker250
+CancerLocator	42354	42104	24088	1966	63	216	71
+MethylScan_S3	15153	15146	9694	268	2	13	2
+UXM_U250	9520	9473	202	53	7	18	8
+UXM_U25_atlas	900	893	33	7	1	2	1
+cfMeDIP_cancerSpecific	46373	45523	23142	1307	46	106	53
+cfMeDIP_panCancer	14202	14144	8220	381	12	26	12

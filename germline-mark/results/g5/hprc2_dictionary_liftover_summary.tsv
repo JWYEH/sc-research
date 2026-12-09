@@ -1,0 +1,7 @@
+variant_class	n	breakpoint_lifted	breakpoint_rate_pct	span_lifted	span_rate_pct
+SNV	6676558	6618434	99.13		
+SV	49454	45014	91.02	38598	78.05
+complex	105087	101158	96.26	99563	94.74
+indel<50bp	1253331	1208662	96.44		
+indel>=50bp	1906	1705	89.45	1576	82.69
+ALL	8086336	7974973	98.62		

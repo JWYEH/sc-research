@@ -1,0 +1,6 @@
+variant_class	n_leads	n_unique_variants	bin_lifted	bin_and_breakpoint_lifted	bin_and_breakpoint_and_span_lifted
+SNV	1294493	1020517	1283675	1277574	1277574
+SV	32097	15252	31030	28934	23834
+complex	14332	10797	14085	13682	13407
+indel<50bp	300480	241869	296171	285798	285798
+indel>=50bp	472	346	436	400	368

@@ -1,37 +1,45 @@
 # GermlineMark — STATUS
 
-**更新：2026-12-08（可行性週 Day 1，12/8–12/14）**。以下 G 狀態是**初判，不是 12/15 的正式決定**。
+**更新：2026-12-08 晚（可行性週 Day 1，12/8–12/14；PanCGI catalogue 下載＋G3 正式計算完成）**。提案現行版本：`proposals/2026-12-08_..._v5.md`。G 狀態是初判，正式決定在 12/15。
+日誌：`notes/feasibility_log.md`；偏離紀錄：`deviations.md`（設計凍結後才開始記）。
 
-## 今天完成
-- [x] Panel × 測定法 × 極性 × 長度表（`00_panel_assay_table.md`）：UXM、cfMeDIP、MethylScan、CancerLocator、cfMethDB 的測定平台**全部查實**。
-- [x] 小檔案下載共約 90 MB（`01_downloads.md`）：UXM markers、PanCGI states／sequences／trajectories、cfMeDIP 全套 BED、CancerLocator clusters、liftover chains、CGI、450K manifest。無任何 >50 MB 單檔。
-- [x] 探針（`02_feasibility_probes.md`）：SV‑DMR 表、panel×SV／CGI 重疊、Wreath CPU 計時、UXM 最低 CpG 規則、TCGA 450K 覆蓋、liftover 損失、1000G remote tabix pilot。
-- [x] 腳本 `scripts/01–03`、結果表 `results/01–03`（皆很小）。
+## 可行性週九項任務（v5 編號）
+- [x] **1. Panel 前置表（G0）**：五個來源的測定平台全部查實；`resources/panel_table.tsv`、`notes/00_panel_assay_table.md`。MethylScan Dataset S3 已取得（15,155 個 hg19 120-bp 區域）。cfMethDB 依 v5 不列為 panel。**G0 期限 12/12**。仍 TBD：UXM 標記數落差（repo 9,520／900 vs 論文 1,232／1,246）、cfMeDIP BED 第 5 欄、CancerLocator 最終 14,429 cluster 子集、MethylScan 座標慣例（假設 1-based 閉區間）。
+- [x] **2. Liftover（G1a／G1b）**：G1a hg38：CancerLocator 99.95%、MethylScan 99.99%；G1b CHM13：UXM 99.7%、cfMeDIP 99.8%、CancerLocator 99.4%、MethylScan 99.96%。失敗者偏差分析未做。
+- [~] **3. SV-DMR 表（G5）**：公開資源沒有逐 SV DMR 表（等作者回覆，不擋任何事；12/15 無回覆則用退路）。**退路資料已下載**：HPRC2 mQTL leads＋variant dictionary（CHM13）→ hg38 liftover 完成（`scripts/12_hprc2_dictionary_liftover.py`、`results/g5/`）：SV lead 32,097 筆（15,252 個 SV；breakpoint 91.0%、span 78.1% 可 lift），其中 bin＋breakpoint 都可 lift 的 28,934 筆；≥50 bp indel lead 472 筆。
+- [x] **4. Wreath CPU 速度（G4 運算）**：約 72 ms／序列（batch 32）；權重未下載。Melody 計時 TBD。
+- [x] **5. Panel × SV／多型 CGI 重疊（G3）**：PanCGI catalogue 已下載並用實際資料計算（`scripts/11_g3_pancgi_overlap.py`，`results/g3/`）。**主要層（L2＝多型且帶 SV 等位基因的 CGI locus）：UXM U250 7、cfMeDIP pan-cancer 12、MethylScan 2、CancerLocator 63（四個主要 panel 合計 84；加上 cfMeDIP 癌別專一 46＝130）→ 通過**，但 63／84 來自 CancerLocator，若排除則只剩 21（未達 50）。1000G chr21 交叉檢查：AF_unrel≥1% 的 SV 與 UXM／cfMeDIP pan-cancer marker 的重疊是 0，所以先前「chr21 外推」偏樂觀。
+- [x] **6. gnomAD∩1000G 聯合擷取、Layer 1 命中率試跑（G2）**：**UXM chr22 直通流程完成**（`scripts/10_slice_chr22_uxm.py`，見下）。其他 panel／測定線未跑。
+- [x] **7. UXM fragment 規則**：≥4 CpG；v5 主分析 25/75，15/85 為敏感度。
+- [x] **8. Rosenski 資料類型**：WGBS。
+- [x] **9. TCGA 450K 覆蓋（P2 範圍）**：UXM 1.1%（不可用，改用 Loyfer atlas）；CancerLocator 100%。
 
-## G0–G5 初判
+## chr22 直通流程（UXM U250，極性 U）結果摘要
+- 236 個 marker；配對背景 1,180 區（每 marker 5 個，同 CGI 層，配對 CpG 數、長度、GC、CpG o/e、預期突變率、CpG 轉換率、ACG/TCG 比例）。
+- 主規則（gnomAD grpmax AF>1%、AC≥20、PASS，且見於 1000G 無親緣 2,504 人）：
+  - P1-binary（A 或 B）：**51.7%** vs 背景 55.2%（比值 0.94，p＝0.24）
+  - A：49.2% vs 50.9%（p＝0.57）；B：8.1% vs 12.3%（p＝0.03）；C（探索性）：29.7% vs 27.5%
+  - P1-perCpG：**9.3%** vs 10.3%（比值 0.90，p＝0.16）
+- 舊（v4）頻率規則會誇大「marker 避開變異」：P1-perCpG 11.3% vs 14.2%（p＝0.0015）。新規則刪掉 1,809 個「舊規則算常見」的變異。
+- **試跑結果只用來調 gate，不改終點門檻**（`deviations.md`）。
 
-| Gate | 初判 | 依據（一行） | 還缺什麼 |
-|---|---|---|---|
-| **G0** Panel 表 | **條件式通過** | 5 個 panel 的測定平台都查實；MethylScan 與 CancerLocator 皆為**混合測定** | MethylScan Dataset S3 座標（PNAS 403）、cfMethDB DMC 表、cfMeDIP 第 5 欄含意；v5 要把「三條線」改寫並新增 **MSRE 位點類別** |
-| **G1** Liftover | **通過** | 各 panel→CHM13 成功率 99.4–99.8%（CancerLocator hg19→hg38 99.97%）| 失敗標記是否偏向多型區（偏差分析）；MethylScan 未測 |
-| **G2** Layer 1／P2 | **傾向通過** | P2 panel＝**UXM ＋ CancerLocator**（腫瘤參考＝TCGA 450K，覆蓋 100%）；UXM 不能用 TCGA 450K（僅 1.1% 含 ≥3 probe），改用 Loyfer atlas | gnomAD∩1000G 聯合擷取尚未跑（1000G remote tabix 已通，chr21：UXM 141 markers 212 s）；需要 hg38 FASTA 才能分類 A／B／C／D |
-| **G3** Aim 3 去留 | **很可能通過** | chr21 pilot：UXM 9%、cfMeDIP 5% 的 marker 與 1000G SV／≥50 bp indel 重疊，外推 >50 個且 ≥2 panel；cfMeDIP／CancerLocator 約 56% 在 CGI | 直接對 PanCGI loci／SV 的重疊（需 615 MB catalogue，待核准） |
-| **G4** 檢定力與運算 | **運算通過；事件數待定** | Wreath CPU 約 72 ms／序列（隨機權重、2,048 bp、8 threads）；5,000 事件×10 CpG≈2 小時 | Wreath 權重（597 MB）未下載；官方碼不支援 indel／SV，要自組序列；事件數取決於 G5；Melody 計時 TBD |
-| **G5** SV‑DMR 真值 | **條件式** | 公開資源**沒有**逐 SV DMR 表（論文有 76,977 個 SV‑DMR pair，未釋出）；退路＝mQTL leads＋variant dictionary（共 320 MB）或向作者索取 | 需使用者核准下載，或決定是否聯絡作者 |
+## G0–G5 初判（更新）
+| Gate | 初判 | 依據 |
+|---|---|---|
+| G0 | 條件式通過（期限 12/12） | 平台全查實；剩少數 TBD 欄位 |
+| G1a | 通過 | 所有 panel hg38 ≥ 99.9%（UXM／cfMeDIP 原生 hg38） |
+| G1b | 通過 | 所有 panel CHM13 ≥ 99.4% |
+| G2 | 傾向通過 | UXM chr22 聯合擷取跑通（gnomAD 常見位點 88.5% 見於 1000G）；第二個 P2 panel＝CancerLocator |
+| G3 | **通過（有保留）** | L2 主要層 84 markers／4 panels（含癌別專一 130／5）；63 來自 CancerLocator；排除後 21；1000G chr21 常見 SV（AF_unrel≥1%）與 UXM／cfMeDIP pan-cancer 重疊為 0。細節 `results/g3/`、`notes/feasibility_log.md` |
+| G4 | 運算通過；事件數待 G5 | — |
+| G5 | 條件式（退路已可用） | HPRC2 mQTL leads＋dictionary 已下載並 liftover 到 hg38：SV lead 32,097 筆（15,252 個 SV），≥50 bp indel 472 筆；SV-DMR pair 表仍待作者 |
 
-## 需要使用者決定（我沒有擅自做）
-1. **核准下載（>50 MB）：** HPRC2 mQTL leads 170 MB＋variant dictionary 150 MB（G5）；PanCGI catalogue 615 MB（G3，之後只留 loci＋alleles）；hg38 FASTA 約 0.9 GB（Layer 1）；Wreath 權重 597 MB（G4）；1000G VCF（chr21 427 MB 起）。另外 HPRC2 tracks 477 MB（含 population DMRs，對 Aim 2 很直接）。
-2. **MethylScan Dataset S3：** PNAS 對本機回 403，需要瀏覽器（或使用者從 PNAS 頁面下載 `pnas.2518347123.sd03.xlsx`）。
-3. **是否寫信向 HPRC2 作者索取 SV‑DMR pair 表**（我不會寄；需要你明確指示）。
+## 需要使用者決定
+1. 大檔下載：**已核准並完成** PanCGI catalogue、hg38 no-alt FASTA、HPRC2 leads＋dictionary、1000G chr21 VCF。**Wreath 權重未下載（等 G3 判斷並再確認）；HPRC2 methylome tracks 跳過。**
+2. 是否寫信向 HPRC2 作者索取 SV-DMR pair 表（只會先擬稿）。
+3. 血液 β／精子 β 的來源（小檔 summary 尚未找到；目前以 CGI 代理）。
 
-## 對提案的建議修改（v5，待使用者同意）
-- 把 Aim 1 的「三條測定線」改成「測定法 × 角色」：新增 **MSRE 酶切位點變異** 類別（MethylScan，方向＝偽陽性）；CancerLocator 標示為跨測定（array 參考＋WGBS 測試）。
-- G2 第二個 P2 panel 指定為 **CancerLocator**；UXM 的 P2 目標參考＝Loyfer atlas，不是 TCGA。
-- UXM 規則固定：片段 ≥4 CpG；U／M 門檻選一個為主（25/75 或 15/85），另一個敏感度。
-- cfMeDIP 的極性分層：pan‑cancer＝hyper；癌別專一集合含大量 hypo。
-- Wreath 官方碼只支援 SNV：SV 事件需自建 ref／alt 序列與中心 CpG 定義，寫進 Aim 3 方法。
-
-## 下一步（已獲准範圍內、不需下載大檔）
-- 在 UXM U250／cfMeDIP chr21 以外的染色體繼續 remote tabix（或等核准後下載 VCF）。
-- 對 PanCGI states 做 locus 層級統計（多型 CGI 比例），不需座標。
-- 持續更新本檔；12/15 前整理正式 G0–G5 建議。
+## 下一步（不需大檔）
+- 修正背景失衡（預期突變率 SMD 0.28、CpG o/e 0.21）→ 改用 caliper 或共變量校正。
+- 找血液／精子 β 小檔；cfMeDIP chr22 富集法線試跑；MethylScan R 類（CCGG／GCGC）chr22 試跑。
+- 12/12 G0 收尾；12/15 前整理 gate 數值並凍結（tag）。
